@@ -1,81 +1,81 @@
 {
-  "lastUpdated": "2026-11-30T13:07:43.559Z",
+  "lastUpdated": "2026-12-01T04:34:16.709Z",
   "scope": "US healthcare",
   "retentionDays": 90,
   "maxArticles": 500,
   "sourceHealth": {
     "totalSources": 10,
-    "staleSources": 6,
-    "healthySources": 4,
+    "staleSources": 5,
+    "healthySources": 5,
     "sources": [
       {
         "source": "Fierce Healthcare",
         "articleCount": 280,
         "latestPublishedAt": "2026-11-30T00:00:00.000Z",
-        "staleHours": 13,
+        "staleHours": 28,
         "status": "ok"
       },
       {
         "source": "Becker's Hospital Review",
-        "articleCount": 67,
-        "latestPublishedAt": "2026-11-25T00:00:00.000Z",
-        "staleHours": 133,
-        "status": "stale"
+        "articleCount": 72,
+        "latestPublishedAt": "2026-11-30T00:00:00.000Z",
+        "staleHours": 28,
+        "status": "ok"
       },
       {
         "source": "STAT News",
-        "articleCount": 60,
-        "latestPublishedAt": "2026-11-30T00:00:00.000Z",
-        "staleHours": 13,
+        "articleCount": 65,
+        "latestPublishedAt": "2026-12-01T00:00:00.000Z",
+        "staleHours": 4,
         "status": "ok"
       },
       {
         "source": "Federal Register - HHS",
-        "articleCount": 43,
+        "articleCount": 35,
         "latestPublishedAt": "2026-11-30T00:00:00.000Z",
-        "staleHours": 13,
+        "staleHours": 28,
         "status": "ok"
       },
       {
         "source": "Healthcare Dive",
-        "articleCount": 17,
+        "articleCount": 19,
         "latestPublishedAt": "2026-11-30T00:00:00.000Z",
-        "staleHours": 13,
+        "staleHours": 28,
         "status": "ok"
-      },
-      {
-        "source": "FDA MedWatch RSS",
-        "articleCount": 13,
-        "latestPublishedAt": "2026-11-25T00:00:00.000Z",
-        "staleHours": 133,
-        "status": "stale"
       },
       {
         "source": "Federal Register - CMS",
         "articleCount": 10,
         "latestPublishedAt": "2026-11-27T00:00:00.000Z",
-        "staleHours": 85,
+        "staleHours": 100,
+        "status": "stale"
+      },
+      {
+        "source": "FDA MedWatch RSS",
+        "articleCount": 10,
+        "latestPublishedAt": "2026-11-25T00:00:00.000Z",
+        "staleHours": 148,
         "status": "stale"
       },
       {
         "source": "Federal Register - FDA",
         "articleCount": 7,
         "latestPublishedAt": "2026-11-25T00:00:00.000Z",
-        "staleHours": 133,
-        "status": "stale"
-      },
-      {
-        "source": "National Nurses United RSS",
-        "articleCount": 2,
-        "latestPublishedAt": "2026-11-20T00:00:00.000Z",
-        "staleHours": 253,
+        "staleHours": 148,
         "status": "stale"
       },
       {
         "source": "SEC Healthcare Filings",
         "articleCount": 1,
         "latestPublishedAt": "2026-11-24T00:00:00.000Z",
-        "staleHours": 157,
+        "staleHours": 172,
+        "status": "stale"
+      },
+      {
+        "source": "National Nurses United RSS",
+        "articleCount": 1,
+        "latestPublishedAt": "2026-11-20T00:00:00.000Z",
+        "staleHours": 268,
         "status": "stale"
       }
     ]
@@ -91,7 +91,7 @@
     },
     "labor_unions": {
       "label": "Labor & Unions",
-      "count": 10
+      "count": 8
     },
     "policy_reimbursement": {
       "label": "Policy & Reimbursement",
@@ -99,24 +99,25 @@
     },
     "quality_safety": {
       "label": "Quality & Safety",
-      "count": 8
+      "count": 9
     },
     "capacity_expansion": {
       "label": "Capacity & Expansion",
-      "count": 8
+      "count": 9
     },
     "ai_tech": {
       "label": "AI & Digital Tech",
-      "count": 187
+      "count": 190
     },
     "general_market": {
       "label": "General Market",
-      "count": 159
+      "count": 156
     }
   },
   "quality": {
     "status": "warning",
     "failedChecks": [
+      "minArticles24h",
       "maxStaleSources"
     ],
     "checks": {
@@ -127,8 +128,8 @@
       },
       "minArticles24h": {
         "threshold": 20,
-        "actual": 41,
-        "pass": true
+        "actual": 1,
+        "pass": false
       },
       "minRequiredCategoriesCovered": {
         "threshold": 4,
@@ -137,12 +138,21 @@
       },
       "maxStaleSources": {
         "threshold": 2,
-        "actual": 6,
+        "actual": 5,
         "pass": false
       }
     }
   },
   "articles": [
+    {
+      "title": "STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA",
+      "url": "https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-12-01",
+      "summary": "Sara Brenner has been appointed as acting head of the Food and Drug Administration, health secretary Robert F. Kennedy Jr.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
     {
       "title": "Further Reducing Bureaucracy and Burden in Part 1370",
       "summary": "The Department of Health and Human Services, Administration for Children and Families proposes to further remove and replace the Family Violence Prevention and Services Program regulations to streamline, reduce duplication with statutory language, and establish a regulatory process for de-designating organizations that no longer carry out the functions required of a State Domestic Violence Coalition.",
@@ -252,6 +262,159 @@
       "categoryLabel": "General Market"
     },
     {
+      "title": "Temple Health, UnitedHealthcare reach Medicaid contract after nearly 4-year split",
+      "url": "https://www.beckershospitalreview.com/finance/temple-health-unitedhealthcare-reach-medicaid-contract-after-nearly-4-year-split/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-11-30",
+      "summary": "Philadelphia-based Temple Health has reached a multiyear agreement with UnitedHealthcare covering people enrolled in UnitedHealthcare Community Plan of Pennsylvania&#8217;s Medicaid and CHIP plans, effective Dec. 1, according to a joint Nov.",
+      "category": "policy_reimbursement",
+      "categoryLabel": "Policy & Reimbursement"
+    },
+    {
+      "title": "UnitedHealthcare’s fastest-growing commercial plan has providers paying attention",
+      "url": "https://www.beckershospitalreview.com/finance/unitedhealthcares-fastest-growing-commercial-plan-has-providers-paying-attention/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-11-30",
+      "summary": "UnitedHealthcare&#8217;s deductible-free health plan, Surest, has grown large enough that providers are now asking how its copay ratings work and changing how they practice to earn better ones. &#8220;At one point, it wasn&#8217;t large enough to be impactful, but we are now having conversations with providers, such as big primary care groups, that want to [&#8230;] The post UnitedHealthcare’s fastest-growing commercial plan has providers paying attention appeared first on Becker&#039;s Hospital Review | Healthcare News & Analysis.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Bon Secours Mercy Health implements patient monitoring technology, affecting some technician roles",
+      "url": "https://www.beckershospitalreview.com/workforce/bon-secours-mercy-health-implements-patient-monitoring-technology-affecting-some-technician-roles/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-11-30",
+      "summary": "Cincinnati-based Bon Secours Mercy Health is transitioning to new patient monitoring technology, a move that will affect its central monitoring unit associates, a health system spokesperson said in a statement shared with Becker&#8217;s. The changes affect dozens of employees at Mercy Health–Springfield (Ohio) Regional Medical Center, NBC affiliate WDTN reported Nov.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "NewYork-Presbyterian, Northwell to acquire VillageMD businesses",
+      "url": "https://www.beckershospitalreview.com/finance/newyork-presbyterian-northwell-to-acquire-villagemd-businesses/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-11-30",
+      "summary": "NewYork-Presbyterian Hospital and Northwell Health-GoHealth are among the buyers of VillageMD&#8217;s businesses. VillageMD, Walgreens&#8217; former primary care division, has entered into definitive agreements to sell substantially all of its urgent care, primary care and multispecialty businesses, according to a Nov.",
+      "category": "mergers_mna",
+      "categoryLabel": "Mergers & M&A"
+    },
+    {
+      "title": "New Jersey board to weigh disputed hospital closure",
+      "url": "https://www.beckershospitalreview.com/finance/new-jersey-board-to-weigh-disputed-hospital-closure/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-11-30",
+      "summary": "The New Jersey State Health Planning Board will meet Dec. 3 to consider an application to close Heights University Hospital in Jersey City, the Jersey Vindicator reported Nov.",
+      "category": "closures_layoffs",
+      "categoryLabel": "Closures & Layoffs"
+    },
+    {
+      "title": "FDA launches program to buy and test drugs from pharmacies",
+      "url": "https://www.beckershospitalreview.com/pharmacy/fda-launches-program-to-buy-and-test-drugs-from-pharmacies/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-11-30",
+      "summary": "The FDA has launched a program to buy drugs from retail pharmacies and wholesale distributors and test them for quality. The Enhanced Approach for Sampling and Testing, or EAST, combines faster screening techniques with traditional laboratory methods so the agency can test more products.",
+      "category": "quality_safety",
+      "categoryLabel": "Quality & Safety"
+    },
+    {
+      "title": "What changes when clinic capacity guides paid media strategy",
+      "url": "https://www.beckershospitalreview.com/digital-marketing/what-changes-when-clinic-capacity-guides-paid-media-strategy/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-11-30",
+      "summary": "Two immediate care clinics in the same market can need very different things from marketing. One may already be serving as many patients as it can accommodate.",
+      "category": "capacity_expansion",
+      "categoryLabel": "Capacity & Expansion"
+    },
+    {
+      "title": "How 2 ASCs built winning robotic surgery programs with hospital partners — 5 takeaways",
+      "url": "https://www.beckershospitalreview.com/strategy/how-2-ascs-built-winning-robotic-surgery-programs-with-hospital-partners-5-takeaways/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-11-30",
+      "summary": "Payers are steering procedures to ASCs, health systems are buying into them and surgeons increasingly choose where they operate. For hospitals that co-own ASCs, that raises a hard question: how to add robotic surgery at the ASC without hollowing out the hospital&#8217;s own ORs?",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "How Novant Health partnered with K Health on AI that guides patients to the right care",
+      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/how-novant-health-partnered-with-k-health-on-ai-that-guides-patients-to-the-right-care/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-11-30",
+      "summary": "A quarter of U.S.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "&#8216;What problem are you trying to solve?&#8217;: 2 CFOs on getting real returns from AI",
+      "url": "https://www.beckershospitalreview.com/finance/what-problem-are-you-trying-to-solve-2-cfos-on-getting-real-returns-from-ai/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-11-30",
+      "summary": "Health system CFOs hear a steady stream of AI pitches. Two finance chiefs said the investments that pay off start with a question many pitches skip: What problem are you trying to solve?",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "STAT+: RSNA 2026: AI draft reporting, more breast cancer prediction, and PowerScribe shakeups",
+      "url": "https://www.statnews.com/2026/11/30/rsna-in-30-seconds-ai-draft-reporting-breast-cancer-prediction-powerscribe/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-11-30",
+      "summary": "Welcome to STAT's newsletter from Radiological Society of North America's 2026 annual meeting in Chicago.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "STAT+: Medicare Advantage threats, and ‘shocking’ employer costs",
+      "url": "https://www.statnews.com/2026/11/30/medicare-advantage-2027-outlook-unitedhealth-optum-new-york-clinics/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-11-30",
+      "summary": "A Medicare Advantage vibe check, and UnitedHealth faces questions about clinic plans.",
+      "category": "policy_reimbursement",
+      "categoryLabel": "Policy & Reimbursement"
+    },
+    {
+      "title": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
+      "url": "https://www.statnews.com/2026/11/30/ebola-outbreak-congo-6000-deaths-health-worker-attacks/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-11-30",
+      "summary": "At least 6,000 people have now died in the fast-moving Ebola outbreak in eastern Congo as health workers endure attacks and misinformation.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs",
+      "url": "https://www.statnews.com/2026/11/30/biontech-hires-gsk-top-oncology-researcher-focus-on-cancer/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-11-30",
+      "summary": "BioNTech has hired GSK’s top oncology researcher to be its new chief medical officer, the latest signal that the Covid-19 vaccine developer sees its future in cancer.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "STAT+: Particle accelerator sales on the rise",
+      "url": "https://www.statnews.com/2026/11/30/biotech-news-particle-accelerator-sales-on-the-rise/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-11-30",
+      "summary": "Ion Beam Applications is already making money on the radiopharma boom by selling the machines that make the isotopes:",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "STAT+: Pharmalittle: We&#8217;re reading about trust in clinical trials, Democrats and Trump&#8217;s MFN plan, and more",
+      "url": "https://www.statnews.com/pharmalot/2026/11/30/clinical-trials-trump-democrats-drug-pricing-mfn/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-11-30",
+      "summary": "Drugmakers are taking seriously the possibility that President Trump and Democrats might agree on requiring them to lower prices",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Why it&#8217;s harder than ever to see a primary care doctor",
+      "url": "https://www.statnews.com/2026/11/30/health-news-why-its-so-hard-to-see-a-primary-care-doctor/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-11-30",
+      "summary": "Why primary care is such a mess in the United States, even when \"everything is on your side\":",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
       "title": "STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
       "url": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/?utm_campaign=rss",
       "source": "STAT News",
@@ -297,13 +460,22 @@
       "categoryLabel": "Policy & Reimbursement"
     },
     {
-      "title": "5 ways to improve your patient comms strategy, starting today",
-      "url": "https://www.healthcaredive.com/spons/5-ways-to-improve-your-patient-comms-strategy-starting-today/875435/",
+      "title": "UHS to sell South Carolina hospital to Piedmont for $500M",
+      "url": "https://www.healthcaredive.com/news/uhs-to-sell-south-carolina-hospital-to-piedmont-for-500m/875867/",
       "source": "Healthcare Dive",
       "publishedAt": "2026-11-30",
-      "summary": "<p>Missed calls cost half of healthcare practices $50,000 or more monthly. These five strategies can help you recapture that revenue.",
+      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.",
       "category": "general_market",
       "categoryLabel": "General Market"
+    },
+    {
+      "title": "In a challenging financial landscape, health systems adjust virtual care programs",
+      "url": "https://www.healthcaredive.com/news/in-a-challenging-financial-landscape-health-systems-adjust-virtual-care-pr/875570/",
+      "source": "Healthcare Dive",
+      "publishedAt": "2026-11-30",
+      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
     },
     {
       "title": "Healthcare growth isn’t always about adding more services",
@@ -311,6 +483,15 @@
       "source": "Healthcare Dive",
       "publishedAt": "2026-11-30",
       "summary": "<p>Learn how a more deliberate approach to service line strategy can help hospitals balance mission, community needs and performance.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "5 ways to improve your patient comms strategy, starting today",
+      "url": "https://www.healthcaredive.com/spons/5-ways-to-improve-your-patient-comms-strategy-starting-today/875435/",
+      "source": "Healthcare Dive",
+      "publishedAt": "2026-11-30",
+      "summary": "<p>Missed calls cost half of healthcare practices $50,000 or more monthly. These five strategies can help you recapture that revenue.",
       "category": "general_market",
       "categoryLabel": "General Market"
     },
@@ -1704,9 +1885,9 @@
       "categoryLabel": "AI & Digital Tech"
     },
     {
-      "title": "Breathing Systems Recall: Intersurgical Inc. Removes 22mm Smoothbore Breathing Tubes and Systems",
-      "summary": "Intersurgical removes 22mm Smoothbore breathing tubes and systems because connectors may detach, causing ventilation loss, brain damage, or death.",
-      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/breathing-systems-recall-intersurgical-inc-removes-22mm-smoothbore-breathing-tubes-and-systems",
+      "title": "Insulin Pump Recall: Tandem Diabetes Removes Tandem Mobi Insulin Pumps",
+      "summary": "Certain Tandem Mobi insulin pumps may generate false-positive occlusion alarms and incorrectly suspend insulin delivery.",
+      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/insulin-pump-recall-tandem-diabetes-removes-tandem-mobi-insulin-pumps",
       "source": "FDA MedWatch RSS",
       "sourceType": "rss",
       "sourceId": "fda_medwatch_rss",
@@ -1716,9 +1897,9 @@
       "categoryLabel": "AI & Digital Tech"
     },
     {
-      "title": "Insulin Pump Recall: Tandem Diabetes Removes Tandem Mobi Insulin Pumps",
-      "summary": "Certain Tandem Mobi insulin pumps may generate false-positive occlusion alarms and incorrectly suspend insulin delivery.",
-      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/insulin-pump-recall-tandem-diabetes-removes-tandem-mobi-insulin-pumps",
+      "title": "Breathing Systems Recall: Intersurgical Inc. Removes 22mm Smoothbore Breathing Tubes and Systems",
+      "summary": "Intersurgical removes 22mm Smoothbore breathing tubes and systems because connectors may detach, causing ventilation loss, brain damage, or death.",
+      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/breathing-systems-recall-intersurgical-inc-removes-22mm-smoothbore-breathing-tubes-and-systems",
       "source": "FDA MedWatch RSS",
       "sourceType": "rss",
       "sourceId": "fda_medwatch_rss",
@@ -2262,16 +2443,16 @@
       "categoryLabel": "AI & Digital Tech"
     },
     {
-      "title": "Golden State Medical Supply, Inc. Issues a Voluntary Nationwide Recall of Ibuprofen 800mg Tablets. Due to Potential Aluminum Particulate Contamination Localized on the Surface of the Tablets",
-      "summary": "FOR IMMEDIATE RELEASE – November 23, 2026, Golden State Medical Supply, Incorporated (GSMS, Inc.) - Camarillo, CA has initiated a voluntary consumer level recall of Ibuprofen 800mg Tablets (NDC 51407-841-05) Lot# GS069303 due to potential aluminum particulate contamination localized on the surface o",
-      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/golden-state-medical-supply-inc-issues-voluntary-nationwide-recall-ibuprofen-800mg-tablets-due",
+      "title": "Par Health Issues Voluntary Nationwide Recall of Certain Lots of Six Injectable Drug Products Due to the Presence of Particulate Matter",
+      "summary": "FOR IMMEDIATE RELEASE - ROCHESTER, MI– November 23, 2026 – Par Health is recalling 46 lots across six injectable drug products to the hospital/user level. This recall is being conducted due to the presence of particulate matter, identified as cellulose, polystyrene, stopper material, and aluminum th",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/par-health-issues-voluntary-nationwide-recall-certain-lots-six-injectable-drug-products-due-presence",
       "source": "FDA MedWatch RSS",
       "sourceType": "rss",
       "sourceId": "fda_medwatch_rss",
       "publishedAt": "2026-11-24",
-      "category": "general_market",
+      "category": "ai_tech",
       "relevance": 100,
-      "categoryLabel": "General Market"
+      "categoryLabel": "AI & Digital Tech"
     },
     {
       "title": "Green Lumber Holdings, LLC Issues Recall and Consumer Safety Alert",
@@ -2286,16 +2467,16 @@
       "categoryLabel": "General Market"
     },
     {
-      "title": "Par Health Issues Voluntary Nationwide Recall of Certain Lots of Six Injectable Drug Products Due to the Presence of Particulate Matter",
-      "summary": "FOR IMMEDIATE RELEASE - ROCHESTER, MI– November 23, 2026 – Par Health is recalling 46 lots across six injectable drug products to the hospital/user level. This recall is being conducted due to the presence of particulate matter, identified as cellulose, polystyrene, stopper material, and aluminum th",
-      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/par-health-issues-voluntary-nationwide-recall-certain-lots-six-injectable-drug-products-due-presence",
+      "title": "Golden State Medical Supply, Inc. Issues a Voluntary Nationwide Recall of Ibuprofen 800mg Tablets. Due to Potential Aluminum Particulate Contamination Localized on the Surface of the Tablets",
+      "summary": "FOR IMMEDIATE RELEASE – November 23, 2026, Golden State Medical Supply, Incorporated (GSMS, Inc.) - Camarillo, CA has initiated a voluntary consumer level recall of Ibuprofen 800mg Tablets (NDC 51407-841-05) Lot# GS069303 due to potential aluminum particulate contamination localized on the surface o",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/golden-state-medical-supply-inc-issues-voluntary-nationwide-recall-ibuprofen-800mg-tablets-due",
       "source": "FDA MedWatch RSS",
       "sourceType": "rss",
       "sourceId": "fda_medwatch_rss",
       "publishedAt": "2026-11-24",
-      "category": "ai_tech",
+      "category": "general_market",
       "relevance": 100,
-      "categoryLabel": "AI & Digital Tech"
+      "categoryLabel": "General Market"
     },
     {
       "title": "UHS 8-K filing - Universal Health Services, Inc.",
@@ -4654,222 +4835,6 @@
       "category": "general_market",
       "relevance": 100,
       "categoryLabel": "General Market"
-    },
-    {
-      "title": "Early Alert: B. Braun Medical Inc. Updates Use Instructions for Caresite Micro Luer Access Device",
-      "summary": "BBMI corrects Caresite devices due to issue with internal piston remaining depressed following disconnection, preventing the valve from fully closing.",
-      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-b-braun-medical-inc-updates-use-instructions-caresite-micro-luer-access-device",
-      "source": "FDA MedWatch RSS",
-      "sourceType": "rss",
-      "sourceId": "fda_medwatch_rss",
-      "publishedAt": "2026-11-19",
-      "category": "closures_layoffs",
-      "relevance": 100,
-      "categoryLabel": "Closures & Layoffs"
-    },
-    {
-      "title": "Medical Device Correction Update Luna® G3 BPAP System (Model LG3800-30VT)",
-      "summary": "React Health (3B Medical, Inc.) is providing notice of a voluntary medical device correction (recall) involving specific Luna G3 BPAP System (Model LG3800-30VT) devices due to a data handling issue that may result in incorrect therapy pressure statistical data when the device is operated with Target",
-      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/medical-device-correction-update-lunar-g3-bpap-system-model-lg3800-30vt",
-      "source": "FDA MedWatch RSS",
-      "sourceType": "rss",
-      "sourceId": "fda_medwatch_rss",
-      "publishedAt": "2026-11-19",
-      "category": "general_market",
-      "relevance": 100,
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "Early Alert: Outset Medical Updates Use Instructions for the Tablo Console and the TabloCart with Prefiltration Drawer",
-      "summary": "Outset Medical Tablo Console and TabloCart with Prefiltration Drawer power cord connections may overheat, posing fire, burn, and treatment interruption risks.",
-      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-outset-medical-updates-use-instructions-tablo-console-and-tablocart-prefiltration-drawer",
-      "source": "FDA MedWatch RSS",
-      "sourceType": "rss",
-      "sourceId": "fda_medwatch_rss",
-      "publishedAt": "2026-11-19",
-      "category": "general_market",
-      "relevance": 100,
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "Nurses at Providence St. Joseph Hospital Orange vote to join California Nurses Association",
-      "summary": "Registered nurses at Providence St. Joseph Hospital Orange in California voted overwhelmingly to join California Nurses Association in a vote tallied on Nov. 19. CNA is an affiliate of National Nurses United, the nation’s largest and fastest-growing registered nurse union.",
-      "url": "https://www.nationalnursesunited.org/press/nurses-at-providence-st-joseph-hospital-orange-vote-to-join-cna",
-      "source": "National Nurses United RSS",
-      "sourceType": "rss",
-      "sourceId": "nnu_rss",
-      "publishedAt": "2026-11-19",
-      "category": "labor_unions",
-      "relevance": 100,
-      "categoryLabel": "Labor & Unions"
-    },
-    {
-      "title": "Health and Human Services Acquisition Regulations; Correction",
-      "summary": "This document corrects technical and typographical errors in the final rule that appeared in the Federal Register on November 18, 2015, titled \"Health and Human Services Acquisition Regulations.\"",
-      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23617/health-and-human-services-acquisition-regulations-correction",
-      "source": "Federal Register - HHS",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_hhs",
-      "publishedAt": "2026-11-19",
-      "category": "mergers_mna",
-      "relevance": 100,
-      "categoryLabel": "Mergers & M&A"
-    },
-    {
-      "title": "Opinion: The U.S. lost measles elimination status. The next Congress should help restore it",
-      "url": "https://www.statnews.com/2026/11/19/measles-elimination-status-congress-should-prioritize-restoration/?utm_campaign=rss",
-      "source": "STAT News",
-      "publishedAt": "2026-11-19",
-      "summary": "Infectious disease physician and STAT “ID Consult” columnist Krutika Kuppalli offers Congress a must-do list on measles.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "Study raises doubts about combining vaccine, monoclonal antibody to protect against malaria",
-      "url": "https://www.statnews.com/2026/11/19/malaria-monoclonal-antibody-l9ls-vaccine-r21-infant-study-mali/?utm_campaign=rss",
-      "source": "STAT News",
-      "publishedAt": "2026-11-19",
-      "summary": "A monoclonal antibody holds promise in preventing malaria, but researchers found it interfered with a new vaccine when used in babies.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "STAT+: Lawmakers want U.S. biotech to outcompete China",
-      "url": "https://www.statnews.com/2026/11/19/biotech-news-lawmakers-want-us-biotech-to-outcompete-china/?utm_campaign=rss",
-      "source": "STAT News",
-      "publishedAt": "2026-11-19",
-      "summary": "Lawmakers leading the congressional BIOTech Caucus say Washington needs to act in the sector — and fast:",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "Statement of Organization, Functions, and Delegations of Authority",
-      "summary": "National Center for the Advancement of Translational Sciences of the National Institute of Health has modified its organizational structure.",
-      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23537/statement-of-organization-functions-and-delegations-of-authority",
-      "source": "Federal Register - HHS",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_hhs",
-      "publishedAt": "2026-11-19",
-      "category": "general_market",
-      "relevance": 100,
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "National Institute of Nursing Research; Notice of Meeting",
-      "summary": "",
-      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23532/national-institute-of-nursing-research-notice-of-meeting",
-      "source": "Federal Register - HHS",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_hhs",
-      "publishedAt": "2026-11-19",
-      "category": "general_market",
-      "relevance": 100,
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "National Institute of Neurological Disorders and Stroke; Notice of Meeting",
-      "summary": "",
-      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23538/national-institute-of-neurological-disorders-and-stroke-notice-of-meeting",
-      "source": "Federal Register - HHS",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_hhs",
-      "publishedAt": "2026-11-19",
-      "category": "general_market",
-      "relevance": 96,
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "Center For Scientific Review; Notice of Closed Meetings",
-      "summary": "",
-      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23536/center-for-scientific-review-notice-of-closed-meetings",
-      "source": "Federal Register - HHS",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_hhs",
-      "publishedAt": "2026-11-19",
-      "category": "general_market",
-      "relevance": 96,
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "National Institute of Neurological Disorders and Stroke; Notice of Partially Closed Meeting",
-      "summary": "",
-      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23535/national-institute-of-neurological-disorders-and-stroke-notice-of-partially-closed-meeting",
-      "source": "Federal Register - HHS",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_hhs",
-      "publishedAt": "2026-11-19",
-      "category": "general_market",
-      "relevance": 96,
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "National Institute of Neurological Disorders and Stroke; Notice of Partially Closed Meeting",
-      "summary": "",
-      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23534/national-institute-of-neurological-disorders-and-stroke-notice-of-partially-closed-meeting",
-      "source": "Federal Register - HHS",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_hhs",
-      "publishedAt": "2026-11-19",
-      "category": "general_market",
-      "relevance": 96,
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "Nurses at Providence hospital in California vote to unionize",
-      "url": "https://www.beckershospitalreview.com/hr/nurses-at-providence-hospital-in-california-vote-to-unionize/",
-      "source": "Becker's Hospital Review",
-      "publishedAt": "2026-11-19",
-      "summary": "Registered nurses at Providence St. Joseph Hospital in Orange, Calif.",
-      "category": "labor_unions",
-      "categoryLabel": "Labor & Unions"
-    },
-    {
-      "title": "Holy Cross Medical Group names vice president of ambulatory, service lines",
-      "url": "https://www.beckershospitalreview.com/hospital-executive-moves/holy-cross-medical-group-names-vice-president-of-ambulatory-service-lines/",
-      "source": "Becker's Hospital Review",
-      "publishedAt": "2026-11-19",
-      "summary": "Fort Lauderdale, Fla.-based Holy Cross Medical Group named Monica Calcines vice president of ambulatory and service lines, according to a Nov.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "Pharmacy owner sentenced to 82 months in $5.6M Medicare fraud scheme: DOJ",
-      "url": "https://www.beckershospitalreview.com/pharmacy/pharmacy-owner-sentenced-to-82-months-in-5-6m-medicare-fraud-scheme-doj/",
-      "source": "Becker's Hospital Review",
-      "publishedAt": "2026-11-19",
-      "summary": "A Michigan pharmacy owner was sentenced Nov. 17 to 82 months in prison and three years of supervised release for a $5.",
-      "category": "policy_reimbursement",
-      "categoryLabel": "Policy & Reimbursement"
-    },
-    {
-      "title": "HIPAA Privacy Rule: Changes To Support Coordinated Care and Individual Engagement and Reduce Regulatory Burdens",
-      "summary": "The Department of Health and Human Services (HHS or \"Department\") is issuing this final rule to modify the Standards for Privacy of Individually Identifiable Health Information (\"Privacy Rule\") under the Health Insurance Portability and Accountability Act of 1996 (HIPAA) and the Health Information Technology for Economic and Clinical Health (HITECH) Act. These modifications address standards that may impede the nationwide transition to value-based health care by limiting or discouraging individual access or care coordination and case management or posing other unnecessary burdens. The modifications in this final rule promote the essential sharing of individuals' protected health information (PHI) for care coordination and individual engagement while continuing to protect its privacy and security.",
-      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23429/hipaa-privacy-rule-changes-to-support-coordinated-care-and-individual-engagement-and-reduce",
-      "source": "Federal Register - HHS",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_hhs",
-      "publishedAt": "2026-11-19",
-      "category": "policy_reimbursement",
-      "relevance": 100,
-      "categoryLabel": "Policy & Reimbursement"
-    },
-    {
-      "title": "UMass Memorial&#8217;s retiring CFO on the bet that paid off, and advice he&#8217;s passing on",
-      "url": "https://www.beckershospitalreview.com/finance/umass-memorials-retiring-cfo-on-the-bet-that-paid-off-and-advice-hes-passing-on/",
-      "source": "Becker's Hospital Review",
-      "publishedAt": "2026-11-19",
-      "summary": "Sergio Melgar, who has served as CFO of Worcester, Mass.-based UMass Memorial Health for nearly 13 years, will retire in January.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "Rethinking the health system network of the future — 5 takeaways from an ECG executive roundtable",
-      "url": "https://www.beckershospitalreview.com/hr/rethinking-the-health-system-network-of-the-future-5-takeaways-from-an-ecg-executive-roundtable/",
-      "source": "Becker's Hospital Review",
-      "publishedAt": "2026-11-19",
-      "summary": "Health system leaders are making capital, workforce and technology decisions today for a care delivery model that may look materially different in a decade. An ECG-led roundtable tested a set of premises about that future against what executives are already doing.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
     }
   ]
 }
