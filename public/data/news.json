@@ -1,101 +1,101 @@
 {
-  "lastUpdated": "2026-12-01T04:34:16.709Z",
+  "lastUpdated": "2026-12-01T23:39:32.744Z",
   "scope": "US healthcare",
   "retentionDays": 90,
   "maxArticles": 500,
   "sourceHealth": {
     "totalSources": 10,
-    "staleSources": 5,
-    "healthySources": 5,
+    "staleSources": 2,
+    "healthySources": 8,
     "sources": [
       {
         "source": "Fierce Healthcare",
-        "articleCount": 280,
-        "latestPublishedAt": "2026-11-30T00:00:00.000Z",
-        "staleHours": 28,
-        "status": "ok"
-      },
-      {
-        "source": "Becker's Hospital Review",
-        "articleCount": 72,
-        "latestPublishedAt": "2026-11-30T00:00:00.000Z",
-        "staleHours": 28,
+        "articleCount": 259,
+        "latestPublishedAt": "2026-12-01T00:00:00.000Z",
+        "staleHours": 23,
         "status": "ok"
       },
       {
         "source": "STAT News",
-        "articleCount": 65,
+        "articleCount": 76,
         "latestPublishedAt": "2026-12-01T00:00:00.000Z",
-        "staleHours": 4,
+        "staleHours": 23,
+        "status": "ok"
+      },
+      {
+        "source": "Becker's Hospital Review",
+        "articleCount": 75,
+        "latestPublishedAt": "2026-12-01T00:00:00.000Z",
+        "staleHours": 23,
         "status": "ok"
       },
       {
         "source": "Federal Register - HHS",
-        "articleCount": 35,
-        "latestPublishedAt": "2026-11-30T00:00:00.000Z",
-        "staleHours": 28,
+        "articleCount": 37,
+        "latestPublishedAt": "2026-12-01T00:00:00.000Z",
+        "staleHours": 23,
         "status": "ok"
       },
       {
         "source": "Healthcare Dive",
-        "articleCount": 19,
-        "latestPublishedAt": "2026-11-30T00:00:00.000Z",
-        "staleHours": 28,
+        "articleCount": 23,
+        "latestPublishedAt": "2026-12-01T00:00:00.000Z",
+        "staleHours": 23,
         "status": "ok"
       },
       {
-        "source": "Federal Register - CMS",
-        "articleCount": 10,
-        "latestPublishedAt": "2026-11-27T00:00:00.000Z",
-        "staleHours": 100,
-        "status": "stale"
-      },
-      {
         "source": "FDA MedWatch RSS",
-        "articleCount": 10,
-        "latestPublishedAt": "2026-11-25T00:00:00.000Z",
-        "staleHours": 148,
-        "status": "stale"
+        "articleCount": 13,
+        "latestPublishedAt": "2026-12-01T00:00:00.000Z",
+        "staleHours": 23,
+        "status": "ok"
       },
       {
         "source": "Federal Register - FDA",
-        "articleCount": 7,
-        "latestPublishedAt": "2026-11-25T00:00:00.000Z",
-        "staleHours": 148,
+        "articleCount": 8,
+        "latestPublishedAt": "2026-11-27T00:00:00.000Z",
+        "staleHours": 119,
         "status": "stale"
       },
       {
-        "source": "SEC Healthcare Filings",
-        "articleCount": 1,
-        "latestPublishedAt": "2026-11-24T00:00:00.000Z",
-        "staleHours": 172,
+        "source": "Federal Register - CMS",
+        "articleCount": 5,
+        "latestPublishedAt": "2026-11-27T00:00:00.000Z",
+        "staleHours": 119,
         "status": "stale"
       },
       {
         "source": "National Nurses United RSS",
-        "articleCount": 1,
-        "latestPublishedAt": "2026-11-20T00:00:00.000Z",
-        "staleHours": 268,
-        "status": "stale"
+        "articleCount": 2,
+        "latestPublishedAt": "2026-12-01T00:00:00.000Z",
+        "staleHours": 23,
+        "status": "ok"
+      },
+      {
+        "source": "SEC Healthcare Filings",
+        "articleCount": 2,
+        "latestPublishedAt": "2026-12-01T00:00:00.000Z",
+        "staleHours": 23,
+        "status": "ok"
       }
     ]
   },
   "categoryCoverage": {
     "closures_layoffs": {
       "label": "Closures & Layoffs",
-      "count": 19
+      "count": 21
     },
     "mergers_mna": {
       "label": "Mergers & M&A",
-      "count": 4
+      "count": 5
     },
     "labor_unions": {
       "label": "Labor & Unions",
-      "count": 8
+      "count": 9
     },
     "policy_reimbursement": {
       "label": "Policy & Reimbursement",
-      "count": 105
+      "count": 95
     },
     "quality_safety": {
       "label": "Quality & Safety",
@@ -107,19 +107,16 @@
     },
     "ai_tech": {
       "label": "AI & Digital Tech",
-      "count": 190
+      "count": 185
     },
     "general_market": {
       "label": "General Market",
-      "count": 156
+      "count": 167
     }
   },
   "quality": {
-    "status": "warning",
-    "failedChecks": [
-      "minArticles24h",
-      "maxStaleSources"
-    ],
+    "status": "pass",
+    "failedChecks": [],
     "checks": {
       "minUniqueSources": {
         "threshold": 8,
@@ -128,8 +125,8 @@
       },
       "minArticles24h": {
         "threshold": 20,
-        "actual": 1,
-        "pass": false
+        "actual": 39,
+        "pass": true
       },
       "minRequiredCategoriesCovered": {
         "threshold": 4,
@@ -138,12 +135,309 @@
       },
       "maxStaleSources": {
         "threshold": 2,
-        "actual": 5,
-        "pass": false
+        "actual": 2,
+        "pass": true
       }
     }
   },
   "articles": [
+    {
+      "title": "Current List of HHS-Certified Laboratories and Instrumented Initial Testing Facilities Which Meet Minimum Standards To Engage in Urine and Oral Fluid Drug Testing for Federal Agencies",
+      "summary": "The Department of Health and Human Services (HHS) provides notice of the laboratories and Instrumented Initial Testing Facilities (IITFs) currently certified to meet the standards of the Mandatory Guidelines for Federal Workplace Drug Testing Programs (Mandatory Guidelines) using Urine and the laboratories currently certified to meet the standards of the Mandatory Guidelines using Oral Fluid.",
+      "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24358/current-list-of-hhs-certified-laboratories-and-instrumented-initial-testing-facilities-which-meet",
+      "source": "Federal Register - HHS",
+      "sourceType": "federal_register",
+      "sourceId": "federal_register_hhs",
+      "publishedAt": "2026-12-01",
+      "category": "policy_reimbursement",
+      "relevance": 100,
+      "categoryLabel": "Policy & Reimbursement"
+    },
+    {
+      "title": "Proposed Information Collection Activity; Advance Planning Document Process",
+      "summary": "The Department of Health and Human Services, Administration for Children and Families (ACF), Office of Child Support Enforcement (OCSE), proposes to extend approval for the Advance Planning Document (APD) Process (Office of Management and Budget #: 0970-0417, expiration March 31, 2027) for 3 years. ACF has updated the burden estimates to better reflect the anticipated number and frequency of responses and the estimated time required to prepare APD submissions. The proposed annual burden is 6,398.5 hours, a 30.14 percent decrease from the currently approved 9,158.5 annual burden hours.",
+      "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24351/proposed-information-collection-activity-advance-planning-document-process",
+      "source": "Federal Register - HHS",
+      "sourceType": "federal_register",
+      "sourceId": "federal_register_hhs",
+      "publishedAt": "2026-12-01",
+      "category": "general_market",
+      "relevance": 100,
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Hemodialysis Bloodline Set Recall: B. Braun Medical Inc. Removes Streamline Bloodline Set for Dialog+",
+      "summary": "The dialyzer connector may not be attached appropriately, resulting in leaking and potential blood loss.",
+      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/hemodialysis-bloodline-set-recall-b-braun-medical-inc-removes-streamline-bloodline-set-dialog",
+      "source": "FDA MedWatch RSS",
+      "sourceType": "rss",
+      "sourceId": "fda_medwatch_rss",
+      "publishedAt": "2026-12-01",
+      "category": "general_market",
+      "relevance": 100,
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Nation’s largest nurses union demands Schumer support bold changes on health care, immigration",
+      "summary": "Following the Nov. 3 election, National Nurses United endorsed U.S. Senator Chris Van Hollen, D-Md., as the next Senate majority leader. Nurses and voters across the country voted for bold, new leadership to advance systemic change to guarantee health care, abolish ICE, end illegal wars, and make billionaires pay their fair share.",
+      "url": "https://www.nationalnursesunited.org/press/nnu-demands-schumer-support-bold-changes-on-health-care-and-immigration",
+      "source": "National Nurses United RSS",
+      "sourceType": "rss",
+      "sourceId": "nnu_rss",
+      "publishedAt": "2026-12-01",
+      "category": "labor_unions",
+      "relevance": 100,
+      "categoryLabel": "Labor & Unions"
+    },
+    {
+      "title": "Electric Bed Recall: Medline Removes or Corrects All Medline Brand Beds and Accessories",
+      "summary": "Medline removes or corrects all brand beds & accessories due to fire, electrical overheating, entrapment & asphyxiation risks. Risk of serious injury or death.",
+      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/electric-bed-recall-medline-removes-or-corrects-all-medline-brand-beds-and-accessories",
+      "source": "FDA MedWatch RSS",
+      "sourceType": "rss",
+      "sourceId": "fda_medwatch_rss",
+      "publishedAt": "2026-12-01",
+      "category": "capacity_expansion",
+      "relevance": 98,
+      "categoryLabel": "Capacity & Expansion"
+    },
+    {
+      "title": "Center for Scientific Review; Amended Notice of Meeting",
+      "summary": "",
+      "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24366/center-for-scientific-review-amended-notice-of-meeting",
+      "source": "Federal Register - HHS",
+      "sourceType": "federal_register",
+      "sourceId": "federal_register_hhs",
+      "publishedAt": "2026-12-01",
+      "category": "general_market",
+      "relevance": 96,
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "National Institute of Allergy and Infectious Diseases; Notice of Meeting",
+      "summary": "",
+      "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24364/national-institute-of-allergy-and-infectious-diseases-notice-of-meeting",
+      "source": "Federal Register - HHS",
+      "sourceType": "federal_register",
+      "sourceId": "federal_register_hhs",
+      "publishedAt": "2026-12-01",
+      "category": "general_market",
+      "relevance": 96,
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Proposed Information Collection Activity; Tribal Maternal, Infant, and Early Childhood Home Visiting Program: Development and Implementation Grants Community Needs and Readiness Assessment Guidance and Implementation Plan Guidance",
+      "summary": "The Administration for Children and Families (ACF), Office of Early Childhood Development (ECD), is requesting revisions to the Tribal Maternal, Infant, and Early Childhood Home Visiting (MIECHV) Program: Development and Implementation Grants (DIG) Community Needs and Readiness Assessment (CNRA) Guidance and Implementation Plan (IP) Guidance (Office of Management and Budget #: 0970-0611; expiration July 31, 2028) and a 3-year extension of approval.",
+      "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24352/proposed-information-collection-activity-tribal-maternal-infant-and-early-childhood-home-visiting",
+      "source": "Federal Register - HHS",
+      "sourceType": "federal_register",
+      "sourceId": "federal_register_hhs",
+      "publishedAt": "2026-12-01",
+      "category": "general_market",
+      "relevance": 96,
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "HUM 8-K filing - Humana Inc.",
+      "summary": "Humana Inc. filed 8-K with the SEC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/49071/000004907126000072/hum-20261201.htm",
+      "source": "SEC Healthcare Filings",
+      "sourceType": "sec_filings",
+      "sourceId": "sec_healthcare_filings",
+      "publishedAt": "2026-12-01",
+      "category": "general_market",
+      "relevance": 85,
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Brooks Rehabilitation to purchase 12 acres for Jacksonville hospital",
+      "url": "https://www.beckershospitalreview.com/post-acute/brooks-rehabilitation-to-purchase-12-acres-for-jacksonville-hospital/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-01",
+      "summary": "Jacksonville, Fla.-based Brooks Rehabilitation is under contract to buy 12 acres in Jacksonville for a future inpatient rehabilitation hospital, according to a Nov.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "18 MU Health Care workers potentially exposed to measles",
+      "url": "https://www.beckershospitalreview.com/quality/18-mu-health-care-workers-potentially-exposed-to-measles/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-01",
+      "summary": "Eighteen employees at Columbia, Mo.-based MU Health Care were potentially exposed to measles in University Hospital&#8217;s emergency department, the system confirmed in a Dec.",
+      "category": "mergers_mna",
+      "categoryLabel": "Mergers & M&A"
+    },
+    {
+      "title": "&#8216;We are being aggressive&#8217;: CommonSpirit turns up the heat on payers after Conifer exit",
+      "url": "https://www.beckershospitalreview.com/finance/we-are-being-aggressive-commonspirit-turns-up-the-heat-on-payers-after-conifer-exit/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-01",
+      "summary": "Chicago-based CommonSpirit Health is taking a harder line with payers, pairing tougher contract terms with a newly insourced revenue cycle as it strives to recover reimbursement that strong volumes have not. &#8220;We are being aggressive on the payer side,&#8221; Senior Executive Vice President and CFO Michael Browning said during the system&#8217;s first-quarter investor call on [&#8230;] The post &#8216;We are being aggressive&#8217;: CommonSpirit turns up the heat on payers after Conifer exit appeared first on Becker&#039;s Hospital Review | Healthcare News & Analysis.",
+      "category": "policy_reimbursement",
+      "categoryLabel": "Policy & Reimbursement"
+    },
+    {
+      "title": "California hospital CFO exits",
+      "url": "https://www.beckershospitalreview.com/hospital-executive-moves/california-hospital-cfo-exits/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-01",
+      "summary": "Joe Nocie is exiting his role as CFO of Palmdale (Calif.) Regional Medical Center, according to a Nov.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Florida hospital faces 6-month closure, 316 temporary layoffs",
+      "url": "https://www.beckershospitalreview.com/finance/florida-hospital-to-close-for-6-months-after-flooding-affecting-316-employees/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-01",
+      "summary": "Melbourne, Fla.-based Sea Pines Rehabilitation Hospital will place 316 employees on temporary layoff after flooding forced the facility to close, according to a Nov.",
+      "category": "closures_layoffs",
+      "categoryLabel": "Closures & Layoffs"
+    },
+    {
+      "title": "New York safety-net hospital plans to move to new nonprofit, seeks partners amid turnaround",
+      "url": "https://www.beckershospitalreview.com/finance/new-york-safety-net-hospital-plans-to-move-to-new-nonprofit-seeks-partners-amid-turnaround/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-01",
+      "summary": "Nassau Health Care Corp., the public safety-net operator of Nassau University Medical Center in East Meadow, N.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Where revenue cycle leaders draw the line on AI",
+      "url": "https://www.beckershospitalreview.com/finance/revenue-cycle-management/where-revenue-cycle-leaders-draw-the-line-on-ai/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-01",
+      "summary": "When an AI tool codes a claim wrong or misses a prior authorization, someone has to own the mistake. For revenue cycle leaders, deciding who that someone is has become one of the harder calls of the AI era.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "Atrium hospital president heads to Novant",
+      "url": "https://www.beckershospitalreview.com/hospital-executive-moves/atrium-hospital-president-heads-to-novant/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-01",
+      "summary": "Winston-Salem, N.C.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "UCSF Health names CNO",
+      "url": "https://www.beckershospitalreview.com/hospital-executive-moves/california-system-leader-joins-ucsf-health-as-cno/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-01",
+      "summary": "San Francisco-based UCSF Health recently welcomed Terrance Shaw, RN, as chief nursing officer.&#160; He joined the eight-hospital system after serving Oakland, Calif.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Why Health IT Investments Stall After Go-Live, and What Leading Systems Do Differently",
+      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/why-health-it-investments-stall-after-go-live-and-what-leading-systems-do-differently/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-01",
+      "summary": "Health systems have invested heavily in digital infrastructure: EHRs, revenue cycle platforms, patient engagement tools, and, increasingly, AI. Those investments are planned, budgeted, and governed with rigor.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "Dengue fever infections have jumped since 2000, new report shows",
+      "url": "https://www.statnews.com/2026/12/01/dengue-fever-infections-increase-climate-change-urbanization-lancet/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-12-01",
+      "summary": "The viral infection dengue is spreading more rapidly — and widely — as the world warms and urbanizes, a worrisome trend.",
+      "category": "quality_safety",
+      "categoryLabel": "Quality & Safety"
+    },
+    {
+      "title": "STAT+: What to know about RFK Jr.’s new picks to lead the FDA",
+      "url": "https://www.statnews.com/2026/12/01/fda-new-leadership-sara-brenner-jeff-vacirca-what-to-know/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-12-01",
+      "summary": "Sara Brenner and Jeff Vacirca are MAHA-aligned doctors set to take on major roles at the FDA.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Opinion: Our new research shows there is a path out of distrust in public health",
+      "url": "https://www.statnews.com/2026/12/01/americans-trust-public-health-research-survey-republicans-transprency/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-12-01",
+      "summary": "“There is a path for public health officials to rebuild trust, however tenuous and conditional,” write Patrick Ruffini and J. Stephen Morrison.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "STAT+: The FDA&#8217;s approach to regulating generative AI in radiology remains an &#8216;open question&#8217;",
+      "url": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-12-01",
+      "summary": "FDA representatives faced questions about the agency's approach to regulating AI, during a major radiology conference in Chicago.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "STAT+: A profile of Judy Faulkner, and a new FDA leader",
+      "url": "https://www.statnews.com/2026/12/01/judy-faulkner-epic-systems-profile-sara-brenner-fda-acting-commissioner-dc-diagnosis/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-12-01",
+      "summary": "RFK Jr. taps a new team to lead the FDA, and a deep dive on the CEO of Epic Systems.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "STAT+: At Epic, Judy Faulkner is firmly in control",
+      "url": "https://www.statnews.com/2026/12/01/epic-judy-faulkner-is-firmly-in-control-health-tech/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-12-01",
+      "summary": "In this edition of STAT Health Tech: A profile of Epic CEO, Judy Faulkner, DEA finalizes telemedicine rule, and updates from RSNA 2026.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "STAT+: Pharmalittle: We&#8217;re reading about an acting FDA commish, a potential Keytruda rival, and more",
+      "url": "https://www.statnews.com/pharmalot/2026/12/01/acting-fda-commissioner-sara-brenner-potential-keytruda-rival/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-12-01",
+      "summary": "Sara Brenner, a preventive medicine physician and ally of the MAHA movement, has been appointed acting head of the FDA",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "STAT+: FDA sees Candel&#8217;s prostate cancer data as insufficient",
+      "url": "https://www.statnews.com/2026/12/01/biotech-news-fda-sees-candel-prostate-cancer-data-as-insufficient/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-12-01",
+      "summary": "The FDA told Candel Therapeutics that the company's proposed application for its prostate cancer drug is insufficient. Here's why.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Opinion: Doctors in training have to get out of the classroom and into the living room",
+      "url": "https://www.statnews.com/2026/12/01/community-engaged-medical-education-training/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-12-01",
+      "summary": "“‘Community-engaged medical education’ is the way to train, and forge, a new kind of 21st-century doctor,” writes medical school dean Jeffrey Boscamp.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "STAT+: Epic Systems is the house that Judy Faulkner built. She intends to defend it",
+      "url": "https://www.statnews.com/2026/12/01/judy-faulkner-epic-systems-power-control-conflict/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-12-01",
+      "summary": "Judith Faulker, the revered longtime CEO of Epic, has shepherded the electronic health records giant to industry dominance.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "STAT+: Their loved one changed, and they didn’t know why. A chance meeting at a bar gave them closure",
+      "url": "https://www.statnews.com/2026/12/01/cte-study-boston-university-diagnosis-living-people/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-12-01",
+      "summary": "Their loved one changed, and they didn’t know why. A chance meeting at a bar gave them the closure they needed.",
+      "category": "closures_layoffs",
+      "categoryLabel": "Closures & Layoffs"
+    },
     {
       "title": "STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA",
       "url": "https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/?utm_campaign=rss",
@@ -152,6 +446,78 @@
       "summary": "Sara Brenner has been appointed as acting head of the Food and Drug Administration, health secretary Robert F. Kennedy Jr.",
       "category": "general_market",
       "categoryLabel": "General Market"
+    },
+    {
+      "title": "Sara Brenner again tapped to lead FDA as ‘acting’ commissioner",
+      "url": "https://www.healthcaredive.com/news/sara-brenner-fda-acting-commissioner-heidi-overton/876014/",
+      "source": "Healthcare Dive",
+      "publishedAt": "2026-12-01",
+      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "VillageMD sells ‘substantially all’ clinics in final Walgreens breakup",
+      "url": "https://www.healthcaredive.com/news/villagemd-sells-substantially-all-clinics-in-final-walgreens-breakup/875995/",
+      "source": "Healthcare Dive",
+      "publishedAt": "2026-12-01",
+      "summary": "<p>NewYork-Presbyterian, Northwell Health and others will take over the primary care network's facilities, closing out Walgreens' $5.2 billion retail health bet.",
+      "category": "closures_layoffs",
+      "categoryLabel": "Closures & Layoffs"
+    },
+    {
+      "title": "Oracle Health chairman steps down",
+      "url": "https://www.healthcaredive.com/news/david-feinberg-oracle-health-chairman-steps-down/875967/",
+      "source": "Healthcare Dive",
+      "publishedAt": "2026-12-01",
+      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "Tenor Health’s Pennsylvania hospital turnaround ends in bankruptcy",
+      "url": "https://www.healthcaredive.com/news/tenors-pa-hospital-turnaround-ends-in-bankruptcy/875959/",
+      "source": "Healthcare Dive",
+      "publishedAt": "2026-12-01",
+      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.",
+      "category": "closures_layoffs",
+      "categoryLabel": "Closures & Layoffs"
+    },
+    {
+      "title": "Chutes & Ladders—Oracle Chairman David Feinberg steps down; Care New England names next CEO",
+      "url": "https://www.fiercehealthcare.com/providers/chutes-ladders-2026-hires-departures-firings-retirements-ceo-executives-healthcare",
+      "source": "Fierce Healthcare",
+      "publishedAt": "2026-12-01",
+      "summary": "Welcome to this week's Chutes &amp; Ladders, our roundup of hirings, firings and retirings throughout the industry. Please submit the good news—or the bad—from your shop, and we will feature it here at the end of each week.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "MAHA-backed Sara Brenner tapped to replace Kyle Diamantas as acting FDA commissioner",
+      "url": "https://www.fiercehealthcare.com/biotech/secretary-kennedy-taps-sara-brenner-new-acting-fda-commissioner",
+      "source": "Fierce Healthcare",
+      "publishedAt": "2026-12-01",
+      "summary": "Sara Brenner, M.D.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "DEA final rule creates long-awaited special registration for telemedicine prescribing of controlled substances",
+      "url": "https://www.fiercehealthcare.com/health-tech/dea-final-rule-creates-special-registration-telemedicine-prescribing-controlled",
+      "source": "Fierce Healthcare",
+      "publishedAt": "2026-12-01",
+      "summary": "The DEA finalized a long-awaited special registration pathway allowing qualified clinicians to prescribe controlled substances via telehealth without an initial in-person visit, while imposing new registration, record-keeping and monitoring requirements to guard against inappropriate prescribing and diversion.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "The GLP-1 Bridge program has an awareness problem, survey finds",
+      "url": "https://www.fiercehealthcare.com/regulatory/glp-1-bridge-program-has-awareness-problem-survey-finds",
+      "source": "Fierce Healthcare",
+      "publishedAt": "2026-12-01",
+      "summary": "The GLP-1 Bridge program offers a path to coverage for seniors, but many still are unaware that it's available, according to a new survey.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
     },
     {
       "title": "Further Reducing Bureaucracy and Burden in Part 1370",
@@ -247,6 +613,18 @@
       "publishedAt": "2026-11-30",
       "category": "ai_tech",
       "relevance": 100,
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "Spring Wire Guide Recall: Arrow International Removes Products Containing Spring Wire Guide Components",
+      "summary": "Spring Wire Guides containing hydrophilic coating may detach and release particles into the bloodstream, risking embolism.",
+      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/spring-wire-guide-recall-arrow-international-removes-products-containing-spring-wire-guide",
+      "source": "FDA MedWatch RSS",
+      "sourceType": "rss",
+      "sourceId": "fda_medwatch_rss",
+      "publishedAt": "2026-11-30",
+      "category": "ai_tech",
+      "relevance": 98,
       "categoryLabel": "AI & Digital Tech"
     },
     {
@@ -1234,9 +1612,9 @@
       "title": "Individualized Human Genome Editing Products: Considerations for BLA Submission and Postapproval Management; Draft Guidance for Industry; Extension of Comment Period",
       "summary": "The Food and Drug Administration (FDA or the Agency) is extending the comment period for the draft guidance for industry titled \"Individualized Human Genome Editing Products: Considerations for BLA Submission and Postapproval Management\" that appeared in the Federal Register of October 28, 2026. In the notice of availability for the draft guidance, FDA requested comments on the draft guidance. The Agency is taking this action in response to requests for an extension to allow interested persons additional time to submit comments.",
       "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24021/individualized-human-genome-editing-products-considerations-for-bla-submission-and-postapproval",
-      "source": "Federal Register - HHS",
+      "source": "Federal Register - FDA",
       "sourceType": "federal_register",
-      "sourceId": "federal_register_hhs",
+      "sourceId": "federal_register_fda",
       "publishedAt": "2026-11-27",
       "category": "ai_tech",
       "relevance": 100,
@@ -1828,9 +2206,9 @@
       "title": "Over-the-Counter Monograph Order Requests: Format and Content; Guidance for Industry; Availability",
       "summary": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance for industry titled \"Over-the- Counter Monograph Order Requests: Format and Content.\" This guidance provides recommendations on the format and content of the information that a requestor should provide in an over-the-counter (OTC) monograph order request (OMOR) and identifies relevant guidance documents to assist requestors in preparing their OMORs. This guidance finalizes the draft guidance titled \"Over-the-Counter Monograph Order Requests (OMORs): Format and Content\" issued on April 13, 2023.",
       "url": "https://www.federalregister.gov/documents/2026/11/25/2026-24015/over-the-counter-monograph-order-requests-format-and-content-guidance-for-industry-availability",
-      "source": "Federal Register - HHS",
+      "source": "Federal Register - FDA",
       "sourceType": "federal_register",
-      "sourceId": "federal_register_hhs",
+      "sourceId": "federal_register_fda",
       "publishedAt": "2026-11-25",
       "category": "ai_tech",
       "relevance": 100,
@@ -1840,9 +2218,9 @@
       "title": "VIAVI Solutions; Filing of Color Additive Petition",
       "summary": "The Food and Drug Administration (FDA or we) is announcing that we have filed a color additive petition, submitted by VIAVI Solutions, proposing that the color additive regulations be amended to provide for the safe use of magnesium fluoride-aluminum flake for use in nail polish at a maximum level of 16 percent of the final product.",
       "url": "https://www.federalregister.gov/documents/2026/11/25/2026-24009/viavi-solutions-filing-of-color-additive-petition",
-      "source": "Federal Register - HHS",
+      "source": "Federal Register - FDA",
       "sourceType": "federal_register",
-      "sourceId": "federal_register_hhs",
+      "sourceId": "federal_register_fda",
       "publishedAt": "2026-11-25",
       "category": "ai_tech",
       "relevance": 100,
@@ -1861,18 +2239,6 @@
       "categoryLabel": "AI & Digital Tech"
     },
     {
-      "title": "Early Alert: Heraeus Medical Components Removes Vascular Guidewires",
-      "summary": "Vascular guidewire coating may displace or detach and enter patient bloodstream.",
-      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-heraeus-medical-components-removes-vascular-guidewires",
-      "source": "FDA MedWatch RSS",
-      "sourceType": "rss",
-      "sourceId": "fda_medwatch_rss",
-      "publishedAt": "2026-11-25",
-      "category": "general_market",
-      "relevance": 100,
-      "categoryLabel": "General Market"
-    },
-    {
       "title": "Early Alert: ICU Medical Removes Portex Endotracheal Tubes",
       "summary": "Certain Portex Endotracheal Tubes removed due to material softness issue that may lead to delays and issues with intubation.",
       "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-icu-medical-removes-portex-endotracheal-tubes",
@@ -1885,9 +2251,21 @@
       "categoryLabel": "AI & Digital Tech"
     },
     {
-      "title": "Insulin Pump Recall: Tandem Diabetes Removes Tandem Mobi Insulin Pumps",
-      "summary": "Certain Tandem Mobi insulin pumps may generate false-positive occlusion alarms and incorrectly suspend insulin delivery.",
-      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/insulin-pump-recall-tandem-diabetes-removes-tandem-mobi-insulin-pumps",
+      "title": "Early Alert: Heraeus Medical Components Removes Vascular Guidewires",
+      "summary": "Vascular guidewire coating may displace or detach and enter patient bloodstream.",
+      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-heraeus-medical-components-removes-vascular-guidewires",
+      "source": "FDA MedWatch RSS",
+      "sourceType": "rss",
+      "sourceId": "fda_medwatch_rss",
+      "publishedAt": "2026-11-25",
+      "category": "general_market",
+      "relevance": 100,
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Breathing Systems Recall: Intersurgical Inc. Removes 22mm Smoothbore Breathing Tubes and Systems",
+      "summary": "Intersurgical removes 22mm Smoothbore breathing tubes and systems because connectors may detach, causing ventilation loss, brain damage, or death.",
+      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/breathing-systems-recall-intersurgical-inc-removes-22mm-smoothbore-breathing-tubes-and-systems",
       "source": "FDA MedWatch RSS",
       "sourceType": "rss",
       "sourceId": "fda_medwatch_rss",
@@ -1897,9 +2275,9 @@
       "categoryLabel": "AI & Digital Tech"
     },
     {
-      "title": "Breathing Systems Recall: Intersurgical Inc. Removes 22mm Smoothbore Breathing Tubes and Systems",
-      "summary": "Intersurgical removes 22mm Smoothbore breathing tubes and systems because connectors may detach, causing ventilation loss, brain damage, or death.",
-      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/breathing-systems-recall-intersurgical-inc-removes-22mm-smoothbore-breathing-tubes-and-systems",
+      "title": "Insulin Pump Recall: Tandem Diabetes Removes Tandem Mobi Insulin Pumps",
+      "summary": "Certain Tandem Mobi insulin pumps may generate false-positive occlusion alarms and incorrectly suspend insulin delivery.",
+      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/insulin-pump-recall-tandem-diabetes-removes-tandem-mobi-insulin-pumps",
       "source": "FDA MedWatch RSS",
       "sourceType": "rss",
       "sourceId": "fda_medwatch_rss",
@@ -2443,18 +2821,6 @@
       "categoryLabel": "AI & Digital Tech"
     },
     {
-      "title": "Par Health Issues Voluntary Nationwide Recall of Certain Lots of Six Injectable Drug Products Due to the Presence of Particulate Matter",
-      "summary": "FOR IMMEDIATE RELEASE - ROCHESTER, MI– November 23, 2026 – Par Health is recalling 46 lots across six injectable drug products to the hospital/user level. This recall is being conducted due to the presence of particulate matter, identified as cellulose, polystyrene, stopper material, and aluminum th",
-      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/par-health-issues-voluntary-nationwide-recall-certain-lots-six-injectable-drug-products-due-presence",
-      "source": "FDA MedWatch RSS",
-      "sourceType": "rss",
-      "sourceId": "fda_medwatch_rss",
-      "publishedAt": "2026-11-24",
-      "category": "ai_tech",
-      "relevance": 100,
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
       "title": "Green Lumber Holdings, LLC Issues Recall and Consumer Safety Alert",
       "summary": "COSTA MESA, Calif., Nov. 19, 2026 /PRNewswire/ -- Green Lumber Holdings, LLC (\"Green Lumber\") is recalling lot GL01 (expiration 09/27) of Green Lumber Natural Fuel For Men due to undeclared tadalafil. Green Lumber will initiate the recall on November 19, 2026, to the consumer level.",
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/green-lumber-holdings-llc-issues-recall-and-consumer-safety-alert",
@@ -2477,6 +2843,18 @@
       "category": "general_market",
       "relevance": 100,
       "categoryLabel": "General Market"
+    },
+    {
+      "title": "Par Health Issues Voluntary Nationwide Recall of Certain Lots of Six Injectable Drug Products Due to the Presence of Particulate Matter",
+      "summary": "FOR IMMEDIATE RELEASE - ROCHESTER, MI– November 23, 2026 – Par Health is recalling 46 lots across six injectable drug products to the hospital/user level. This recall is being conducted due to the presence of particulate matter, identified as cellulose, polystyrene, stopper material, and aluminum th",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/par-health-issues-voluntary-nationwide-recall-certain-lots-six-injectable-drug-products-due-presence",
+      "source": "FDA MedWatch RSS",
+      "sourceType": "rss",
+      "sourceId": "fda_medwatch_rss",
+      "publishedAt": "2026-11-24",
+      "category": "ai_tech",
+      "relevance": 100,
+      "categoryLabel": "AI & Digital Tech"
     },
     {
       "title": "UHS 8-K filing - Universal Health Services, Inc.",
@@ -4463,378 +4841,6 @@
       "summary": "The Leapfrog Group, a national organization that assesses hospitals on patient safety and quality, is considering scoring and reporting on emergency department boarding, as well as other changes to its 2027 survey.&#160; On Nov.",
       "category": "quality_safety",
       "categoryLabel": "Quality & Safety"
-    },
-    {
-      "title": "UPMC leans on hub-and-spoke model after Sharon Regional closure",
-      "url": "https://www.beckershospitalreview.com/finance/upmc-leans-on-hub-and-spoke-model-after-sharon-regional-closure/",
-      "source": "Becker's Hospital Review",
-      "publishedAt": "2026-11-20",
-      "summary": "Pittsburgh-based UPMC is leaning on a hub-and-spoke model, expanded staffing and more centralized specialty services to absorb patient demand following the closure of Sharon (Pa.) Regional Medical Center.",
-      "category": "closures_layoffs",
-      "categoryLabel": "Closures & Layoffs"
-    },
-    {
-      "title": "Ochsner Health reports data breach involving 2 employee accounts",
-      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/ochsner-health-reports-data-breach-involving-2-employee-accounts/",
-      "source": "Becker's Hospital Review",
-      "publishedAt": "2026-11-20",
-      "summary": "New Orleans-based Ochsner Health is notifying individuals of a data breach after an unauthorized party accessed two employee accounts and downloaded files that may contain personal and health information. The health system learned of the incident Oct.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "HHS rolls out dispute resolution portal: 4 things to know",
-      "url": "https://www.beckershospitalreview.com/finance/revenue-cycle-management/hhs-rolls-out-dispute-resolution-portal-4-things-to-know/",
-      "source": "Becker's Hospital Review",
-      "publishedAt": "2026-11-20",
-      "summary": "HHS and the Labor and Treasury departments launched the Independent Dispute Resolution Gateway Nov. 13, a centralized platform for managing payment disputes under the federal independent dispute resolution process.",
-      "category": "policy_reimbursement",
-      "categoryLabel": "Policy & Reimbursement"
-    },
-    {
-      "title": "&#8216;Human&#8217; is the word of 2026. Health system CHROs decide what stays that way",
-      "url": "https://www.beckershospitalreview.com/workforce/human-is-the-word-of-2026-health-system-chros-decide-what-stays-that-way/",
-      "source": "Becker's Hospital Review",
-      "publishedAt": "2026-11-20",
-      "summary": "Cambridge Dictionary picked “human” as its 2026 word of the year, saying the choice reflects the value people place on human creativity, connection and authenticity in a world increasingly shaped by AI.&#160; For hospital and health system CHROs, the question of what should stay human at work has become part of the job.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "AI startup Lind plants 2nd office in Advocate Health’s innovation district",
-      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/innovation/ai-startup-lind-plants-2nd-office-in-advocate-healths-innovation-district/",
-      "source": "Becker's Hospital Review",
-      "publishedAt": "2026-11-20",
-      "summary": "Lind, an AI company working with Charlotte, N.C.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "How Pharmacy Leaders Use AI to Accelerate Access, Support Their Teams, and Strengthen 340B Programs",
-      "url": "https://www.beckershospitalreview.com/pharmacy/how-pharmacy-leaders-use-ai-to-accelerate-access-support-their-teams-and-strengthen-340b-programs/",
-      "source": "Becker's Hospital Review",
-      "publishedAt": "2026-11-20",
-      "summary": "For pharmacy leaders, the value of AI shows up in the work: helping patients start therapy sooner, giving teams more capacity, and supporting the programs that make care possible. That was the thread running through the conversation at the Becker’s Fall Chief Pharmacy Officer Summit, where Plenful Founder and CEO Joy Liu joined Jennifer Bair, [&#8230;] The post How Pharmacy Leaders Use AI to Accelerate Access, Support Their Teams, and Strengthen 340B Programs appeared first on Becker&#039;s Hospital Review | Healthcare News & Analysis.",
-      "category": "policy_reimbursement",
-      "categoryLabel": "Policy & Reimbursement"
-    },
-    {
-      "title": "Nemours to take over Cleveland Clinic Martin Health&#8217;s pediatric primary care",
-      "url": "https://www.beckershospitalreview.com/finance/nemours-to-take-over-cleveland-clinic-martin-healths-pediatric-primary-care/",
-      "source": "Becker's Hospital Review",
-      "publishedAt": "2026-11-20",
-      "summary": "Jacksonville, Fla.-based Nemours Children&#8217;s Health has reached an agreement with Cleveland Clinic Martin Health to take over the Stuart, Fla.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "Consumers believe AI will be key in making healthcare simpler: survey",
-      "url": "https://www.fiercehealthcare.com/payers/consumers-believe-ai-will-be-key-making-healthcare-simpler-survey",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-20",
-      "summary": "Americans want a healthcare experience that's simpler and easier to understand, and artificial intelligence may be the key to getting there, a new survey shows.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "HLTH 2026: Elsevier upgrades ClinicalKey AI with full patient EHR context",
-      "url": "https://www.fiercehealthcare.com/health-tech/hlth-2026-elsevier-upgrades-clinicalkey-ai-full-patient-ehr-context",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-20",
-      "summary": "San Juan Regional Medical Center is using ClinicalKey AI to give clinicians faster access to evidence-based guidance combined with patient-specific EHR data, with the goal of improving care and easing workforce constraints.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "Cigna Group Foundation making $31.5M in grants available to community organizations in 10 states",
-      "url": "https://www.fiercehealthcare.com/payers/cigna-group-foundation-making-315m-grants-available-community-organizations-10-states",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-20",
-      "summary": "Cigna is making $31.5 million in grant funding available over the next three years to nonprofits in 10 states that are aiming to tackle several key community health priorities.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "Florida court tosses Tampa General Hospital's suit against Eli Lilly over 340B discounts",
-      "url": "https://www.fiercehealthcare.com/providers/tampa-general-hospital-sues-eli-lilly-over-pulled-340b-discounts",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-20",
-      "summary": "The hospital initially sued the pharmaceutical company over a policy it implemented that requires providers to submit claims-level data on pharmacy and medical dispensing if they participate in 340B.",
-      "category": "policy_reimbursement",
-      "categoryLabel": "Policy & Reimbursement"
-    },
-    {
-      "title": "Healthcare purchasers must weigh hospital quality alongside their prices, Leapfrog says",
-      "url": "https://www.fiercehealthcare.com/providers/healthcare-purchasers-must-weigh-hospital-quality-alongside-their-prices",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-20",
-      "summary": "The hospital safety watchdog paired the latest release of its hospital safety scores with calls for policymakers, purchasers and other stakeholders to consider hospital price and quality transparency side by side.",
-      "category": "quality_safety",
-      "categoryLabel": "Quality & Safety"
-    },
-    {
-      "title": "Aetna unveils new program aimed at offering end-to-end support for moms and babies",
-      "url": "https://www.fiercehealthcare.com/payers/aetna-unveils-new-program-aimed-offering-end-end-support-moms-and-babies",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-20",
-      "summary": "Aetna is rolling out a new program that aims to provide key end-to-end care for pregnant women, new mothers and infants.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "UnitedHealthcare's new care model leans on community pharmacies",
-      "url": "https://www.fiercehealthcare.com/payers/unitedhealthcare-unveils-new-care-model-leans-community-pharmacies",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-20",
-      "summary": "UnitedHealthcare is teaming up with CPSEN for its UHC Pharmacy Care Hub model, a new program that aims to lean on community pharmacists to reach Medicaid patients.",
-      "category": "policy_reimbursement",
-      "categoryLabel": "Policy & Reimbursement"
-    },
-    {
-      "title": "Department of Labor moves to end expedited green cards for nurses, physical therapists",
-      "url": "https://www.fiercehealthcare.com/regulatory/department-labor-moves-end-expedited-green-cards-nurses-physical-therapists",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-20",
-      "summary": "The Trump administration proposed eliminating a longstanding exemption to the permanent labor certification program, the latest in a string of policies raising the bar for foreign-born healthcare workers seeking employer sponsorship.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "HLTH 2026: Viz.ai’s chief clinical officer on takeaways, goals of AI collab with National Rural Health Association",
-      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/hlth-2026-vizais-chief-clinical-officer-takeaways-goals-national-rural",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-20",
-      "summary": "Viz.ai Chief Clinical Officer Andrew Ibrahim, M.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "HLTH 2026: Noom, Hims & Hers roll out peptide offerings",
-      "url": "https://www.fiercehealthcare.com/health-tech/hlth-2026-hims-hers-noom-launch-peptide-brands",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-20",
-      "summary": "Noom and Hims &amp; Hers are making a play for the booming peptide market as the federal government loosens restrictions on compounded treatments.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "How bait-and-switch tactics complicate the search for mental healthcare",
-      "url": "https://www.fiercehealthcare.com/providers/how-bait-and-switch-tactics-complicate-search-mental-healthcare",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-20",
-      "summary": "In the latest episode of \"Podnosis,\" we explore how deceptive online marketing tactics and other barriers make it harder for people to find appropriate mental healthcare.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "Longevity platform Hone Health nabs $228M to build out offerings",
-      "url": "https://www.fiercehealthcare.com/digital-health/longevity-platform-hone-health-nabs-228m-build-out-offerings",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-20",
-      "summary": "The investment, which includes equity and growth financing, will support Hone's expansion into more clinical programming, more diagnostics, its clinical AI and clinical trial infrastructure.",
-      "category": "capacity_expansion",
-      "categoryLabel": "Capacity & Expansion"
-    },
-    {
-      "title": "HLTH 2026: How Whoop aims to play a bigger role in healthcare",
-      "url": "https://www.fiercehealthcare.com/health-tech/hlth-2026-how-whoop-aims-play-bigger-role-healthcare",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-20",
-      "summary": "The company is positioning itself as a continuous health monitor that goes beyond fitness tracking. The device's 24/7 physiological data can function almost like an ongoing health check, becoming a bridge between everyday health and medical care, Whoop's CEO said.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "Heidi Overton’s FDA nomination pulled by White House",
-      "url": "https://www.fiercehealthcare.com/pharma/overtons-fda-nomination-has-been-pulled-white-house",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-20",
-      "summary": "The White House is pulling Heidi Overton’s nomination to lead the FDA just hours before the Senate was scheduled to vote on her confirmation.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "Medicare Shared Savings Program saved $2.5B last year: CMS",
-      "url": "https://www.fiercehealthcare.com/regulatory/medicare-shared-savings-program-saved-25b-last-year-cms",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-20",
-      "summary": "The Medicare Shared Savings Program has reached the highest savings number in its history, according to new federal data.",
-      "category": "policy_reimbursement",
-      "categoryLabel": "Policy & Reimbursement"
-    },
-    {
-      "title": "Optum Rx rolls out new pharmacy tools aimed at transparency",
-      "url": "https://www.fiercehealthcare.com/payers/optum-rx-rolls-out-new-pharmacy-tools-aimed-transparency",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-20",
-      "summary": "Earlier this year, Optum Rx teased the rollout of new pharmacy tools designed to address medication cost and access.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "HLTH 2026: Teladoc Health's weight care program lets employers partially contribute to GLP-1 costs",
-      "url": "https://www.fiercehealthcare.com/health-tech/hlth-2026-teladoc-health-expands-weight-care-program-new-employer-offering",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-20",
-      "summary": "Through the new option, employers can offer employees partially comped access to the medications from Eli Lilly and Novo Nordisk alongside other benefits, like personalized lifestyle coaching.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "HLTH 2026 Daily Tracker: F1 mania takes over HLTH; Why DJ Steve Aoki is investing in innovative science",
-      "url": "https://www.fiercehealthcare.com/health-tech/hlth26-daily-tracker-health-techs-ai-powered-pitch-falling-flat-survey-finds-vynca",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-20",
-      "summary": "The Fierce Healthcare team is on the ground at HLTH 2026. Stick with this news tracker to catch all the highlights from the show floor, and click here for additional coverage from the conference.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "Payer mix, non-labor expenses dragged hospital margins in September",
-      "url": "https://www.fiercehealthcare.com/providers/payer-mix-non-labor-expenses-dragged-hospital-margins-september",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-20",
-      "summary": "Uncompensated care and cost pressures haven't gone away for hospitals, leading to a “historically large portion” of the nation’s hospitals running on negative or near-zero operating margins, Kaufman Hall warned in its latest industry benchmark.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "HLTH 2026: American Hospital Association, West Health Institute announce new collaboration with BD",
-      "url": "https://www.fiercehealthcare.com/health-tech/hlth-2026-american-hospital-association-west-health-institute-announce-new",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-20",
-      "summary": "The collaboration, which begins with a cohort of 10 hospitals, aims to accelerate the adoption of technologies shown to improve patient care.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "Restoring trust: Embattled CDC, HHS officials on their priorities for 2027",
-      "url": "https://www.fiercehealthcare.com/regulatory/restoring-trust-cdc-hhs-officials-break-down-priorities-milken-summit",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-20",
-      "summary": "CDC Director Erica Schwartz, M.D.",
-      "category": "policy_reimbursement",
-      "categoryLabel": "Policy & Reimbursement"
-    },
-    {
-      "title": "Fierce Healthcare Layoff Tracker—athenahealth cutting 4% of workforce; Ascension lays off 51 amid outsourcing",
-      "url": "https://www.fiercehealthcare.com/finance/fierce-healthcare-layoff-tracker-2026-job-cuts-eliminations-health-systems-hospitals",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-20",
-      "summary": "Stick with this tracker for the latest layoff and workforce updates from across healthcare.",
-      "category": "closures_layoffs",
-      "categoryLabel": "Closures & Layoffs"
-    },
-    {
-      "title": "CMS proposes sweeping Medicare integrity rule it says will save $90B",
-      "url": "https://www.fiercehealthcare.com/regulatory/cms-proposes-sweeping-medicare-integrity-rule-it-says-will-save-90b",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-20",
-      "summary": "The Comprehensive Regulations to Uncover Suspicious Healthcare (CRUSH) proposed rule spans Medicare, Medicaid, the Children’s Health Insurance Program (CHIP) and the Health Insurance Marketplace.",
-      "category": "policy_reimbursement",
-      "categoryLabel": "Policy & Reimbursement"
-    },
-    {
-      "title": "Chutes & Ladders—SimpliFed adds COO; Mayo Clinic names next CEO",
-      "url": "https://www.fiercehealthcare.com/providers/chutes-ladders-2026-hires-departures-firings-retirements-ceo-executives-healthcare",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-20",
-      "summary": "Welcome to this week's Chutes &amp; Ladders, our roundup of hirings, firings and retirings throughout the industry. Please submit the good news—or the bad—from your shop, and we will feature it here at the end of each week.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "Fierce Healthcare Fundraising Tracker '26: Aevius launches with $22M for clinical insights; Abby Care secures $82M for family-led care",
-      "url": "https://www.fiercehealthcare.com/health-tech/fierce-healthcare-fundraising-tracker-26",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-20",
-      "summary": "Keep up with all the venture capital dollars being funneled into the health tech and digital health industries.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "Medicare Program; CY 2027 Part A Premiums for the Uninsured Aged and for Certain Disabled Individuals Who Have Exhausted Other Entitlement",
-      "summary": "This notice announces Medicare's Hospital Insurance Program (Medicare Part A) premium for uninsured enrollees in calendar year (CY) 2027. This premium is paid by enrollees aged 65 and over who are not otherwise eligible for benefits under Medicare Part A (hereafter known as the \"uninsured aged\") and by certain individuals with disabilities who have exhausted other entitlement. The monthly Medicare Part A premium for the 12 months beginning January 1, 2027 for these individuals will be $597. The premium for certain other individuals as described in this notice will be $328.",
-      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23604/medicare-program-cy-2027-part-a-premiums-for-the-uninsured-aged-and-for-certain-disabled-individuals",
-      "source": "Federal Register - CMS",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_cms",
-      "publishedAt": "2026-11-19",
-      "category": "policy_reimbursement",
-      "relevance": 100,
-      "categoryLabel": "Policy & Reimbursement"
-    },
-    {
-      "title": "Medicare Program; CY 2027 Inpatient Hospital Deductible and Hospital and Extended Care Services Coinsurance Amounts",
-      "summary": "This notice announces the inpatient hospital deductible and the hospital and extended care services coinsurance amounts for services furnished in calendar year (CY) 2027 under Medicare's Hospital Insurance Program (Medicare Part A). The Medicare statute specifies the formulae used to determine these amounts. For CY 2027, the inpatient hospital deductible will be $1,776. The daily coinsurance amounts for CY 2027 will be as follows: $444 for the 61st through 90th day of hospitalization in a benefit period; $888 for lifetime reserve days; and $222 for the 21st through 100th day of extended care services in a skilled nursing facility in a benefit period.",
-      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23603/medicare-program-cy-2027-inpatient-hospital-deductible-and-hospital-and-extended-care-services",
-      "source": "Federal Register - CMS",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_cms",
-      "publishedAt": "2026-11-19",
-      "category": "policy_reimbursement",
-      "relevance": 100,
-      "categoryLabel": "Policy & Reimbursement"
-    },
-    {
-      "title": "Medicare Program; Medicare Part B Monthly Actuarial Rates, Premium Rates, and Annual Deductible Beginning January 1, 2027",
-      "summary": "This notice announces the monthly actuarial rates for aged (age 65 and over) and disabled (under age 65) beneficiaries enrolled in Part B of the Medicare Supplementary Medical Insurance (SMI) program beginning January 1, 2027. In addition, this notice announces the monthly premium for aged and disabled beneficiaries, the deductible for 2027, and the income-related monthly adjustment amounts to be paid by beneficiaries with modified adjusted gross income above certain threshold amounts. The monthly actuarial rates for 2027 are $418.70 for aged enrollees and $452.40 for disabled enrollees. The standard monthly Part B premium rate for all enrollees for 2027 is $209.40, which is equal to 50 percent of the monthly actuarial rate for aged enrollees (or approximately 25 percent of the expected average total cost of Part B coverage for aged enrollees). The 2027 premium is 3.2 percent or $6.50 higher than the 2026 standard premium rate of $202.90. The Part B deductible for 2027 is $292.00 for all Part B beneficiaries. If a beneficiary has to pay an income-related monthly adjustment amount, that individual will have to pay a total monthly premium of about 35, 50, 65, 80, or 85 percent of the total cost of Part B coverage. Beginning in 2023, certain Medicare enrollees who are 36 months post kidney transplant, and therefore no longer eligible for full Medicare coverage, can elect to continue Part B coverage of immunosuppressive drugs by paying a premium. For 2027, the immunosuppressive drug premium is $125.70.",
-      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23601/medicare-program-medicare-part-b-monthly-actuarial-rates-premium-rates-and-annual-deductible",
-      "source": "Federal Register - CMS",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_cms",
-      "publishedAt": "2026-11-19",
-      "category": "policy_reimbursement",
-      "relevance": 100,
-      "categoryLabel": "Policy & Reimbursement"
-    },
-    {
-      "title": "Medicare and Medicaid Programs; Quarterly Listing of Program Issuances-July Through September 2026",
-      "summary": "This quarterly notice lists Centers for Medicare & Medicaid Services (CMS) manual instructions, substantive and interpretive regulations, and other Federal Register notices that were published in the 3-month period, relating to the Medicare and Medicaid programs and other programs administered by CMS.",
-      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23540/medicare-and-medicaid-programs-quarterly-listing-of-program-issuances-july-through-september-2026",
-      "source": "Federal Register - CMS",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_cms",
-      "publishedAt": "2026-11-19",
-      "category": "policy_reimbursement",
-      "relevance": 100,
-      "categoryLabel": "Policy & Reimbursement"
-    },
-    {
-      "title": "Medicare, Medicaid, and Marketplace Programs; Comprehensive Regulations To Uncover Suspicious Healthcare (CRUSH)",
-      "summary": "This proposed rule would revise provisions regarding provider enrollment, medical review, investigations, and other program integrity oversight provisions to greatly strengthen our ability to crush fraud, enhance program integrity efforts across Medicare, Medicaid, Children's Health Insurance Program, and the Marketplace and maximize regulatory authorities to address inappropriate payments.",
-      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23461/medicare-medicaid-and-marketplace-programs-comprehensive-regulations-to-uncover-suspicious",
-      "source": "Federal Register - CMS",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_cms",
-      "publishedAt": "2026-11-19",
-      "category": "policy_reimbursement",
-      "relevance": 100,
-      "categoryLabel": "Policy & Reimbursement"
-    },
-    {
-      "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; National Youth Tobacco Survey",
-      "summary": "The Food and Drug Administration (FDA) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995.",
-      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23542/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
-      "source": "Federal Register - FDA",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_fda",
-      "publishedAt": "2026-11-19",
-      "category": "general_market",
-      "relevance": 100,
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Good Laboratory Practice Requirements for Nonclinical Laboratory Studies",
-      "summary": "The Food and Drug Administration (FDA) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995.",
-      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23541/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
-      "source": "Federal Register - FDA",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_fda",
-      "publishedAt": "2026-11-19",
-      "category": "general_market",
-      "relevance": 100,
-      "categoryLabel": "General Market"
     }
   ]
 }
