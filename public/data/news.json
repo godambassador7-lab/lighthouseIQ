@@ -1,122 +1,125 @@
 {
-  "lastUpdated": "2026-12-03T21:01:53.600Z",
+  "lastUpdated": "2026-12-04T10:43:16.886Z",
   "scope": "US healthcare",
   "retentionDays": 90,
   "maxArticles": 500,
   "sourceHealth": {
     "totalSources": 10,
-    "staleSources": 2,
-    "healthySources": 8,
+    "staleSources": 3,
+    "healthySources": 7,
     "sources": [
       {
         "source": "Fierce Healthcare",
-        "articleCount": 234,
+        "articleCount": 206,
         "latestPublishedAt": "2026-12-02T00:00:00.000Z",
-        "staleHours": 45,
+        "staleHours": 58,
         "status": "ok"
       },
       {
         "source": "STAT News",
-        "articleCount": 87,
-        "latestPublishedAt": "2026-12-03T00:00:00.000Z",
-        "staleHours": 21,
+        "articleCount": 93,
+        "latestPublishedAt": "2026-12-04T00:00:00.000Z",
+        "staleHours": 10,
         "status": "ok"
       },
       {
         "source": "Becker's Hospital Review",
-        "articleCount": 82,
+        "articleCount": 92,
         "latestPublishedAt": "2026-12-03T00:00:00.000Z",
-        "staleHours": 21,
+        "staleHours": 34,
         "status": "ok"
       },
       {
         "source": "Federal Register - HHS",
-        "articleCount": 39,
-        "latestPublishedAt": "2026-12-03T00:00:00.000Z",
-        "staleHours": 21,
+        "articleCount": 46,
+        "latestPublishedAt": "2026-12-04T00:00:00.000Z",
+        "staleHours": 10,
         "status": "ok"
       },
       {
         "source": "Healthcare Dive",
         "articleCount": 26,
         "latestPublishedAt": "2026-12-03T00:00:00.000Z",
-        "staleHours": 21,
+        "staleHours": 34,
+        "status": "ok"
+      },
+      {
+        "source": "Federal Register - FDA",
+        "articleCount": 17,
+        "latestPublishedAt": "2026-12-02T00:00:00.000Z",
+        "staleHours": 58,
         "status": "ok"
       },
       {
         "source": "FDA MedWatch RSS",
         "articleCount": 13,
         "latestPublishedAt": "2026-12-03T00:00:00.000Z",
-        "staleHours": 21,
+        "staleHours": 34,
         "status": "ok"
-      },
-      {
-        "source": "Federal Register - FDA",
-        "articleCount": 12,
-        "latestPublishedAt": "2026-11-30T00:00:00.000Z",
-        "staleHours": 93,
-        "status": "stale"
       },
       {
         "source": "Federal Register - CMS",
         "articleCount": 4,
         "latestPublishedAt": "2026-11-27T00:00:00.000Z",
-        "staleHours": 165,
+        "staleHours": 178,
         "status": "stale"
       },
       {
         "source": "SEC Healthcare Filings",
         "articleCount": 2,
         "latestPublishedAt": "2026-12-01T00:00:00.000Z",
-        "staleHours": 69,
-        "status": "ok"
+        "staleHours": 82,
+        "status": "stale"
       },
       {
         "source": "National Nurses United RSS",
         "articleCount": 1,
         "latestPublishedAt": "2026-12-01T00:00:00.000Z",
-        "staleHours": 69,
-        "status": "ok"
+        "staleHours": 82,
+        "status": "stale"
       }
     ]
   },
   "categoryCoverage": {
     "closures_layoffs": {
       "label": "Closures & Layoffs",
-      "count": 20
+      "count": 19
     },
     "mergers_mna": {
       "label": "Mergers & M&A",
-      "count": 7
+      "count": 8
     },
     "labor_unions": {
       "label": "Labor & Unions",
-      "count": 8
+      "count": 9
     },
     "policy_reimbursement": {
       "label": "Policy & Reimbursement",
-      "count": 87
+      "count": 80
     },
     "quality_safety": {
       "label": "Quality & Safety",
-      "count": 10
+      "count": 9
     },
     "capacity_expansion": {
       "label": "Capacity & Expansion",
-      "count": 9
+      "count": 8
     },
     "ai_tech": {
       "label": "AI & Digital Tech",
-      "count": 184
+      "count": 179
     },
     "general_market": {
       "label": "General Market",
-      "count": 175
+      "count": 188
     }
   },
   "quality": {
-    "status": "pass",
-    "failedChecks": [],
+    "status": "warning",
+    "failedChecks": [
+      "minArticles24h",
+      "maxStaleSources"
+    ],
     "checks": {
       "minUniqueSources": {
         "threshold": 8,
@@ -125,8 +128,8 @@
       },
       "minArticles24h": {
         "threshold": 20,
-        "actual": 38,
-        "pass": true
+        "actual": 18,
+        "pass": false
       },
       "minRequiredCategoriesCovered": {
         "threshold": 4,
@@ -135,12 +138,210 @@
       },
       "maxStaleSources": {
         "threshold": 2,
-        "actual": 2,
-        "pass": true
+        "actual": 3,
+        "pass": false
       }
     }
   },
   "articles": [
+    {
+      "title": "Administrative Detention of Tobacco Products",
+      "summary": "The Food and Drug Administration is proposing to establish requirements for the administrative detention of tobacco products believed to be adulterated or misbranded under the Federal Food, Drug, and Cosmetic Act. This action, if finalized, will allow FDA to detain such products if encountered during inspections of facilities or vehicles where tobacco products are manufactured, processed, packed, held, or transported for introduction into interstate commerce or after such introduction. FDA is taking this action to protect the public health by establishing procedures to prevent distribution or use of these products while FDA considers further action, including legal action, where appropriate.",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24659/administrative-detention-of-tobacco-products",
+      "source": "Federal Register - HHS",
+      "sourceType": "federal_register",
+      "sourceId": "federal_register_hhs",
+      "publishedAt": "2026-12-04",
+      "category": "ai_tech",
+      "relevance": 100,
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "Office of the Director, National Institutes of Health; Notice of Meeting",
+      "summary": "",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24621/office-of-the-director-national-institutes-of-health-notice-of-meeting",
+      "source": "Federal Register - HHS",
+      "sourceType": "federal_register",
+      "sourceId": "federal_register_hhs",
+      "publishedAt": "2026-12-04",
+      "category": "general_market",
+      "relevance": 100,
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "National Institute of General Medical Sciences; Notice of Partially Closed Meetings",
+      "summary": "",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24618/national-institute-of-general-medical-sciences-notice-of-partially-closed-meetings",
+      "source": "Federal Register - HHS",
+      "sourceType": "federal_register",
+      "sourceId": "federal_register_hhs",
+      "publishedAt": "2026-12-04",
+      "category": "general_market",
+      "relevance": 100,
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Office of the Director, National Institutes of Health; Notice of Meeting",
+      "summary": "",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24617/office-of-the-director-national-institutes-of-health-notice-of-meeting",
+      "source": "Federal Register - HHS",
+      "sourceType": "federal_register",
+      "sourceId": "federal_register_hhs",
+      "publishedAt": "2026-12-04",
+      "category": "general_market",
+      "relevance": 100,
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Medical Devices; Hematology and Pathology Devices; Classification of the Automated Cell-Locating Device for Bone Marrow Aspirate",
+      "summary": "The Food and Drug Administration (FDA) is classifying the automated cell-locating device for bone marrow aspirate into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the automated cell-locating device for bone marrow aspirate. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24604/medical-devices-hematology-and-pathology-devices-classification-of-the-automated-cell-locating",
+      "source": "Federal Register - HHS",
+      "sourceType": "federal_register",
+      "sourceId": "federal_register_hhs",
+      "publishedAt": "2026-12-04",
+      "category": "general_market",
+      "relevance": 100,
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "AstraZeneca AB: Determination That the License for ANDEXXA (Coagulation Factor Xa (Recombinant), Inactivated-zhzo) Was Revoked for Reasons of Safety, Purity or Potency",
+      "summary": "The Food and Drug Administration (FDA or Agency) is announcing the revocation of the biologics license for ANDEXXA (coagulation factor Xa (recombinant), inactivated-zhzo) (a recombinant modified human factor Xa (FXa) protein). AstraZeneca AB requested revocation of the biologics license and has waived its opportunity for a hearing. FDA has determined that the biologics license for ANDEXXA was revoked for reasons of safety, purity or potency.",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24603/astrazeneca-ab-determination-that-the-license-for-andexxa-coagulation-factor-xa-recombinant",
+      "source": "Federal Register - HHS",
+      "sourceType": "federal_register",
+      "sourceId": "federal_register_hhs",
+      "publishedAt": "2026-12-04",
+      "category": "ai_tech",
+      "relevance": 100,
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "Medical Devices; General and Plastic Surgery Devices; Classification of the Table Mounted Miniaturized Electromechanical Surgical System",
+      "summary": "The Food and Drug Administration (FDA) is classifying the table mounted miniaturized electromechanical surgical system into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the table mounted miniaturized electromechanical surgical system. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24602/medical-devices-general-and-plastic-surgery-devices-classification-of-the-table-mounted-miniaturized",
+      "source": "Federal Register - HHS",
+      "sourceType": "federal_register",
+      "sourceId": "federal_register_hhs",
+      "publishedAt": "2026-12-04",
+      "category": "general_market",
+      "relevance": 100,
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "World Trade Center Health Program; Petitions 027, 028, 030, 037, 038, 040, 043, 044, 049, 054, 064, 065, 072, and 074-Autoimmune Diseases; Finding of Insufficient Evidence",
+      "summary": "The Administrator of the World Trade Center (WTC) Health Program has received 14 petitions (Petitions 027, 028, 030, 037, 038, 040, 043, 044, 049, 054, 064, 065, 072, and 074) to add autoimmune diseases to the List of WTC-Related Health Conditions. Upon reviewing the scientific and medical literature, including information provided by the petitioners, the Administrator has determined that there is insufficient evidence available to support taking further action at this time regarding autoimmune diseases. The Administrator also finds that insufficient evidence exists to request a recommendation of the WTC Health Program Scientific/Technical Advisory Committee, to publish a proposed rule, or to publish a determination not to publish a proposed rule.",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24596/world-trade-center-health-program-petitions-027-028-030-037-038-040-043-044-049-054-064-065-072-and",
+      "source": "Federal Register - HHS",
+      "sourceType": "federal_register",
+      "sourceId": "federal_register_hhs",
+      "publishedAt": "2026-12-04",
+      "category": "ai_tech",
+      "relevance": 100,
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "Reorganization of the National Center for Emerging and Zoonotic Infectious Diseases",
+      "summary": "CDC has modified its structure. This notice announces the reorganization of the National Center for Emerging and Zoonotic Infectious Diseases (NCEZID). NCEZID has realigned offices, retitled divisions and branches, and modified mission and function statements.",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24579/reorganization-of-the-national-center-for-emerging-and-zoonotic-infectious-diseases",
+      "source": "Federal Register - HHS",
+      "sourceType": "federal_register",
+      "sourceId": "federal_register_hhs",
+      "publishedAt": "2026-12-04",
+      "category": "general_market",
+      "relevance": 100,
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Agency Information Collection Activities: Revision Proposed Collection: Revision to the Community Mental Health Services Block Grant and Substance Use Prevention, Treatment, and Recovery Services Block Grant FY 2028-2029 Plan and Report Guide",
+      "summary": "SAMHSA is requesting approval from the Office of Management and Budget (OMB) for a revision of the 2028-2029 Community Mental Health Services Block Grant (MHBG) and Substance Use Prevention, Treatment, and Recovery Services Block Grant (SUPTRS BG) Application Plan and Report Guide.",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24578/agency-information-collection-activities-revision-proposed-collection-revision-to-the-community",
+      "source": "Federal Register - HHS",
+      "sourceType": "federal_register",
+      "sourceId": "federal_register_hhs",
+      "publishedAt": "2026-12-04",
+      "category": "general_market",
+      "relevance": 100,
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "National Institute on Deafness and Other Communication Disorders; Notice of Meeting",
+      "summary": "",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24678/national-institute-on-deafness-and-other-communication-disorders-notice-of-meeting",
+      "source": "Federal Register - HHS",
+      "sourceType": "federal_register",
+      "sourceId": "federal_register_hhs",
+      "publishedAt": "2026-12-04",
+      "category": "general_market",
+      "relevance": 96,
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "National Heart, Lung, and Blood Institute; Notice of Meeting",
+      "summary": "",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24620/national-heart-lung-and-blood-institute-notice-of-meeting",
+      "source": "Federal Register - HHS",
+      "sourceType": "federal_register",
+      "sourceId": "federal_register_hhs",
+      "publishedAt": "2026-12-04",
+      "category": "general_market",
+      "relevance": 96,
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "STAT+: Science advocates step up efforts to halt rule giving White House more say over research grants",
+      "url": "https://www.statnews.com/2026/12/04/omb-uniform-guidance-science-advocates-lobby-against-political-control/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-12-04",
+      "summary": "Science advocates are pushing lawmakers to permanently block a White House proposal to tighten its grip on research grants and other federal contracts",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding",
+      "url": "https://www.statnews.com/2026/12/04/indian-health-service-tribal-patients-doctors/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-12-04",
+      "summary": "“There is a trust and treaty obligation going unmet, and Congress should close the gap,” write physicians Adriann Begay and Sriram Shamasunder.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Opinion: I’m an ICU physician. This flu season is particularly devastating",
+      "url": "https://www.statnews.com/2026/12/04/flu-season-influenza-a-h1n1-vaccination-icu-doctor/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-12-04",
+      "summary": "“She cooked him dinner. Two nights later, she was gone,” an ICU physician writes about this year’s devastating flu season.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "STAT+: Why food policy experts are side-eying Kennedy’s big ultra-processed foods announcement",
+      "url": "https://www.statnews.com/2026/12/04/school-lunch-rules-upf-definition-analysis-new-regulations-impact/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-12-04",
+      "summary": "Big new policies on school lunches and ultra-processed foods leave big questions among nutrition experts.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Deaths of two young marathoners raise new research questions about rhabdomyolysis",
+      "url": "https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-12-04",
+      "summary": "After two healthy athletes die, researchers have new questions about the rare muscle condition rhabdomyolysis.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "STAT+: Psychedelic treatments could tip the U.S. health care system into uncharted territory",
+      "url": "https://www.statnews.com/2026/12/04/psychedelic-therapy-insurance-infrastructure-questions-fda-approval/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-12-04",
+      "summary": "Psychedelics treatments may soon get a nod from the FDA. What happens next?",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
     {
       "title": "Recharter for the National Advisory Council on Nurse Education and Practice",
       "summary": "In accordance with the Federal Advisory Committee Act, the Department of Health and Human Services is hereby giving notice that the National Advisory Council on Nurse Education and Practice (NACNEP) has been rechartered. The effective date of the renewed charter is November 30, 2026.",
@@ -190,30 +391,6 @@
       "categoryLabel": "Quality & Safety"
     },
     {
-      "title": "Bag-Valve-Mask Resuscitator Recall: Compact Medical Removes and Updates Use Instructions for ButterflyBVM Bag-Valve-Mask Resuscitators",
-      "summary": "Compact Medical removes and updates use instructions for certain ButterflyBVM devices due to development of holes in bellows.",
-      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/bag-valve-mask-resuscitator-recall-compact-medical-removes-and-updates-use-instructions-butterflybvm",
-      "source": "FDA MedWatch RSS",
-      "sourceType": "rss",
-      "sourceId": "fda_medwatch_rss",
-      "publishedAt": "2026-12-03",
-      "category": "ai_tech",
-      "relevance": 100,
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "Early Alert: Outset Medical Issues Correction for Tablo Hemodialysis System Console",
-      "summary": "Outset Medical is making three corrections to the Tablo Hemodialysis System due to risk of infection, delayed/missed treatment, and slip hazard.",
-      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-outset-medical-issues-correction-tablo-hemodialysis-system-console",
-      "source": "FDA MedWatch RSS",
-      "sourceType": "rss",
-      "sourceId": "fda_medwatch_rss",
-      "publishedAt": "2026-12-03",
-      "category": "quality_safety",
-      "relevance": 100,
-      "categoryLabel": "Quality & Safety"
-    },
-    {
       "title": "Increasing the Limit for Nonrecurring Adoption Expenses",
       "summary": "ACF proposes to increase the limit for nonrecurring adoption expenses that can be reimbursed under title IV-E of the Social Security Act.",
       "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24493/increasing-the-limit-for-nonrecurring-adoption-expenses",
@@ -238,94 +415,94 @@
       "categoryLabel": "General Market"
     },
     {
-      "title": "&#8216;If you&#8217;re the smartest person in the room, you hired wrong&#8217;: The advice CEOs still use",
-      "url": "https://www.beckershospitalreview.com/hospital-management-administration/if-youre-the-smartest-person-in-the-room-you-hired-wrong-the-advice-ceos-still-use/",
+      "title": "Northwestern Medicine&#8217;s operating income dips to $428M in fiscal 2026: 5 things to know",
+      "url": "https://www.beckershospitalreview.com/finance/northwestern-medicines-operating-income-dips-to-428m-in-fiscal-2026-5-things-to-know/",
       "source": "Becker's Hospital Review",
       "publishedAt": "2026-12-03",
-      "summary": "Health system CEOs are navigating persistent financial pressure, workforce strain, regulatory uncertainty and an AI transformation still taking shape. Some of the wisdom guiding them through it arrived long before they reached the C-suite.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "62 hospitals, health systems raising workers&#8217; pay",
-      "url": "https://www.beckershospitalreview.com/compensation-issues/62-hospitals-health-systems-raising-workers-pay/",
-      "source": "Becker's Hospital Review",
-      "publishedAt": "2026-12-03",
-      "summary": "Since December 2025, the following hospitals and health systems have said they plan to raise their workers&#8217; pay.&#160; Editor&#8217;s note: This webpage was published Jan.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "Covenant Health to invest $300M in new projects",
-      "url": "https://www.beckershospitalreview.com/capital/covenant-health-to-invest-300m-in-new-projects/",
-      "source": "Becker's Hospital Review",
-      "publishedAt": "2026-12-03",
-      "summary": "Knoxville, Tenn.-based Covenant Health has shared plans for its &#8220;Vision 2030,&#8221; a multi-phase initiative to expand medical care through 2030 across its 25-county portfolio, according to a Dec.",
+      "summary": "Chicago-based Northwestern Medicine posted operating income of $428.11 million (3.",
       "category": "general_market",
       "categoryLabel": "General Market"
     },
     {
-      "title": "Revenue cycle leaders see payers rewriting the rules",
-      "url": "https://www.beckershospitalreview.com/finance/revenue-cycle-leaders-see-payers-rewriting-the-rules/",
+      "title": "HCA to close freestanding ED less than 2 years after opening",
+      "url": "https://www.beckershospitalreview.com/finance/hca-to-close-freestanding-ed-less-than-2-years-after-opening/",
       "source": "Becker's Hospital Review",
       "publishedAt": "2026-12-03",
-      "summary": "The rules deciding whether a hospital gets paid used to live in the contract. More and more, revenue cycle leaders say, they live elsewhere.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
+      "summary": "HCA Florida Yulee Emergency will close Dec. 14 due to consistently low patient volumes since it opened in April 2025.",
+      "category": "mergers_mna",
+      "categoryLabel": "Mergers & M&A"
     },
     {
-      "title": "Nurse managers see healthier workplaces than their staff: 8 survey findings",
-      "url": "https://www.beckershospitalreview.com/quality/nursing/nurse-managers-see-healthier-workplaces-than-their-staff-8-survey-findings/",
+      "title": "For-profit systems continue trimming hospital portfolios",
+      "url": "https://www.beckershospitalreview.com/hospital-transactions-and-valuation/for-profit-systems-continue-trimming-hospital-portfolios/",
       "source": "Becker's Hospital Review",
       "publishedAt": "2026-12-03",
-      "summary": "Nurse managers and the bedside nurses they lead are describing different work environments, a national survey published Nov. 24 online in the American Journal of Critical Care found — a gap that leaves health systems at risk of overstating their own progress when they measure it from the top.",
-      "category": "capacity_expansion",
-      "categoryLabel": "Capacity & Expansion"
-    },
-    {
-      "title": "Northeast Georgia Health System names patient financial experience exec from Providence",
-      "url": "https://www.beckershospitalreview.com/hospital-executive-moves/northeast-georgia-health-system-names-patient-financial-experience-exec-from-providence/",
-      "source": "Becker's Hospital Review",
-      "publishedAt": "2026-12-03",
-      "summary": "Gainesville, Ga.-based Northeast Georgia Health System named Janette Taylor executive director of patient financial experience, according to a Dec.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "Tampa General lowers length of stay 1.2 days for GI patients",
-      "url": "https://www.beckershospitalreview.com/quality/patient-safety-outcomes/tampa-general-lowers-length-of-stay-1-2-days-for-gi-patients/",
-      "source": "Becker's Hospital Review",
-      "publishedAt": "2026-12-03",
-      "summary": "Tampa (Fla.) General Hospital has reduced same-day gastrointestinal procedure cancellations by 21.",
+      "summary": "King of Prussia, Pa.-based Universal Health Services is the latest in a line of for-profit health systems selling hospitals.",
       "category": "general_market",
       "categoryLabel": "General Market"
     },
     {
-      "title": "Johns Hopkins All Children&#8217;s opens $62M expansion",
-      "url": "https://www.beckershospitalreview.com/capital/johns-hopkins-all-childrens-opens-62m-expansion/",
+      "title": "CommonSpirit CFO: &#8216;We have to use our scale to our advantage&#8217;",
+      "url": "https://www.beckershospitalreview.com/finance/commonspirit-cfo-we-have-to-use-our-scale-to-our-advantage/",
       "source": "Becker's Hospital Review",
       "publishedAt": "2026-12-03",
-      "summary": "St. Petersburg, Fla.",
-      "category": "capacity_expansion",
-      "categoryLabel": "Capacity & Expansion"
-    },
-    {
-      "title": "Innova Solutions, Milagro partner on AI-powered revenue cycle tools",
-      "url": "https://www.beckershospitalreview.com/finance/revenue-cycle-management/innova-solutions-milagro-partner-on-ai-powered-revenue-cycle-tools/",
-      "source": "Becker's Hospital Review",
-      "publishedAt": "2026-12-03",
-      "summary": "Innova Solutions and MilagroAI have formed a strategic partnership aimed at helping providers automate more of the revenue cycle, according to a Dec. 3 news release.",
+      "summary": "Chicago-based CommonSpirit Health is becoming more aggressive in how it leverages its purchasing power, negotiates with vendors and reduces administrative overhead as the 136-hospital system aims to translate its national scale into stronger financial performance. The move is central to CommonSpirit&#8217;s Project ImpACT, a transformation initiative expected to generate $6 billion in financial improvement over [&#8230;] The post CommonSpirit CFO: &#8216;We have to use our scale to our advantage&#8217; appeared first on Becker&#039;s Hospital Review | Healthcare News & Analysis.",
       "category": "ai_tech",
       "categoryLabel": "AI & Digital Tech"
     },
     {
-      "title": "FDA grants breakthrough designation to cancer drug-testing tech for kids",
-      "url": "https://www.beckershospitalreview.com/pharmacy/fda-grants-breakthrough-designation-to-cancer-drug-testing-tech-for-kids/",
+      "title": "Sutter Health appoints interim chief supply chain officer",
+      "url": "https://www.beckershospitalreview.com/supply-chain/sutter-health-appoints-interim-chief-supply-chain-officer/",
       "source": "Becker's Hospital Review",
       "publishedAt": "2026-12-03",
-      "summary": "The FDA has granted breakthrough device designation to a system that tests drugs on a child&#8217;s own cancer cells using technology developed at Florida International University. The designation covers a proposed use across all pediatric cancer types, including solid tumors and blood cancers, to help oncologists identify and prioritize treatment options for children whose cancer [&#8230;] The post FDA grants breakthrough designation to cancer drug-testing tech for kids appeared first on Becker&#039;s Hospital Review | Healthcare News & Analysis.",
+      "summary": "Sacramento, Calif.-based Sutter Health has named John Horne as interim system vice president and chief supply chain officer, according to a Nov.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "HCA Texas exec joins Ascension hospital",
+      "url": "https://www.beckershospitalreview.com/hospital-executive-moves/hca-texas-exec-joins-ascension-hospital/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-03",
+      "summary": "Christina Mathis has been appointed president of Ascension Seton Williamson in Round Rock, Texas. Ms.",
       "category": "general_market",
       "categoryLabel": "General Market"
+    },
+    {
+      "title": "CommonSpirit hospital workers ratify contract, avoiding strike",
+      "url": "https://www.beckershospitalreview.com/hr/commonspirit-hospital-workers-ratify-contract-avoiding-strike/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-03",
+      "summary": "Technical workers at Tacoma, Wash.-based St.",
+      "category": "labor_unions",
+      "categoryLabel": "Labor & Unions"
+    },
+    {
+      "title": "Illinois hospital names chief nursing officer",
+      "url": "https://www.beckershospitalreview.com/hospital-executive-moves/illinois-hospital-names-chief-nursing-officer/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-03",
+      "summary": "Kelly Hill, DNP, has been named vice president and chief nursing officer of Decatur (Ill.) Memorial Hospital, according to a LinkedIn post.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "NYC Health + Hospitals-Maimonides deal clears attorney general hurdle",
+      "url": "https://www.beckershospitalreview.com/hospital-transactions-and-valuation/attorney-general-green-lights-nyc-health-hospitals-maimonides-deal/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-03",
+      "summary": "Maimonides Health and NYC Health + Hospitals, both based in New York City, are moving ahead with their proposed deal to bring Maimonides under NYC Health + Hospitals after state Attorney General Letitia James filed a notice of no objection Nov. 25.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "Senator presses drugmakers, Senate leaders on 340B",
+      "url": "https://www.beckershospitalreview.com/pharmacy/senator-presses-drugmakers-senate-leaders-on-340b/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-03",
+      "summary": "Drugmakers&#8217; 340B data requirements and a hospital rebate program due in January are drawing pushback from Sen. Josh Hawley, R-Mo.",
+      "category": "policy_reimbursement",
+      "categoryLabel": "Policy & Reimbursement"
     },
     {
       "title": "STAT+: Pharma companies say R&#038;D spending justifies high drug prices. Shareholders are pressing to see the evidence",
@@ -454,6 +631,120 @@
       "categoryLabel": "Policy & Reimbursement"
     },
     {
+      "title": "Bag-Valve-Mask Resuscitator Recall: Compact Medical Removes and Updates Use Instructions for ButterflyBVM Bag-Valve-Mask Resuscitators",
+      "summary": "Compact Medical removes and updates use instructions for certain ButterflyBVM devices due to development of holes in bellows.",
+      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/bag-valve-mask-resuscitator-recall-compact-medical-removes-and-updates-use-instructions-butterflybvm",
+      "source": "FDA MedWatch RSS",
+      "sourceType": "rss",
+      "sourceId": "fda_medwatch_rss",
+      "publishedAt": "2026-12-03",
+      "category": "ai_tech",
+      "relevance": 100,
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "Early Alert: Outset Medical Issues Correction for Tablo Hemodialysis System Console",
+      "summary": "Outset Medical is making three corrections to the Tablo Hemodialysis System due to risk of infection, delayed/missed treatment, and slip hazard.",
+      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-outset-medical-issues-correction-tablo-hemodialysis-system-console",
+      "source": "FDA MedWatch RSS",
+      "sourceType": "rss",
+      "sourceId": "fda_medwatch_rss",
+      "publishedAt": "2026-12-03",
+      "category": "quality_safety",
+      "relevance": 100,
+      "categoryLabel": "Quality & Safety"
+    },
+    {
+      "title": "&#8216;If you&#8217;re the smartest person in the room, you hired wrong&#8217;: The advice CEOs still use",
+      "url": "https://www.beckershospitalreview.com/hospital-management-administration/if-youre-the-smartest-person-in-the-room-you-hired-wrong-the-advice-ceos-still-use/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-03",
+      "summary": "Health system CEOs are navigating persistent financial pressure, workforce strain, regulatory uncertainty and an AI transformation still taking shape. Some of the wisdom guiding them through it arrived long before they reached the C-suite.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "62 hospitals, health systems raising workers&#8217; pay",
+      "url": "https://www.beckershospitalreview.com/compensation-issues/62-hospitals-health-systems-raising-workers-pay/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-03",
+      "summary": "Since December 2025, the following hospitals and health systems have said they plan to raise their workers&#8217; pay.&#160; Editor&#8217;s note: This webpage was published Jan.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "Covenant Health to invest $300M in new projects",
+      "url": "https://www.beckershospitalreview.com/capital/covenant-health-to-invest-300m-in-new-projects/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-03",
+      "summary": "Knoxville, Tenn.-based Covenant Health has shared plans for its &#8220;Vision 2030,&#8221; a multi-phase initiative to expand medical care through 2030 across its 25-county portfolio, according to a Dec.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Revenue cycle leaders see payers rewriting the rules",
+      "url": "https://www.beckershospitalreview.com/finance/revenue-cycle-leaders-see-payers-rewriting-the-rules/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-03",
+      "summary": "The rules deciding whether a hospital gets paid used to live in the contract. More and more, revenue cycle leaders say, they live elsewhere.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "Nurse managers see healthier workplaces than their staff: 8 survey findings",
+      "url": "https://www.beckershospitalreview.com/quality/nursing/nurse-managers-see-healthier-workplaces-than-their-staff-8-survey-findings/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-03",
+      "summary": "Nurse managers and the bedside nurses they lead are describing different work environments, a national survey published Nov. 24 online in the American Journal of Critical Care found — a gap that leaves health systems at risk of overstating their own progress when they measure it from the top.",
+      "category": "capacity_expansion",
+      "categoryLabel": "Capacity & Expansion"
+    },
+    {
+      "title": "Northeast Georgia Health System names patient financial experience exec from Providence",
+      "url": "https://www.beckershospitalreview.com/hospital-executive-moves/northeast-georgia-health-system-names-patient-financial-experience-exec-from-providence/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-03",
+      "summary": "Gainesville, Ga.-based Northeast Georgia Health System named Janette Taylor executive director of patient financial experience, according to a Dec.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "Tampa General lowers length of stay 1.2 days for GI patients",
+      "url": "https://www.beckershospitalreview.com/quality/patient-safety-outcomes/tampa-general-lowers-length-of-stay-1-2-days-for-gi-patients/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-03",
+      "summary": "Tampa (Fla.) General Hospital has reduced same-day gastrointestinal procedure cancellations by 21.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Johns Hopkins All Children&#8217;s opens $62M expansion",
+      "url": "https://www.beckershospitalreview.com/capital/johns-hopkins-all-childrens-opens-62m-expansion/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-03",
+      "summary": "St. Petersburg, Fla.",
+      "category": "capacity_expansion",
+      "categoryLabel": "Capacity & Expansion"
+    },
+    {
+      "title": "Innova Solutions, Milagro partner on AI-powered revenue cycle tools",
+      "url": "https://www.beckershospitalreview.com/finance/revenue-cycle-management/innova-solutions-milagro-partner-on-ai-powered-revenue-cycle-tools/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-03",
+      "summary": "Innova Solutions and MilagroAI have formed a strategic partnership aimed at helping providers automate more of the revenue cycle, according to a Dec. 3 news release.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "FDA grants breakthrough designation to cancer drug-testing tech for kids",
+      "url": "https://www.beckershospitalreview.com/pharmacy/fda-grants-breakthrough-designation-to-cancer-drug-testing-tech-for-kids/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-03",
+      "summary": "The FDA has granted breakthrough device designation to a system that tests drugs on a child&#8217;s own cancer cells using technology developed at Florida International University. The designation covers a proposed use across all pediatric cancer types, including solid tumors and blood cancers, to help oncologists identify and prioritize treatment options for children whose cancer [&#8230;] The post FDA grants breakthrough designation to cancer drug-testing tech for kids appeared first on Becker&#039;s Hospital Review | Healthcare News & Analysis.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
       "title": "STAT+: Men popularized longevity. Women may be the first to benefit",
       "url": "https://www.statnews.com/2026/12/03/longevity-science-delaying-menopause-ovarian-aging/?utm_campaign=rss",
       "source": "STAT News",
@@ -535,9 +826,9 @@
       "title": "Medical Devices; Exemption From Premarket Notification: Sunlamp Products Using Light-Emitting Diode (LED) Ultraviolet Light Sources for Aesthetic Tanning",
       "summary": "The Food and Drug Administration (FDA) is announcing that it has received a petition requesting partial exemption from the premarket notification requirements for certain sunlamp products. Specifically, the petition requests exemption from the premarket notification requirements for sunlamp products that, among other things, \"[e]mit[ ] radiation only from light-emitting diode (LED) sources\" and are \"intended solely for supervised aesthetic tanning of adults in a tanning facility.\" FDA is publishing this notice to obtain comments in accordance with procedures established by the Federal Food, Drug, and Cosmetic Act (FD&C Act).",
       "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24393/medical-devices-exemption-from-premarket-notification-sunlamp-products-using-light-emitting-diode",
-      "source": "Federal Register - HHS",
+      "source": "Federal Register - FDA",
       "sourceType": "federal_register",
-      "sourceId": "federal_register_hhs",
+      "sourceId": "federal_register_fda",
       "publishedAt": "2026-12-02",
       "category": "ai_tech",
       "relevance": 100,
@@ -547,9 +838,9 @@
       "title": "Recommendations for Testing Blood Donations for Human T-Lymphotropic Viruses I and II; Draft Guidance for Industry; Availability",
       "summary": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a draft document titled \"Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II.\" The draft guidance document provides FDA's revised recommendations for testing blood and blood component donations for human T-lymphotropic virus, types I and II (collectively referred to as HTLV) to reduce the risk of transfusion-transmitted HTLV. Specifically, FDA has found that one-time testing of blood donors for HTLV, when subsequent donations are pre-storage leukocyte reduced or pathogen reduced using an FDA- cleared or -approved device in accordance with the manufacturer's instructions, is an acceptable alternative to testing each blood donation for HTLV. The draft guidance provides that blood establishments may use this alternative testing procedure to reduce the risk of transfusion-transmitted HTLV. The draft guidance, when finalized, is intended to supersede certain recommendations in the document titled \"Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II)\" dated February 2020.",
       "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24392/recommendations-for-testing-blood-donations-for-human-t-lymphotropic-viruses-i-and-ii-draft-guidance",
-      "source": "Federal Register - HHS",
+      "source": "Federal Register - FDA",
       "sourceType": "federal_register",
-      "sourceId": "federal_register_hhs",
+      "sourceId": "federal_register_fda",
       "publishedAt": "2026-12-02",
       "category": "ai_tech",
       "relevance": 100,
@@ -559,9 +850,9 @@
       "title": "Medical Devices; Radiology Devices; Classification of the Radiology Software for Opportunistic Evaluation of Low Bone Mineral Density",
       "summary": "The Food and Drug Administration (FDA) is classifying the radiology software for opportunistic evaluation of low bone mineral density into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the radiology software for opportunistic evaluation of low bone mineral density. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.",
       "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24391/medical-devices-radiology-devices-classification-of-the-radiology-software-for-opportunistic",
-      "source": "Federal Register - HHS",
+      "source": "Federal Register - FDA",
       "sourceType": "federal_register",
-      "sourceId": "federal_register_hhs",
+      "sourceId": "federal_register_fda",
       "publishedAt": "2026-12-02",
       "category": "general_market",
       "relevance": 100,
@@ -850,30 +1141,6 @@
       "categoryLabel": "Policy & Reimbursement"
     },
     {
-      "title": "Current List of HHS-Certified Laboratories and Instrumented Initial Testing Facilities Which Meet Minimum Standards To Engage in Urine and Oral Fluid Drug Testing for Federal Agencies",
-      "summary": "The Department of Health and Human Services (HHS) provides notice of the laboratories and Instrumented Initial Testing Facilities (IITFs) currently certified to meet the standards of the Mandatory Guidelines for Federal Workplace Drug Testing Programs (Mandatory Guidelines) using Urine and the laboratories currently certified to meet the standards of the Mandatory Guidelines using Oral Fluid.",
-      "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24358/current-list-of-hhs-certified-laboratories-and-instrumented-initial-testing-facilities-which-meet",
-      "source": "Federal Register - HHS",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_hhs",
-      "publishedAt": "2026-12-01",
-      "category": "policy_reimbursement",
-      "relevance": 100,
-      "categoryLabel": "Policy & Reimbursement"
-    },
-    {
-      "title": "Proposed Information Collection Activity; Advance Planning Document Process",
-      "summary": "The Department of Health and Human Services, Administration for Children and Families (ACF), Office of Child Support Enforcement (OCSE), proposes to extend approval for the Advance Planning Document (APD) Process (Office of Management and Budget #: 0970-0417, expiration March 31, 2027) for 3 years. ACF has updated the burden estimates to better reflect the anticipated number and frequency of responses and the estimated time required to prepare APD submissions. The proposed annual burden is 6,398.5 hours, a 30.14 percent decrease from the currently approved 9,158.5 annual burden hours.",
-      "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24351/proposed-information-collection-activity-advance-planning-document-process",
-      "source": "Federal Register - HHS",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_hhs",
-      "publishedAt": "2026-12-01",
-      "category": "general_market",
-      "relevance": 100,
-      "categoryLabel": "General Market"
-    },
-    {
       "title": "Hemodialysis Bloodline Set Recall: B. Braun Medical Inc. Removes Streamline Bloodline Set for Dialog+",
       "summary": "The dialyzer connector may not be attached appropriately, resulting in leaking and potential blood loss.",
       "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/hemodialysis-bloodline-set-recall-b-braun-medical-inc-removes-streamline-bloodline-set-dialog",
@@ -910,6 +1177,42 @@
       "categoryLabel": "Capacity & Expansion"
     },
     {
+      "title": "HUM 8-K filing - Humana Inc.",
+      "summary": "Humana Inc. filed 8-K with the SEC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/49071/000004907126000072/hum-20261201.htm",
+      "source": "SEC Healthcare Filings",
+      "sourceType": "sec_filings",
+      "sourceId": "sec_healthcare_filings",
+      "publishedAt": "2026-12-01",
+      "category": "general_market",
+      "relevance": 85,
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Current List of HHS-Certified Laboratories and Instrumented Initial Testing Facilities Which Meet Minimum Standards To Engage in Urine and Oral Fluid Drug Testing for Federal Agencies",
+      "summary": "The Department of Health and Human Services (HHS) provides notice of the laboratories and Instrumented Initial Testing Facilities (IITFs) currently certified to meet the standards of the Mandatory Guidelines for Federal Workplace Drug Testing Programs (Mandatory Guidelines) using Urine and the laboratories currently certified to meet the standards of the Mandatory Guidelines using Oral Fluid.",
+      "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24358/current-list-of-hhs-certified-laboratories-and-instrumented-initial-testing-facilities-which-meet",
+      "source": "Federal Register - HHS",
+      "sourceType": "federal_register",
+      "sourceId": "federal_register_hhs",
+      "publishedAt": "2026-12-01",
+      "category": "policy_reimbursement",
+      "relevance": 100,
+      "categoryLabel": "Policy & Reimbursement"
+    },
+    {
+      "title": "Proposed Information Collection Activity; Advance Planning Document Process",
+      "summary": "The Department of Health and Human Services, Administration for Children and Families (ACF), Office of Child Support Enforcement (OCSE), proposes to extend approval for the Advance Planning Document (APD) Process (Office of Management and Budget #: 0970-0417, expiration March 31, 2027) for 3 years. ACF has updated the burden estimates to better reflect the anticipated number and frequency of responses and the estimated time required to prepare APD submissions. The proposed annual burden is 6,398.5 hours, a 30.14 percent decrease from the currently approved 9,158.5 annual burden hours.",
+      "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24351/proposed-information-collection-activity-advance-planning-document-process",
+      "source": "Federal Register - HHS",
+      "sourceType": "federal_register",
+      "sourceId": "federal_register_hhs",
+      "publishedAt": "2026-12-01",
+      "category": "general_market",
+      "relevance": 100,
+      "categoryLabel": "General Market"
+    },
+    {
       "title": "Center for Scientific Review; Amended Notice of Meeting",
       "summary": "",
       "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24366/center-for-scientific-review-amended-notice-of-meeting",
@@ -943,18 +1246,6 @@
       "publishedAt": "2026-12-01",
       "category": "general_market",
       "relevance": 96,
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "HUM 8-K filing - Humana Inc.",
-      "summary": "Humana Inc. filed 8-K with the SEC.",
-      "url": "https://www.sec.gov/Archives/edgar/data/49071/000004907126000072/hum-20261201.htm",
-      "source": "SEC Healthcare Filings",
-      "sourceType": "sec_filings",
-      "sourceId": "sec_healthcare_filings",
-      "publishedAt": "2026-12-01",
-      "category": "general_market",
-      "relevance": 85,
       "categoryLabel": "General Market"
     },
     {
@@ -1228,24 +1519,12 @@
       "categoryLabel": "AI & Digital Tech"
     },
     {
-      "title": "Further Reducing Bureaucracy and Burden in Part 1370",
-      "summary": "The Department of Health and Human Services, Administration for Children and Families proposes to further remove and replace the Family Violence Prevention and Services Program regulations to streamline, reduce duplication with statutory language, and establish a regulatory process for de-designating organizations that no longer carry out the functions required of a State Domestic Violence Coalition.",
-      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24239/further-reducing-bureaucracy-and-burden-in-part-1370",
-      "source": "Federal Register - HHS",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_hhs",
-      "publishedAt": "2026-11-30",
-      "category": "general_market",
-      "relevance": 100,
-      "categoryLabel": "General Market"
-    },
-    {
       "title": "Medical Devices; Radiology Devices; Classification of the Post-Ablation Tissue Response Prediction Software",
       "summary": "The Food and Drug Administration (FDA) is classifying the post-ablation tissue response prediction software into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the post-ablation tissue response prediction software. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.",
       "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24214/medical-devices-radiology-devices-classification-of-the-post-ablation-tissue-response-prediction",
-      "source": "Federal Register - HHS",
+      "source": "Federal Register - FDA",
       "sourceType": "federal_register",
-      "sourceId": "federal_register_hhs",
+      "sourceId": "federal_register_fda",
       "publishedAt": "2026-11-30",
       "category": "general_market",
       "relevance": 100,
@@ -1255,9 +1534,9 @@
       "title": "Medical Devices; Gastroenterology-Urology Devices; Classification of the Gastrointestinal Capsule Endoscopy Analysis Software Device",
       "summary": "The Food and Drug Administration (FDA) is classifying the gastrointestinal capsule endoscopy analysis software device into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the gastrointestinal capsule endoscopy analysis software device. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.",
       "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24213/medical-devices-gastroenterology-urology-devices-classification-of-the-gastrointestinal-capsule",
-      "source": "Federal Register - HHS",
+      "source": "Federal Register - FDA",
       "sourceType": "federal_register",
-      "sourceId": "federal_register_hhs",
+      "sourceId": "federal_register_fda",
       "publishedAt": "2026-11-30",
       "category": "general_market",
       "relevance": 100,
@@ -1334,6 +1613,18 @@
       "category": "ai_tech",
       "relevance": 98,
       "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "Further Reducing Bureaucracy and Burden in Part 1370",
+      "summary": "The Department of Health and Human Services, Administration for Children and Families proposes to further remove and replace the Family Violence Prevention and Services Program regulations to streamline, reduce duplication with statutory language, and establish a regulatory process for de-designating organizations that no longer carry out the functions required of a State Domestic Violence Coalition.",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24239/further-reducing-bureaucracy-and-burden-in-part-1370",
+      "source": "Federal Register - HHS",
+      "sourceType": "federal_register",
+      "sourceId": "federal_register_hhs",
+      "publishedAt": "2026-11-30",
+      "category": "general_market",
+      "relevance": 100,
+      "categoryLabel": "General Market"
     },
     {
       "title": "Agency Forms Undergoing Paperwork Reduction Act Review",
@@ -2911,42 +3202,6 @@
       "categoryLabel": "Policy & Reimbursement"
     },
     {
-      "title": "Over-the-Counter Monograph Order Requests: Format and Content; Guidance for Industry; Availability",
-      "summary": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance for industry titled \"Over-the- Counter Monograph Order Requests: Format and Content.\" This guidance provides recommendations on the format and content of the information that a requestor should provide in an over-the-counter (OTC) monograph order request (OMOR) and identifies relevant guidance documents to assist requestors in preparing their OMORs. This guidance finalizes the draft guidance titled \"Over-the-Counter Monograph Order Requests (OMORs): Format and Content\" issued on April 13, 2023.",
-      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-24015/over-the-counter-monograph-order-requests-format-and-content-guidance-for-industry-availability",
-      "source": "Federal Register - FDA",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_fda",
-      "publishedAt": "2026-11-25",
-      "category": "ai_tech",
-      "relevance": 100,
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "VIAVI Solutions; Filing of Color Additive Petition",
-      "summary": "The Food and Drug Administration (FDA or we) is announcing that we have filed a color additive petition, submitted by VIAVI Solutions, proposing that the color additive regulations be amended to provide for the safe use of magnesium fluoride-aluminum flake for use in nail polish at a maximum level of 16 percent of the final product.",
-      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-24009/viavi-solutions-filing-of-color-additive-petition",
-      "source": "Federal Register - FDA",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_fda",
-      "publishedAt": "2026-11-25",
-      "category": "ai_tech",
-      "relevance": 100,
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "Compounding Animal Drugs From Bulk Drug Substances: Compounding Under CGMP in Federally-Registered Facilities; Draft Guidance for Industry; Extension of Comment Period",
-      "summary": "The Food and Drug Administration (FDA or the Agency) is extending the comment period for the notice of availability that appeared in the Federal Register of August 28, 2026. In the notice, FDA requested comments on the draft guidance for industry (GFI) #256B titled \"Compounding Animal Drugs from Bulk Drug Substances: Compounding under CGMP in Federally-Registered Facilities.\" The Agency is taking this action in response to requests for an extension to allow interested persons additional time to submit comments.",
-      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23995/compounding-animal-drugs-from-bulk-drug-substances-compounding-under-cgmp-in-federally-registered",
-      "source": "Federal Register - FDA",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_fda",
-      "publishedAt": "2026-11-25",
-      "category": "ai_tech",
-      "relevance": 100,
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
       "title": "Early Alert: ICU Medical Removes Portex Endotracheal Tubes",
       "summary": "Certain Portex Endotracheal Tubes removed due to material softness issue that may lead to delays and issues with intubation.",
       "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-icu-medical-removes-portex-endotracheal-tubes",
@@ -2992,6 +3247,42 @@
       "publishedAt": "2026-11-25",
       "category": "ai_tech",
       "relevance": 98,
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "Over-the-Counter Monograph Order Requests: Format and Content; Guidance for Industry; Availability",
+      "summary": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance for industry titled \"Over-the- Counter Monograph Order Requests: Format and Content.\" This guidance provides recommendations on the format and content of the information that a requestor should provide in an over-the-counter (OTC) monograph order request (OMOR) and identifies relevant guidance documents to assist requestors in preparing their OMORs. This guidance finalizes the draft guidance titled \"Over-the-Counter Monograph Order Requests (OMORs): Format and Content\" issued on April 13, 2023.",
+      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-24015/over-the-counter-monograph-order-requests-format-and-content-guidance-for-industry-availability",
+      "source": "Federal Register - FDA",
+      "sourceType": "federal_register",
+      "sourceId": "federal_register_fda",
+      "publishedAt": "2026-11-25",
+      "category": "ai_tech",
+      "relevance": 100,
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "VIAVI Solutions; Filing of Color Additive Petition",
+      "summary": "The Food and Drug Administration (FDA or we) is announcing that we have filed a color additive petition, submitted by VIAVI Solutions, proposing that the color additive regulations be amended to provide for the safe use of magnesium fluoride-aluminum flake for use in nail polish at a maximum level of 16 percent of the final product.",
+      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-24009/viavi-solutions-filing-of-color-additive-petition",
+      "source": "Federal Register - FDA",
+      "sourceType": "federal_register",
+      "sourceId": "federal_register_fda",
+      "publishedAt": "2026-11-25",
+      "category": "ai_tech",
+      "relevance": 100,
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "Compounding Animal Drugs From Bulk Drug Substances: Compounding Under CGMP in Federally-Registered Facilities; Draft Guidance for Industry; Extension of Comment Period",
+      "summary": "The Food and Drug Administration (FDA or the Agency) is extending the comment period for the notice of availability that appeared in the Federal Register of August 28, 2026. In the notice, FDA requested comments on the draft guidance for industry (GFI) #256B titled \"Compounding Animal Drugs from Bulk Drug Substances: Compounding under CGMP in Federally-Registered Facilities.\" The Agency is taking this action in response to requests for an extension to allow interested persons additional time to submit comments.",
+      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23995/compounding-animal-drugs-from-bulk-drug-substances-compounding-under-cgmp-in-federally-registered",
+      "source": "Federal Register - FDA",
+      "sourceType": "federal_register",
+      "sourceId": "federal_register_fda",
+      "publishedAt": "2026-11-25",
+      "category": "ai_tech",
+      "relevance": 100,
       "categoryLabel": "AI & Digital Tech"
     },
     {
@@ -3529,18 +3820,6 @@
       "categoryLabel": "AI & Digital Tech"
     },
     {
-      "title": "Green Lumber Holdings, LLC Issues Recall and Consumer Safety Alert",
-      "summary": "COSTA MESA, Calif., Nov. 19, 2026 /PRNewswire/ -- Green Lumber Holdings, LLC (\"Green Lumber\") is recalling lot GL01 (expiration 09/27) of Green Lumber Natural Fuel For Men due to undeclared tadalafil. Green Lumber will initiate the recall on November 19, 2026, to the consumer level.",
-      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/green-lumber-holdings-llc-issues-recall-and-consumer-safety-alert",
-      "source": "FDA MedWatch RSS",
-      "sourceType": "rss",
-      "sourceId": "fda_medwatch_rss",
-      "publishedAt": "2026-11-24",
-      "category": "general_market",
-      "relevance": 100,
-      "categoryLabel": "General Market"
-    },
-    {
       "title": "Golden State Medical Supply, Inc. Issues a Voluntary Nationwide Recall of Ibuprofen 800mg Tablets. Due to Potential Aluminum Particulate Contamination Localized on the Surface of the Tablets",
       "summary": "FOR IMMEDIATE RELEASE – November 23, 2026, Golden State Medical Supply, Incorporated (GSMS, Inc.) - Camarillo, CA has initiated a voluntary consumer level recall of Ibuprofen 800mg Tablets (NDC 51407-841-05) Lot# GS069303 due to potential aluminum particulate contamination localized on the surface o",
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/golden-state-medical-supply-inc-issues-voluntary-nationwide-recall-ibuprofen-800mg-tablets-due",
@@ -3563,6 +3842,18 @@
       "category": "ai_tech",
       "relevance": 100,
       "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "Green Lumber Holdings, LLC Issues Recall and Consumer Safety Alert",
+      "summary": "COSTA MESA, Calif., Nov. 19, 2026 /PRNewswire/ -- Green Lumber Holdings, LLC (\"Green Lumber\") is recalling lot GL01 (expiration 09/27) of Green Lumber Natural Fuel For Men due to undeclared tadalafil. Green Lumber will initiate the recall on November 19, 2026, to the consumer level.",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/green-lumber-holdings-llc-issues-recall-and-consumer-safety-alert",
+      "source": "FDA MedWatch RSS",
+      "sourceType": "rss",
+      "sourceId": "fda_medwatch_rss",
+      "publishedAt": "2026-11-24",
+      "category": "general_market",
+      "relevance": 100,
+      "categoryLabel": "General Market"
     },
     {
       "title": "UHS 8-K filing - Universal Health Services, Inc.",
@@ -4599,258 +4890,6 @@
       "source": "Fierce Healthcare",
       "publishedAt": "2026-11-23",
       "summary": "The company is positioning itself as a continuous health monitor that goes beyond fitness tracking. The device's 24/7 physiological data can function almost like an ongoing health check, becoming a bridge between everyday health and medical care, Whoop's CEO said.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "Heidi Overton’s FDA nomination pulled by White House",
-      "url": "https://www.fiercehealthcare.com/pharma/overtons-fda-nomination-has-been-pulled-white-house",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-23",
-      "summary": "The White House is pulling Heidi Overton’s nomination to lead the FDA just hours before the Senate was scheduled to vote on her confirmation.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "Medicare Shared Savings Program saved $2.5B last year: CMS",
-      "url": "https://www.fiercehealthcare.com/regulatory/medicare-shared-savings-program-saved-25b-last-year-cms",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-23",
-      "summary": "The Medicare Shared Savings Program has reached the highest savings number in its history, according to new federal data.",
-      "category": "policy_reimbursement",
-      "categoryLabel": "Policy & Reimbursement"
-    },
-    {
-      "title": "Optum Rx rolls out new pharmacy tools aimed at transparency",
-      "url": "https://www.fiercehealthcare.com/payers/optum-rx-rolls-out-new-pharmacy-tools-aimed-transparency",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-23",
-      "summary": "Earlier this year, Optum Rx teased the rollout of new pharmacy tools designed to address medication cost and access.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "HLTH 2026: Teladoc Health's weight care program lets employers partially contribute to GLP-1 costs",
-      "url": "https://www.fiercehealthcare.com/health-tech/hlth-2026-teladoc-health-expands-weight-care-program-new-employer-offering",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-23",
-      "summary": "Through the new option, employers can offer employees partially comped access to the medications from Eli Lilly and Novo Nordisk alongside other benefits, like personalized lifestyle coaching.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "HLTH 2026 Daily Tracker: F1 mania takes over HLTH; Why DJ Steve Aoki is investing in innovative science",
-      "url": "https://www.fiercehealthcare.com/health-tech/hlth26-daily-tracker-health-techs-ai-powered-pitch-falling-flat-survey-finds-vynca",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-23",
-      "summary": "The Fierce Healthcare team is on the ground at HLTH 2026. Stick with this news tracker to catch all the highlights from the show floor, and click here for additional coverage from the conference.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "Payer mix, non-labor expenses dragged hospital margins in September",
-      "url": "https://www.fiercehealthcare.com/providers/payer-mix-non-labor-expenses-dragged-hospital-margins-september",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-23",
-      "summary": "Uncompensated care and cost pressures haven't gone away for hospitals, leading to a “historically large portion” of the nation’s hospitals running on negative or near-zero operating margins, Kaufman Hall warned in its latest industry benchmark.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "HLTH 2026: American Hospital Association, West Health Institute announce new collaboration with BD",
-      "url": "https://www.fiercehealthcare.com/health-tech/hlth-2026-american-hospital-association-west-health-institute-announce-new",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-23",
-      "summary": "The collaboration, which begins with a cohort of 10 hospitals, aims to accelerate the adoption of technologies shown to improve patient care.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "Restoring trust: Embattled CDC, HHS officials on their priorities for 2027",
-      "url": "https://www.fiercehealthcare.com/regulatory/restoring-trust-cdc-hhs-officials-break-down-priorities-milken-summit",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-23",
-      "summary": "CDC Director Erica Schwartz, M.D.",
-      "category": "policy_reimbursement",
-      "categoryLabel": "Policy & Reimbursement"
-    },
-    {
-      "title": "Fierce Healthcare Layoff Tracker—athenahealth cutting 4% of workforce; Ascension lays off 51 amid outsourcing",
-      "url": "https://www.fiercehealthcare.com/finance/fierce-healthcare-layoff-tracker-2026-job-cuts-eliminations-health-systems-hospitals",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-23",
-      "summary": "Stick with this tracker for the latest layoff and workforce updates from across healthcare.",
-      "category": "closures_layoffs",
-      "categoryLabel": "Closures & Layoffs"
-    },
-    {
-      "title": "CMS issues Medicare Advantage proposals aimed at boosting competition",
-      "url": "https://www.fiercehealthcare.com/regulatory/cms-issues-medicare-advantage-proposals-aimed-boosting-competition",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-22",
-      "summary": "The Trump administration has proposed a slew of changes to Medicare Advantage and Part D designed to \"revitalize care\" in these markets.",
-      "category": "policy_reimbursement",
-      "categoryLabel": "Policy & Reimbursement"
-    },
-    {
-      "title": "UnitedHealth the latest insurer to sue over the 2027 Medicare Advantage star ratings",
-      "url": "https://www.fiercehealthcare.com/payers/alignment-healthcare-sues-cms-over-its-2027-medicare-advantage-star-ratings",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-22",
-      "summary": "CVS Heath's Aetna is joining the ranks of insurers suing over its results in the 2027 Medicare Advantage star ratings.",
-      "category": "policy_reimbursement",
-      "categoryLabel": "Policy & Reimbursement"
-    },
-    {
-      "title": "CMS to withdraw moratorium on new ACA broker registrations",
-      "url": "https://www.fiercehealthcare.com/payers/nabip-sues-cms-over-moratorium-new-aca-broker-registrations",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-22",
-      "summary": "CMS had instituted the moratorium in late September as part of its broader push to combat fraud on the Affordable Care Act's exchanges.",
-      "category": "policy_reimbursement",
-      "categoryLabel": "Policy & Reimbursement"
-    },
-    {
-      "title": "Consumers believe AI will be key in making healthcare simpler: survey",
-      "url": "https://www.fiercehealthcare.com/payers/consumers-believe-ai-will-be-key-making-healthcare-simpler-survey",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-22",
-      "summary": "Americans want a healthcare experience that's simpler and easier to understand, and artificial intelligence may be the key to getting there, a new survey shows.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "HLTH 2026: Elsevier upgrades ClinicalKey AI with full patient EHR context",
-      "url": "https://www.fiercehealthcare.com/health-tech/hlth-2026-elsevier-upgrades-clinicalkey-ai-full-patient-ehr-context",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-22",
-      "summary": "San Juan Regional Medical Center is using ClinicalKey AI to give clinicians faster access to evidence-based guidance combined with patient-specific EHR data, with the goal of improving care and easing workforce constraints.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "Cigna Group Foundation making $31.5M in grants available to community organizations in 10 states",
-      "url": "https://www.fiercehealthcare.com/payers/cigna-group-foundation-making-315m-grants-available-community-organizations-10-states",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-22",
-      "summary": "Cigna is making $31.5 million in grant funding available over the next three years to nonprofits in 10 states that are aiming to tackle several key community health priorities.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "Florida court tosses Tampa General Hospital's suit against Eli Lilly over 340B discounts",
-      "url": "https://www.fiercehealthcare.com/providers/tampa-general-hospital-sues-eli-lilly-over-pulled-340b-discounts",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-22",
-      "summary": "The hospital initially sued the pharmaceutical company over a policy it implemented that requires providers to submit claims-level data on pharmacy and medical dispensing if they participate in 340B.",
-      "category": "policy_reimbursement",
-      "categoryLabel": "Policy & Reimbursement"
-    },
-    {
-      "title": "Healthcare purchasers must weigh hospital quality alongside their prices, Leapfrog says",
-      "url": "https://www.fiercehealthcare.com/providers/healthcare-purchasers-must-weigh-hospital-quality-alongside-their-prices",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-22",
-      "summary": "The hospital safety watchdog paired the latest release of its hospital safety scores with calls for policymakers, purchasers and other stakeholders to consider hospital price and quality transparency side by side.",
-      "category": "quality_safety",
-      "categoryLabel": "Quality & Safety"
-    },
-    {
-      "title": "Aetna unveils new program aimed at offering end-to-end support for moms and babies",
-      "url": "https://www.fiercehealthcare.com/payers/aetna-unveils-new-program-aimed-offering-end-end-support-moms-and-babies",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-22",
-      "summary": "Aetna is rolling out a new program that aims to provide key end-to-end care for pregnant women, new mothers and infants.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "UnitedHealthcare's new care model leans on community pharmacies",
-      "url": "https://www.fiercehealthcare.com/payers/unitedhealthcare-unveils-new-care-model-leans-community-pharmacies",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-22",
-      "summary": "UnitedHealthcare is teaming up with CPSEN for its UHC Pharmacy Care Hub model, a new program that aims to lean on community pharmacists to reach Medicaid patients.",
-      "category": "policy_reimbursement",
-      "categoryLabel": "Policy & Reimbursement"
-    },
-    {
-      "title": "Department of Labor moves to end expedited green cards for nurses, physical therapists",
-      "url": "https://www.fiercehealthcare.com/regulatory/department-labor-moves-end-expedited-green-cards-nurses-physical-therapists",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-22",
-      "summary": "The Trump administration proposed eliminating a longstanding exemption to the permanent labor certification program, the latest in a string of policies raising the bar for foreign-born healthcare workers seeking employer sponsorship.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "HLTH 2026: Viz.ai’s chief clinical officer on takeaways, goals of AI collab with National Rural Health Association",
-      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/hlth-2026-vizais-chief-clinical-officer-takeaways-goals-national-rural",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-22",
-      "summary": "Viz.ai Chief Clinical Officer Andrew Ibrahim, M.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "HLTH 2026: Noom, Hims & Hers roll out peptide offerings",
-      "url": "https://www.fiercehealthcare.com/health-tech/hlth-2026-hims-hers-noom-launch-peptide-brands",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-22",
-      "summary": "Noom and Hims &amp; Hers are making a play for the booming peptide market as the federal government loosens restrictions on compounded treatments.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "How bait-and-switch tactics complicate the search for mental healthcare",
-      "url": "https://www.fiercehealthcare.com/providers/how-bait-and-switch-tactics-complicate-search-mental-healthcare",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-22",
-      "summary": "In the latest episode of \"Podnosis,\" we explore how deceptive online marketing tactics and other barriers make it harder for people to find appropriate mental healthcare.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "Longevity platform Hone Health nabs $228M to build out offerings",
-      "url": "https://www.fiercehealthcare.com/digital-health/longevity-platform-hone-health-nabs-228m-build-out-offerings",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-22",
-      "summary": "The investment, which includes equity and growth financing, will support Hone's expansion into more clinical programming, more diagnostics, its clinical AI and clinical trial infrastructure.",
-      "category": "capacity_expansion",
-      "categoryLabel": "Capacity & Expansion"
-    },
-    {
-      "title": "HLTH 2026: How Whoop aims to play a bigger role in healthcare",
-      "url": "https://www.fiercehealthcare.com/health-tech/hlth-2026-how-whoop-aims-play-bigger-role-healthcare",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-22",
-      "summary": "The company is positioning itself as a continuous health monitor that goes beyond fitness tracking. The device's 24/7 physiological data can function almost like an ongoing health check, becoming a bridge between everyday health and medical care, Whoop's CEO said.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "Heidi Overton’s FDA nomination pulled by White House",
-      "url": "https://www.fiercehealthcare.com/pharma/overtons-fda-nomination-has-been-pulled-white-house",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-22",
-      "summary": "The White House is pulling Heidi Overton’s nomination to lead the FDA just hours before the Senate was scheduled to vote on her confirmation.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "Medicare Shared Savings Program saved $2.5B last year: CMS",
-      "url": "https://www.fiercehealthcare.com/regulatory/medicare-shared-savings-program-saved-25b-last-year-cms",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-22",
-      "summary": "The Medicare Shared Savings Program has reached the highest savings number in its history, according to new federal data.",
-      "category": "policy_reimbursement",
-      "categoryLabel": "Policy & Reimbursement"
-    },
-    {
-      "title": "Optum Rx rolls out new pharmacy tools aimed at transparency",
-      "url": "https://www.fiercehealthcare.com/payers/optum-rx-rolls-out-new-pharmacy-tools-aimed-transparency",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-22",
-      "summary": "Earlier this year, Optum Rx teased the rollout of new pharmacy tools designed to address medication cost and access.",
       "category": "ai_tech",
       "categoryLabel": "AI & Digital Tech"
     }
