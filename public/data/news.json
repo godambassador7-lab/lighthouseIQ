@@ -1,81 +1,81 @@
 {
-  "lastUpdated": "2026-12-05T02:23:54.484Z",
+  "lastUpdated": "2026-12-05T11:41:24.160Z",
   "scope": "US healthcare",
   "retentionDays": 90,
   "maxArticles": 500,
   "sourceHealth": {
     "totalSources": 10,
-    "staleSources": 4,
-    "healthySources": 6,
+    "staleSources": 2,
+    "healthySources": 8,
     "sources": [
       {
         "source": "Fierce Healthcare",
-        "articleCount": 212,
+        "articleCount": 207,
         "latestPublishedAt": "2026-12-05T00:00:00.000Z",
-        "staleHours": 2,
+        "staleHours": 11,
         "status": "ok"
       },
       {
         "source": "Becker's Hospital Review",
         "articleCount": 96,
         "latestPublishedAt": "2026-12-04T00:00:00.000Z",
-        "staleHours": 26,
+        "staleHours": 35,
         "status": "ok"
       },
       {
         "source": "STAT News",
         "articleCount": 91,
         "latestPublishedAt": "2026-12-04T00:00:00.000Z",
-        "staleHours": 26,
+        "staleHours": 35,
         "status": "ok"
       },
       {
         "source": "Federal Register - HHS",
         "articleCount": 41,
-        "latestPublishedAt": "2026-12-04T00:00:00.000Z",
-        "staleHours": 26,
+        "latestPublishedAt": "2026-12-07T00:00:00.000Z",
+        "staleHours": -37,
         "status": "ok"
       },
       {
         "source": "Healthcare Dive",
         "articleCount": 25,
         "latestPublishedAt": "2026-12-04T00:00:00.000Z",
-        "staleHours": 26,
+        "staleHours": 35,
         "status": "ok"
       },
       {
         "source": "Federal Register - FDA",
-        "articleCount": 15,
-        "latestPublishedAt": "2026-12-02T00:00:00.000Z",
-        "staleHours": 74,
-        "status": "stale"
+        "articleCount": 19,
+        "latestPublishedAt": "2026-12-03T00:00:00.000Z",
+        "staleHours": 59,
+        "status": "ok"
       },
       {
         "source": "FDA MedWatch RSS",
         "articleCount": 13,
         "latestPublishedAt": "2026-12-03T00:00:00.000Z",
-        "staleHours": 50,
+        "staleHours": 59,
         "status": "ok"
       },
       {
         "source": "Federal Register - CMS",
-        "articleCount": 4,
-        "latestPublishedAt": "2026-11-27T00:00:00.000Z",
-        "staleHours": 194,
-        "status": "stale"
+        "articleCount": 5,
+        "latestPublishedAt": "2026-12-07T00:00:00.000Z",
+        "staleHours": -37,
+        "status": "ok"
       },
       {
         "source": "SEC Healthcare Filings",
         "articleCount": 2,
         "latestPublishedAt": "2026-12-01T00:00:00.000Z",
-        "staleHours": 98,
+        "staleHours": 107,
         "status": "stale"
       },
       {
         "source": "National Nurses United RSS",
         "articleCount": 1,
         "latestPublishedAt": "2026-12-01T00:00:00.000Z",
-        "staleHours": 98,
+        "staleHours": 107,
         "status": "stale"
       }
     ]
@@ -99,7 +99,7 @@
     },
     "quality_safety": {
       "label": "Quality & Safety",
-      "count": 7
+      "count": 6
     },
     "capacity_expansion": {
       "label": "Capacity & Expansion",
@@ -111,14 +111,12 @@
     },
     "general_market": {
       "label": "General Market",
-      "count": 197
+      "count": 198
     }
   },
   "quality": {
-    "status": "warning",
-    "failedChecks": [
-      "maxStaleSources"
-    ],
+    "status": "pass",
+    "failedChecks": [],
     "checks": {
       "minUniqueSources": {
         "threshold": 8,
@@ -127,7 +125,7 @@
       },
       "minArticles24h": {
         "threshold": 20,
-        "actual": 25,
+        "actual": 30,
         "pass": true
       },
       "minRequiredCategoriesCovered": {
@@ -137,12 +135,72 @@
       },
       "maxStaleSources": {
         "threshold": 2,
-        "actual": 4,
-        "pass": false
+        "actual": 2,
+        "pass": true
       }
     }
   },
   "articles": [
+    {
+      "title": "Agency Information Collection Activities: Proposed Collection; Comment Request",
+      "summary": "The Centers for Medicare & Medicaid Services (CMS) is announcing an opportunity for the public to comment on CMS' intention to collect information from the public. Under the Paperwork Reduction Act of 1995 (PRA), federal agencies are required to publish notice in the Federal Register concerning each proposed collection of information (including each proposed extension or reinstatement of an existing collection of information) and to allow 60 days for public comment on the proposed action. Interested persons are invited to send comments regarding our burden estimates or any other aspect of this collection of information, including the necessity and utility of the proposed information collection for the proper performance of the agency's functions, the accuracy of the estimated burden, ways to enhance the quality, utility, and clarity of the information to be collected, and the use of automated collection techniques or other forms of information technology to minimize the information collection burden.",
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24756/agency-information-collection-activities-proposed-collection-comment-request",
+      "source": "Federal Register - CMS",
+      "sourceType": "federal_register",
+      "sourceId": "federal_register_cms",
+      "publishedAt": "2026-12-07",
+      "category": "policy_reimbursement",
+      "relevance": 100,
+      "categoryLabel": "Policy & Reimbursement"
+    },
+    {
+      "title": "Providing Submissions in Electronic Format-Postmarketing Safety Reports (Revised); Draft Guidance for Industry; Availability",
+      "summary": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a draft guidance for industry titled \"Providing Submissions in Electronic Format--Postmarketing Safety Reports (Revised).\" This draft revises the final guidance, which was issued in April 2022, and is intended to provide general information pertaining to electronic submission of postmarketing safety reports (individual case safety reports (ICSRs), attachments to ICSRs (ICSR attachments)), and other postmarketing safety reports for certain human drugs, biological products, and combination products. FDA is revising this guidance to reflect the Agency's recommendations on submitting postmarketing safety reports electronically to comply with the requirements in the final rules \"Current Good Manufacturing Practice, Certification, Postmarketing Safety Reporting, and Labeling Requirements for Certain Medical Gases\" and \"Nonprescription Drug Product With an Additional Condition for Nonprescription Use.\"",
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24752/providing-submissions-in-electronic-format-postmarketing-safety-reports-revised-draft-guidance-for",
+      "source": "Federal Register - HHS",
+      "sourceType": "federal_register",
+      "sourceId": "federal_register_hhs",
+      "publishedAt": "2026-12-07",
+      "category": "ai_tech",
+      "relevance": 100,
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "Compliance Policy for Registration and Product Listing for Owners and Operators of Domestic Tobacco Product Establishments; Guidance for Industry; Availability",
+      "summary": "The Food and Drug Administration (FDA, the Agency, or we) is announcing the availability of a final guidance for industry titled \"Compliance Policy for Registration and Product Listing for Owners and Operators of Domestic Tobacco Product Establishments.\" This guidance document is intended to assist owners and operators of domestic tobacco product establishments with the registration and product listing submissions required by the Food, Drug, and Cosmetic Act (FD&C Act). This guidance document specifically discusses FDA's compliance policy for the requirements to submit to FDA tobacco product establishment registration and product listing information on or before December 31, 2026. This guidance announces FDA's intent to delay enforcement of these requirements for an additional 6 months after the December 31, 2026, deadline, until June 30, 2027.",
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24746/compliance-policy-for-registration-and-product-listing-for-owners-and-operators-of-domestic-tobacco",
+      "source": "Federal Register - HHS",
+      "sourceType": "federal_register",
+      "sourceId": "federal_register_hhs",
+      "publishedAt": "2026-12-07",
+      "category": "ai_tech",
+      "relevance": 100,
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "Donald Nchamukong: Final Debarment Order",
+      "summary": "The Food and Drug Administration (FDA or the Agency) is issuing an order under the Federal Food, Drug, and Cosmetic Act (FD&C Act) debarring Donald Nchamukong for a period of 5 years from importing or offering for import any drug into the United States. FDA bases this order on a finding that Mr. Nchamukong was convicted of one felony count under Federal law for conspiracy to smuggle goods into the United States, to commit loan fraud, and to distribute controlled substances. The factual basis supporting Mr. Nchamukong's conviction, as described below, is conduct relating to the importation into the United States of a drug or controlled substance. Mr. Nchamukong was given notice of the proposed debarment and was given an opportunity to request a hearing to show why he should not be debarred. As of August 24, 2026 (more than 30 days after receipt of the notice), Mr. Nchamukong had not responded. Mr. Nchamukong's failure to respond and request a hearing constitutes a waiver of his right to a hearing concerning this matter.",
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24727/donald-nchamukong-final-debarment-order",
+      "source": "Federal Register - HHS",
+      "sourceType": "federal_register",
+      "sourceId": "federal_register_hhs",
+      "publishedAt": "2026-12-07",
+      "category": "ai_tech",
+      "relevance": 100,
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "Center for Scientific Review; Notice of Closed Meetings",
+      "summary": "",
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24699/center-for-scientific-review-notice-of-closed-meetings",
+      "source": "Federal Register - HHS",
+      "sourceType": "federal_register",
+      "sourceId": "federal_register_hhs",
+      "publishedAt": "2026-12-07",
+      "category": "general_market",
+      "relevance": 96,
+      "categoryLabel": "General Market"
+    },
     {
       "title": "CBO analyzes potential impact, savings from hospital price caps",
       "url": "https://www.fiercehealthcare.com/regulatory/cbo-analyzes-potential-impact-savings-hospital-price-caps",
@@ -855,9 +913,9 @@
       "title": "Section 505(b)(2) Applications Proposing Nonprescription Use; Request for Information",
       "summary": "The Food and Drug Administration (FDA, the Agency, or we) is announcing a request for information from the public regarding new drug applications (NDAs) submitted pursuant to section 505(b)(2) of the Federal Food, Drug, and Cosmetic Act (FD&C Act) that propose nonprescription use of a drug where that drug has been previously approved for prescription use in an application held by another applicant. The Agency will consider comments received from the public to inform its consideration of such 505(b)(2) NDAs, as well as determining whether to take additional steps, including issuing guidance on this issue.",
       "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24479/section-505b2-applications-proposing-nonprescription-use-request-for-information",
-      "source": "Federal Register - HHS",
+      "source": "Federal Register - FDA",
       "sourceType": "federal_register",
-      "sourceId": "federal_register_hhs",
+      "sourceId": "federal_register_fda",
       "publishedAt": "2026-12-03",
       "category": "general_market",
       "relevance": 100,
@@ -867,9 +925,9 @@
       "title": "E6(R3) Good Clinical Practice: Annex 2; International Council for Harmonisation; Guidance for Industry; Availability",
       "summary": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance for industry titled \"E6(R3) Good Clinical Practice: Annex 2.\" The guidance was prepared under the auspices of the International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use (ICH). The guidance provides additional considerations for the application of good clinical practice across various trial designs and data sources, specifically addressing trials incorporating decentralized and pragmatic elements and the use of real-world data. This guidance highlights the importance of quality by design, including the prioritization of efforts and resources on critical attributes of the trial that may impact the protection of participants and the reliability of results. The guidance is intended to support the use of innovative trial design and technologies by providing a risk-proportionate, quality-focused framework consistent with good clinical practice. The guidance finalizes the draft guidance of the same title issued on December 30, 2024, and represents the second annex to E6(R3) Good Clinical Practice. This final guidance for Annex 2 is being published as a combined document with the E6(R3) Good Clinical Practice Principles and Annex 1, which was previously published as a final guidance on September 9, 2025.",
       "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24478/e6r3-good-clinical-practice-annex-2-international-council-for-harmonisation-guidance-for-industry",
-      "source": "Federal Register - HHS",
+      "source": "Federal Register - FDA",
       "sourceType": "federal_register",
-      "sourceId": "federal_register_hhs",
+      "sourceId": "federal_register_fda",
       "publishedAt": "2026-12-03",
       "category": "quality_safety",
       "relevance": 100,
@@ -1287,9 +1345,9 @@
       "title": "Medical Devices; Cardiovascular Devices; Classification of the Temporary Coil Embolization Assist Device for Peripheral Vascular Use",
       "summary": "The Food and Drug Administration (FDA) is classifying the temporary coil embolization assist device for peripheral vascular use into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the temporary coil embolization assist device for peripheral vascular use. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.",
       "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24395/medical-devices-cardiovascular-devices-classification-of-the-temporary-coil-embolization-assist",
-      "source": "Federal Register - HHS",
+      "source": "Federal Register - FDA",
       "sourceType": "federal_register",
-      "sourceId": "federal_register_hhs",
+      "sourceId": "federal_register_fda",
       "publishedAt": "2026-12-02",
       "category": "general_market",
       "relevance": 100,
@@ -1299,9 +1357,9 @@
       "title": "Katelyn May Grummel: Final Debarment Order",
       "summary": "The Food and Drug Administration (FDA or the Agency) is issuing an order under the Federal Food, Drug, and Cosmetic Act (FD&C Act) debarring Katelyn May Grummel for a period of 5 years from importing or offering for import any drug into the United States. FDA bases this order on a finding that Ms. Grummel engaged in a pattern of importing or offering for import misbranded drugs (i.e., in an amount, frequency, or dosage that is inconsistent with her personal or household use) that are not designated in an authorized electronic data interchange system as products regulated by the FDA. Ms. Grummel was given notice of the proposed debarment and was given an opportunity to request a hearing to show why she should not be debarred. As of September 29, 2026 (more than 30 days after receipt of the notice), Ms. Grummel had not responded. Ms. Grummel's failure to respond and request a hearing constitutes a waiver of her right to a hearing concerning this matter.",
       "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24394/katelyn-may-grummel-final-debarment-order",
-      "source": "Federal Register - HHS",
+      "source": "Federal Register - FDA",
       "sourceType": "federal_register",
-      "sourceId": "federal_register_hhs",
+      "sourceId": "federal_register_fda",
       "publishedAt": "2026-12-02",
       "category": "ai_tech",
       "relevance": 100,
@@ -2064,6 +2122,18 @@
       "categoryLabel": "AI & Digital Tech"
     },
     {
+      "title": "Spring Wire Guide Recall: Arrow International Removes Products Containing Spring Wire Guide Components",
+      "summary": "Spring Wire Guides containing hydrophilic coating may detach and release particles into the bloodstream, risking embolism.",
+      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/spring-wire-guide-recall-arrow-international-removes-products-containing-spring-wire-guide",
+      "source": "FDA MedWatch RSS",
+      "sourceType": "rss",
+      "sourceId": "fda_medwatch_rss",
+      "publishedAt": "2026-11-30",
+      "category": "ai_tech",
+      "relevance": 98,
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
       "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Food Canning Establishment Registration, Process Filing, and Recordkeeping for Acidified Foods and Thermally Processed Low-Acid Foods in Hermetically Sealed Containers",
       "summary": "The Food and Drug Administration (FDA) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995.",
       "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24168/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
@@ -2085,18 +2155,6 @@
       "publishedAt": "2026-11-30",
       "category": "ai_tech",
       "relevance": 100,
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "Spring Wire Guide Recall: Arrow International Removes Products Containing Spring Wire Guide Components",
-      "summary": "Spring Wire Guides containing hydrophilic coating may detach and release particles into the bloodstream, risking embolism.",
-      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/spring-wire-guide-recall-arrow-international-removes-products-containing-spring-wire-guide",
-      "source": "FDA MedWatch RSS",
-      "sourceType": "rss",
-      "sourceId": "fda_medwatch_rss",
-      "publishedAt": "2026-11-30",
-      "category": "ai_tech",
-      "relevance": 98,
       "categoryLabel": "AI & Digital Tech"
     },
     {
@@ -4825,51 +4883,6 @@
       "summary": "The hospital initially sued the pharmaceutical company over a policy it implemented that requires providers to submit claims-level data on pharmacy and medical dispensing if they participate in 340B.",
       "category": "policy_reimbursement",
       "categoryLabel": "Policy & Reimbursement"
-    },
-    {
-      "title": "Healthcare purchasers must weigh hospital quality alongside their prices, Leapfrog says",
-      "url": "https://www.fiercehealthcare.com/providers/healthcare-purchasers-must-weigh-hospital-quality-alongside-their-prices",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-24",
-      "summary": "The hospital safety watchdog paired the latest release of its hospital safety scores with calls for policymakers, purchasers and other stakeholders to consider hospital price and quality transparency side by side.",
-      "category": "quality_safety",
-      "categoryLabel": "Quality & Safety"
-    },
-    {
-      "title": "Aetna unveils new program aimed at offering end-to-end support for moms and babies",
-      "url": "https://www.fiercehealthcare.com/payers/aetna-unveils-new-program-aimed-offering-end-end-support-moms-and-babies",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-24",
-      "summary": "Aetna is rolling out a new program that aims to provide key end-to-end care for pregnant women, new mothers and infants.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "UnitedHealthcare's new care model leans on community pharmacies",
-      "url": "https://www.fiercehealthcare.com/payers/unitedhealthcare-unveils-new-care-model-leans-community-pharmacies",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-24",
-      "summary": "UnitedHealthcare is teaming up with CPSEN for its UHC Pharmacy Care Hub model, a new program that aims to lean on community pharmacists to reach Medicaid patients.",
-      "category": "policy_reimbursement",
-      "categoryLabel": "Policy & Reimbursement"
-    },
-    {
-      "title": "Department of Labor moves to end expedited green cards for nurses, physical therapists",
-      "url": "https://www.fiercehealthcare.com/regulatory/department-labor-moves-end-expedited-green-cards-nurses-physical-therapists",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-24",
-      "summary": "The Trump administration proposed eliminating a longstanding exemption to the permanent labor certification program, the latest in a string of policies raising the bar for foreign-born healthcare workers seeking employer sponsorship.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "HLTH 2026: Viz.ai executive shares lessons from effort to expand AI adoption at rural hospitals",
-      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/hlth-2026-vizais-chief-clinical-officer-takeaways-goals-national-rural",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-24",
-      "summary": "Viz.ai Chief Clinical Officer Andrew Ibrahim, M.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
     }
   ]
 }
