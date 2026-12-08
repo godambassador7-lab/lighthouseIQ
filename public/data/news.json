@@ -1,81 +1,81 @@
 {
-  "lastUpdated": "2026-12-07T11:10:42.786Z",
+  "lastUpdated": "2026-12-08T01:36:41.517Z",
   "scope": "US healthcare",
   "retentionDays": 90,
   "maxArticles": 500,
   "sourceHealth": {
     "totalSources": 10,
-    "staleSources": 5,
-    "healthySources": 5,
+    "staleSources": 2,
+    "healthySources": 8,
     "sources": [
       {
         "source": "Fierce Healthcare",
-        "articleCount": 227,
-        "latestPublishedAt": "2026-12-07T00:00:00.000Z",
-        "staleHours": 11,
+        "articleCount": 237,
+        "latestPublishedAt": "2026-12-08T00:00:00.000Z",
+        "staleHours": 1,
         "status": "ok"
-      },
-      {
-        "source": "Becker's Hospital Review",
-        "articleCount": 90,
-        "latestPublishedAt": "2026-12-04T00:00:00.000Z",
-        "staleHours": 83,
-        "status": "stale"
       },
       {
         "source": "STAT News",
         "articleCount": 86,
+        "latestPublishedAt": "2026-12-08T00:00:00.000Z",
+        "staleHours": 1,
+        "status": "ok"
+      },
+      {
+        "source": "Becker's Hospital Review",
+        "articleCount": 84,
         "latestPublishedAt": "2026-12-07T00:00:00.000Z",
-        "staleHours": 11,
+        "staleHours": 25,
         "status": "ok"
       },
       {
         "source": "Federal Register - HHS",
-        "articleCount": 36,
+        "articleCount": 32,
         "latestPublishedAt": "2026-12-07T00:00:00.000Z",
-        "staleHours": 11,
+        "staleHours": 25,
         "status": "ok"
       },
       {
         "source": "Healthcare Dive",
-        "articleCount": 25,
+        "articleCount": 22,
         "latestPublishedAt": "2026-12-07T00:00:00.000Z",
-        "staleHours": 11,
+        "staleHours": 25,
         "status": "ok"
       },
       {
         "source": "Federal Register - FDA",
         "articleCount": 19,
         "latestPublishedAt": "2026-12-03T00:00:00.000Z",
-        "staleHours": 107,
+        "staleHours": 121,
         "status": "stale"
       },
       {
         "source": "FDA MedWatch RSS",
-        "articleCount": 10,
-        "latestPublishedAt": "2026-12-03T00:00:00.000Z",
-        "staleHours": 107,
-        "status": "stale"
+        "articleCount": 12,
+        "latestPublishedAt": "2026-12-07T00:00:00.000Z",
+        "staleHours": 25,
+        "status": "ok"
       },
       {
         "source": "Federal Register - CMS",
         "articleCount": 5,
         "latestPublishedAt": "2026-12-07T00:00:00.000Z",
-        "staleHours": 11,
+        "staleHours": 25,
+        "status": "ok"
+      },
+      {
+        "source": "SEC Healthcare Filings",
+        "articleCount": 2,
+        "latestPublishedAt": "2026-12-07T00:00:00.000Z",
+        "staleHours": 25,
         "status": "ok"
       },
       {
         "source": "National Nurses United RSS",
         "articleCount": 1,
         "latestPublishedAt": "2026-12-01T00:00:00.000Z",
-        "staleHours": 155,
-        "status": "stale"
-      },
-      {
-        "source": "SEC Healthcare Filings",
-        "articleCount": 1,
-        "latestPublishedAt": "2026-12-01T00:00:00.000Z",
-        "staleHours": 155,
+        "staleHours": 169,
         "status": "stale"
       }
     ]
@@ -83,19 +83,19 @@
   "categoryCoverage": {
     "closures_layoffs": {
       "label": "Closures & Layoffs",
-      "count": 19
+      "count": 18
     },
     "mergers_mna": {
       "label": "Mergers & M&A",
-      "count": 10
+      "count": 12
     },
     "labor_unions": {
       "label": "Labor & Unions",
-      "count": 8
+      "count": 7
     },
     "policy_reimbursement": {
       "label": "Policy & Reimbursement",
-      "count": 75
+      "count": 72
     },
     "quality_safety": {
       "label": "Quality & Safety",
@@ -103,22 +103,20 @@
     },
     "capacity_expansion": {
       "label": "Capacity & Expansion",
-      "count": 4
+      "count": 5
     },
     "ai_tech": {
       "label": "AI & Digital Tech",
-      "count": 174
+      "count": 178
     },
     "general_market": {
       "label": "General Market",
-      "count": 205
+      "count": 203
     }
   },
   "quality": {
-    "status": "warning",
-    "failedChecks": [
-      "maxStaleSources"
-    ],
+    "status": "pass",
+    "failedChecks": [],
     "checks": {
       "minUniqueSources": {
         "threshold": 8,
@@ -127,7 +125,7 @@
       },
       "minArticles24h": {
         "threshold": 20,
-        "actual": 37,
+        "actual": 26,
         "pass": true
       },
       "minRequiredCategoriesCovered": {
@@ -137,12 +135,246 @@
       },
       "maxStaleSources": {
         "threshold": 2,
-        "actual": 5,
-        "pass": false
+        "actual": 2,
+        "pass": true
       }
     }
   },
   "articles": [
+    {
+      "title": "STAT+: Public health leaders approve new definition for measles-associated deaths",
+      "url": "https://www.statnews.com/2026/12/07/new-definition-measles-associated-death-council-state-territorial-epidemiologists/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-12-08",
+      "summary": "A public health group adopted a new standard for what constitutes a death associated with measles, hoping to improve understanding about the disease’s impact.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "3.2M beneficiaries will be forced to switch Medicare Advantage plans for 2027: survey",
+      "url": "https://www.fiercehealthcare.com/payers/32m-beneficiaries-will-be-forced-switch-medicare-advantage-plans-2027-survey",
+      "source": "Fierce Healthcare",
+      "publishedAt": "2026-12-08",
+      "summary": "BMA pointed to \"years of underfunding and policy changes\" in Medicare Advantage as driving the trends in an announcement.",
+      "category": "policy_reimbursement",
+      "categoryLabel": "Policy & Reimbursement"
+    },
+    {
+      "title": "Epic opens the door to third-party AI agents as competition over clinical workflows grows",
+      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/epic-opens-door-third-party-ai-agents-competition-over-clinical-workflows",
+      "source": "Fierce Healthcare",
+      "publishedAt": "2026-12-08",
+      "summary": "Epic is expanding its AI interoperability strategy with bidirectional connectors that will allow outside AI agents to access clinical data while enabling Epic's own AI tools to work across third-party applications.",
+      "category": "capacity_expansion",
+      "categoryLabel": "Capacity & Expansion"
+    },
+    {
+      "title": "Healthcare Dealmakers—CVS Health's breakup, Oura's $625M virtual care purchase and more",
+      "url": "https://www.fiercehealthcare.com/finance/healthcare-dealmakers-cvs-healths-breakup-ouras-625m-virtual-care-purchase-and-more",
+      "source": "Fierce Healthcare",
+      "publishedAt": "2026-12-08",
+      "summary": "Sutter Health and Allina Health's 39-hospital merger sets a date, VillageMD's sweeping selloff and more merger and acquisition news from November.",
+      "category": "mergers_mna",
+      "categoryLabel": "Mergers & M&A"
+    },
+    {
+      "title": "Nominations now open for Fierce Healthcare's Fierce 15 of 2027",
+      "url": "https://www.fiercehealthcare.com/special-reports/nominations-now-open-fierce-healthcares-fierce-15-2027",
+      "source": "Fierce Healthcare",
+      "publishedAt": "2026-12-08",
+      "summary": "The Fierce Healthcare team is gearing up to recognize yet another group of 15 healthcare companies that are looking to disrupt the status quo in the industry.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Measles update: CDC issues health alert amid ongoing outbreaks and holiday travel; US nears 7,000 cases",
+      "url": "https://www.fiercehealthcare.com/providers/measles-update-us-passes-4000-cases-pennsylvania-reports-sixth-death",
+      "source": "Fierce Healthcare",
+      "publishedAt": "2026-12-08",
+      "summary": "Experts have pointed to sagging vaccination rates and friction between federal health leadership and the broader public health community as contributors to this year’s outbreaks of the vaccine-preventable disease.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Women’s health app Flo Health expands into telemedicine with Elektra Health acquisition",
+      "url": "https://www.fiercehealthcare.com/telehealth/womens-health-app-flo-health-expands-telemedicine-elektra-health-acquisition",
+      "source": "Fierce Healthcare",
+      "publishedAt": "2026-12-08",
+      "summary": "Flo Clinic is expected to formally launch in early 2027 to all U.S.",
+      "category": "mergers_mna",
+      "categoryLabel": "Mergers & M&A"
+    },
+    {
+      "title": "One person, multiple records: The hidden cost of fragmented identity in healthcare",
+      "url": "https://www.fiercehealthcare.com/sponsored/one-person-multiple-records-hidden-cost-fragmented-identity-healthcare",
+      "source": "Fierce Healthcare",
+      "publishedAt": "2026-12-08",
+      "summary": "Healthcare organizations face growing pressure to deliver secure, convenient and personalized experiences throughout the patient and member journey. Each experience begins with a fundamental question: Do we know who this person is?",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "From fragmented records to the whole picture at the point of care",
+      "url": "https://www.fiercehealthcare.com/sponsored/fragmented-records-whole-picture-point-care",
+      "source": "Fierce Healthcare",
+      "publishedAt": "2026-12-08",
+      "summary": "Care teams spend valuable time piecing together patient histories. See how point-of-care insights help them focus on prevention and the patient.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Designing a more transparent patient access journey",
+      "url": "https://www.fiercehealthcare.com/sponsored/designing-more-transparent-patient-access-journey",
+      "source": "Fierce Healthcare",
+      "publishedAt": "2026-12-08",
+      "summary": "Gifthealth’s Jeremy Richardson discusses how guidance, technology and human support can improve medication access.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Healthcare needs simplification, not more technology",
+      "url": "https://www.fiercehealthcare.com/sponsored/healthcare-needs-simplification-not-more-technology",
+      "source": "Fierce Healthcare",
+      "publishedAt": "2026-12-08",
+      "summary": "Zelis’ Yusuf Qasim explains how AI, interoperability and payer-provider collaboration can cut administrative complexity.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "Your AI Predicts Who Will Cost the Most. Can It Predict Who You Can Help?",
+      "url": "https://www.fiercehealthcare.com/sponsored/your-ai-predicts-who-will-cost-most-can-it-predict-who-you-can-help",
+      "source": "Fierce Healthcare",
+      "publishedAt": "2026-12-08",
+      "summary": "Most risk models tell Medicare Advantage plans who will cost the most. AMC Health’s Jon Shankman argues the better question is whom intervention can help.",
+      "category": "policy_reimbursement",
+      "categoryLabel": "Policy & Reimbursement"
+    },
+    {
+      "title": "Measuring AI’s real-world impact in healthcare",
+      "url": "https://www.fiercehealthcare.com/sponsored/measuring-ais-real-world-impact-healthcare",
+      "source": "Fierce Healthcare",
+      "publishedAt": "2026-12-08",
+      "summary": "athenahealth leaders share where AI is reducing administrative work, recovering revenue and creating more time for patient care.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "Depression Care Has Moved On. “Fine” Hasn’t.",
+      "url": "https://www.fiercehealthcare.com/sponsored/depression-care-has-moved-fine-hasnt",
+      "source": "Fierce Healthcare",
+      "publishedAt": "2026-12-08",
+      "summary": "When patients say “I’m fine,” what goes unsaid? Why residual depression symptoms deserve a closer look and remission should remain the goal.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "Executive Interviews at Fierce HLTH 2026",
+      "url": "https://www.fiercehealthcare.com/sponsored/executive-interviews-fierce-hlth-2026",
+      "source": "Fierce Healthcare",
+      "publishedAt": "2026-12-08",
+      "summary": "Fierce Healthcare sits down with healthcare executives at Fierce HLTH 2026. Healthcare leaders came together at the event to unpack the evolving landscape, providing a deep dive into the most important issues facing the industry.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "How AI can finally reduce healthcare's admin burden",
+      "url": "https://www.fiercehealthcare.com/sponsored/how-ai-can-finally-reduce-healthcares-admin-burden",
+      "source": "Fierce Healthcare",
+      "publishedAt": "2026-12-08",
+      "summary": "Healthcare's administrative burden won't disappear with more technology. It requires rethinking workflows, not just automating tasks.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "CBO analyzes potential impact, savings from hospital price caps",
+      "url": "https://www.fiercehealthcare.com/regulatory/cbo-analyzes-potential-impact-savings-hospital-price-caps",
+      "source": "Fierce Healthcare",
+      "publishedAt": "2026-12-08",
+      "summary": "A recent report from the Congressional Budget Office examines policy changes to lower costs in commercial plans—and payers are leaning in.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Repealing OBBBA's healthcare provisions would increase federal spending by $1.8T, conservative think tank projects",
+      "url": "https://www.fiercehealthcare.com/regulatory/repealing-obbbas-healthcare-provisions-would-increase-federal-spending-18b-conservative",
+      "source": "Fierce Healthcare",
+      "publishedAt": "2026-12-08",
+      "summary": "Amid Democrats' push to repeal the 2025 law's healthcare spending and enrollment reductions, an influential policy group says the budgetary cost of doing so is beyond prior estimates.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "CVS' breakup looks to 'get ahead of where the market is going,' CEO says",
+      "url": "https://www.fiercehealthcare.com/payers/cvs-ceo-david-joyner-offers-additional-color-breakup-plans",
+      "source": "Fierce Healthcare",
+      "publishedAt": "2026-12-08",
+      "summary": "CVS Health CEO David Joyner offered a look on Wednesday into some of the thinking behind the healthcare giant's decision to split into two companies.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Judge rejects hospitals' bid to block impending 340B rebate pilot",
+      "url": "https://www.fiercehealthcare.com/providers/hospital-industry-files-lawsuit-block-hhs-340b-rebate-pilot-again",
+      "source": "Fierce Healthcare",
+      "publishedAt": "2026-12-08",
+      "summary": "The American Hospital Association and others said they plan to appeal the decision, in which a judge said the hospitals' legal arguments are unlikely to succeed.",
+      "category": "policy_reimbursement",
+      "categoryLabel": "Policy & Reimbursement"
+    },
+    {
+      "title": "Fierce Health Payer Summit 2026: SCAN CEO Sachin Jain calls for 'moral renewal' in healthcare leadership",
+      "url": "https://www.fiercehealthcare.com/payers/fierce-health-payer-summit-2026-scan-ceo-sachin-jain-calls-moral-renewal-healthcare",
+      "source": "Fierce Healthcare",
+      "publishedAt": "2026-12-08",
+      "summary": "SCAN Group CEO Sachin Jain, M.D.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "Weekly Rundown: Zocdoc integrates with Meta's Muse for healthcare bookings; Survey examines PCPs attitudes towards AI",
+      "url": "https://www.fiercehealthcare.com/health-tech/weekly-rundown-elation-health-survey-examines-pcps-attitudes-towards-ai-mayo-clinic",
+      "source": "Fierce Healthcare",
+      "publishedAt": "2026-12-08",
+      "summary": "The latest news from Mayo Clinic, Prosper AI, Elation Health, Zocdoc and more.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "Industry Voices—Who is accountable when AI states a price?",
+      "url": "https://www.fiercehealthcare.com/regulatory/industry-voices-who-accountable-when-ai-states-price",
+      "source": "Fierce Healthcare",
+      "publishedAt": "2026-12-08",
+      "summary": "Like most things with AI, the government hasn’t caught up yet on the issue of price transparency accountability. For now it's up to the industry to police itself, writes Turquoise Health President Chris O'Dell.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "Blackbird Health secures $32M series B to expand precision pediatric mental health services",
+      "url": "https://www.fiercehealthcare.com/finance/blackbird-health-secures-32m-series-b-expand-precision-pediatric-mental-health-services",
+      "source": "Fierce Healthcare",
+      "publishedAt": "2026-12-08",
+      "summary": "The provider has supported more than 25,000 patients to date in Pennsylvania, Virginia, Maryland and New Jersey.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "UnitedHealthcare, Temple Health secure new Medicaid contract agreement",
+      "url": "https://www.fiercehealthcare.com/payers/unitedhealthcare-temple-health-secure-new-medicaid-contract-agreement",
+      "source": "Fierce Healthcare",
+      "publishedAt": "2026-12-08",
+      "summary": "The two organizations are also working to invest in initiatives aimed at addressing barriers to better health and expanding care access for underserved populations across Pennsylvania.",
+      "category": "policy_reimbursement",
+      "categoryLabel": "Policy & Reimbursement"
+    },
+    {
+      "title": "Verily Health chief executive hits the exit as CTO Scott Burke takes reins",
+      "url": "https://www.fiercehealthcare.com/medtech/verily-health-chief-executive-hits-exit-cto-scott-burke-picks-reins",
+      "source": "Fierce Healthcare",
+      "publishedAt": "2026-12-08",
+      "summary": "Verily Health’s CEO Stephen Gillett is stepping down for “another opportunity outside the company.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
     {
       "title": "Agency Information Collection Activities: Proposed Collection; Comment Request",
       "summary": "The Centers for Medicare & Medicaid Services (CMS) is announcing an opportunity for the public to comment on CMS' intention to collect information from the public. Under the Paperwork Reduction Act of 1995 (PRA), federal agencies are required to publish notice in the Federal Register concerning each proposed collection of information (including each proposed extension or reinstatement of an existing collection of information) and to allow 60 days for public comment on the proposed action. Interested persons are invited to send comments regarding our burden estimates or any other aspect of this collection of information, including the necessity and utility of the proposed information collection for the proper performance of the agency's functions, the accuracy of the estimated burden, ways to enhance the quality, utility, and clarity of the information to be collected, and the use of automated collection techniques or other forms of information technology to minimize the information collection burden.",
@@ -192,6 +424,30 @@
       "categoryLabel": "AI & Digital Tech"
     },
     {
+      "title": "Positive Airway Pressure Device Correction: BMC Medical and React Health Update Firmware for Luna G3 APAP Devices",
+      "summary": "2024 firmware issue caused unexpected error and shutdown in Luna G3 APAP devices; some devices may not have firmware update and should be replaced",
+      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/positive-airway-pressure-device-correction-bmc-medical-and-react-health-update-firmware-luna-g3-apap",
+      "source": "FDA MedWatch RSS",
+      "sourceType": "rss",
+      "sourceId": "fda_medwatch_rss",
+      "publishedAt": "2026-12-07",
+      "category": "ai_tech",
+      "relevance": 100,
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "Balloon Pump Correction: Datascope/Getinge Updates Use Instructions for Cardiosave Hybrid and Cardiosave Rescue Intra-Aortic Balloon Pump",
+      "summary": "Cardiosave intra-aortic balloon pump software version D.03 may trigger an Autofill Failure Alarm, interrupting therapy and risking hemodynamic instability.",
+      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/balloon-pump-correction-datascopegetinge-updates-use-instructions-cardiosave-hybrid-and-cardiosave",
+      "source": "FDA MedWatch RSS",
+      "sourceType": "rss",
+      "sourceId": "fda_medwatch_rss",
+      "publishedAt": "2026-12-07",
+      "category": "ai_tech",
+      "relevance": 98,
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
       "title": "Center for Scientific Review; Notice of Closed Meetings",
       "summary": "",
       "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24699/center-for-scientific-review-notice-of-closed-meetings",
@@ -202,6 +458,54 @@
       "category": "general_market",
       "relevance": 96,
       "categoryLabel": "General Market"
+    },
+    {
+      "title": "CI 8-K filing - The Cigna Group",
+      "summary": "The Cigna Group filed 8-K with the SEC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1739940/000114036126047210/ef20087197_8k.htm",
+      "source": "SEC Healthcare Filings",
+      "sourceType": "sec_filings",
+      "sourceId": "sec_healthcare_filings",
+      "publishedAt": "2026-12-07",
+      "category": "general_market",
+      "relevance": 85,
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "16 payer-provider contract fights heading into 2027",
+      "url": "https://www.beckershospitalreview.com/finance/9-payer-provider-contract-fights-heading-into-2027/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-07",
+      "summary": "As 2026 comes to a close, several payers and providers are ironing out contracts for 2027 and beyond.&#160; The negotiations span much of the country and various types of health plans.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "OSF HealthCare uses remote MRI scanning to keep complex exams local",
+      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/digital-health/osf-healthcare-uses-remote-mri-scanning-to-keep-complex-exams-local/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-07",
+      "summary": "Peoria, Ill.-based OSF HealthCare is using remote MRI scanning so a senior technologist in Peoria can guide complex exams at its 97-bed hospital in Ottawa, Ill.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Hospital-run AI rivals cloud models in flagging urgent portal messages",
+      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/hospital-run-ai-rivals-cloud-models-in-flagging-urgent-portal-messages/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-07",
+      "summary": "Some AI models that hospitals can run on their own servers flagged urgent patient portal messages about as well as commercial models running in a secure cloud, a study by researchers at Somerville, Mass.-based Mass General Brigham found.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "Hospital leaders aren&#8217;t getting a reprieve from layoffs",
+      "url": "https://www.beckershospitalreview.com/finance/more-health-systems-put-leadership-jobs-on-chopping-block/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-07",
+      "summary": "As hospitals and health systems face mounting financial pressures amid workforce shortages, at least 21 have cut leadership roles, up from at least 20 systems in 2025. About 43% of U.",
+      "category": "closures_layoffs",
+      "categoryLabel": "Closures & Layoffs"
     },
     {
       "title": "Opinion: Six governors: ‘The federal government has abdicated its responsibility’ on measles",
@@ -4549,315 +4853,6 @@
       "summary": "“Data show that the U.S.",
       "category": "general_market",
       "categoryLabel": "General Market"
-    },
-    {
-      "title": "Despite stalling in court, Trump restrictions on foreign students have had a chilling effect on enrollment",
-      "url": "https://www.statnews.com/2026/11/25/foreign-students-us-biomedical-science-enrollment-drop-trump/?utm_campaign=rss",
-      "source": "STAT News",
-      "publishedAt": "2026-11-25",
-      "summary": "New data show a clear drop in the enrollment of international graduate students, a key piece of the U.S.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "Medicare sets 2028 prices for 13 new drugs under Biden-era law",
-      "url": "https://www.healthcaredive.com/news/inflation-reduction-act-2028-final-medicare-drug-price/875783/",
-      "source": "Healthcare Dive",
-      "publishedAt": "2026-11-25",
-      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.",
-      "category": "policy_reimbursement",
-      "categoryLabel": "Policy & Reimbursement"
-    },
-    {
-      "title": "Inside HLTH 2026",
-      "url": "https://www.healthcaredive.com/news/inside-hlth-conference-2026/875665/",
-      "source": "Healthcare Dive",
-      "publishedAt": "2026-11-25",
-      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "Just a handful of payers control US health insurance markets, AMA warns",
-      "url": "https://www.healthcaredive.com/news/just-a-handful-of-payers-control-us-health-insurance-markets-ama-warns/875719/",
-      "source": "Healthcare Dive",
-      "publishedAt": "2026-11-25",
-      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "Control of Communicable Diseases; Foreign Quarantine",
-      "summary": "The Centers for Disease Control and Prevention (CDC), in the Department of Health and Human Services (HHS), is extending the expiration date of the interim final rule published on May 27, 2026. This interim final rule removes an exemption for lawful permanent residents from application of regulations implementing section 362 of the Public Health Service (PHS) Act, which authorizes the Secretary, acting through the CDC Director or other delegate, to suspend the introduction of persons from designated countries or places, if required, in the interest of public health.",
-      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23990/control-of-communicable-diseases-foreign-quarantine",
-      "source": "Federal Register - HHS",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_hhs",
-      "publishedAt": "2026-11-25",
-      "category": "policy_reimbursement",
-      "relevance": 100,
-      "categoryLabel": "Policy & Reimbursement"
-    },
-    {
-      "title": "National Vaccine Injury Compensation Program; List of Petitions Received",
-      "summary": "HRSA is publishing this notice of petitions received under the National Vaccine Injury Compensation Program (the Program), as required by the Public Health Service (PHS) Act, as amended. While the Secretary of HHS is named as the respondent in all proceedings brought by the filing of petitions for compensation under the Program, the United States Court of Federal Claims is charged by statute with responsibility for considering and acting upon the petitions.",
-      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23957/national-vaccine-injury-compensation-program-list-of-petitions-received",
-      "source": "Federal Register - HHS",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_hhs",
-      "publishedAt": "2026-11-25",
-      "category": "policy_reimbursement",
-      "relevance": 100,
-      "categoryLabel": "Policy & Reimbursement"
-    },
-    {
-      "title": "Meeting of the National Committee on Vital and Health Statistics",
-      "summary": "In accordance with the Federal Advisory Committee Act, the Centers for Disease Control and Prevention (CDC) announces the following meeting of the National Committee on Vital and Health Statistics (NCVHS). The meeting is open to the public.",
-      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23954/meeting-of-the-national-committee-on-vital-and-health-statistics",
-      "source": "Federal Register - HHS",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_hhs",
-      "publishedAt": "2026-11-25",
-      "category": "general_market",
-      "relevance": 100,
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "Proposed Information Collection Activity; Temporary Assistance for Needy Families Expenditure Report, Form ACF-196R",
-      "summary": "The Administration for Children and Families' (ACF) Office of Family Assistance (OFA) is requesting a 3-year extension of the Temporary Assistance for Needy Families (TANF) Expenditure Report, Form ACF-196R (Office of Management and Budget #: 0970-0446, expiration January 31, 2027). ACF is proposing revisions to streamline instructions, improve organization and flow, and remove redundant reporting requirements.",
-      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23967/proposed-information-collection-activity-temporary-assistance-for-needy-families-expenditure-report",
-      "source": "Federal Register - HHS",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_hhs",
-      "publishedAt": "2026-11-25",
-      "category": "general_market",
-      "relevance": 96,
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "11 large health systems selling hospitals",
-      "url": "https://www.beckershospitalreview.com/hospital-transactions-and-valuation/7-large-health-systems-selling-hospitals/",
-      "source": "Becker's Hospital Review",
-      "publishedAt": "2026-11-25",
-      "summary": "Hospital sales are picking up steam as various health systems under financial pressure look to trim underperforming assets, exit noncore markets and redirect capital toward strategic priorities.&#160; Recent hospital divestitures have come from nonprofit giants carrying hundreds of millions of dollars in operating losses, for-profit operators completing full-state exits and other systems shedding community hospital [&#8230;] The post 11 large health systems selling hospitals appeared first on Becker&#039;s Hospital Review | Healthcare News & Analysis.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "Closing the contracting gap: From fragmented spend to managed opportunity",
-      "url": "https://www.beckershospitalreview.com/supply-chain/closing-the-contracting-gap-from-fragmented-spend-to-managed-opportunity/",
-      "source": "Becker's Hospital Review",
-      "publishedAt": "2026-11-25",
-      "summary": "Why health systems need a scalable way to decide which off-contract opportunities are worth pursuing, and act on them. A $5,000 purchase rarely commands executive attention.",
-      "category": "closures_layoffs",
-      "categoryLabel": "Closures & Layoffs"
-    },
-    {
-      "title": "New York AG issues cease-and-desist to system over cardiologists&#8217; move to rival hospital",
-      "url": "https://www.beckershospitalreview.com/legal-regulatory-issues/new-york-ag-issues-cease-and-desist-to-system-over-cardiologists-move-to-rival-hospital/",
-      "source": "Becker's Hospital Review",
-      "publishedAt": "2026-11-25",
-      "summary": "New York Attorney General Letitia James has issued a cease-and-desist letter to Albany, N.Y.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "3 CFOs on their 2027 bets: 8 takeaways",
-      "url": "https://www.beckershospitalreview.com/finance/3-cfos-on-their-2027-bets-8-takeaways/",
-      "source": "Becker's Hospital Review",
-      "publishedAt": "2026-11-25",
-      "summary": "2027 budgets will rest on a handful of bets: how much volume will grow, what labor will cost, what rate increases payers will grant and how payer mix will shift. For Glenn Williams, CFO of Grand Junction, Colo.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "&#8216;Before our competitors eat our lunch&#8217;: How AMCs are rethinking ambulatory growth",
-      "url": "https://www.beckershospitalreview.com/finance/before-our-competitors-eat-our-lunch-how-amcs-are-rethinking-ambulatory-growth/",
-      "source": "Becker's Hospital Review",
-      "publishedAt": "2026-11-25",
-      "summary": "Academic medical centers built their reputations on the promise that patients would come to them. Now they are moving care to patients — and rethinking what the hospital is for.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "The Potential Value Hiding Inside Medication Management",
-      "url": "https://www.beckershospitalreview.com/pharmacy/the-potential-value-hiding-inside-medication-management/",
-      "source": "Becker's Hospital Review",
-      "publishedAt": "2026-11-25",
-      "summary": "Ask a health system leader what labor costs, and you&#8217;ll get an answer quickly — probably down to the unit. Typically, capital gets planned years out.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "Where 14 clinical tech leaders are focused for 2027",
-      "url": "https://www.beckershospitalreview.com/quality/where-14-clinical-tech-leaders-are-focused-for-2027/",
-      "source": "Becker's Hospital Review",
-      "publishedAt": "2026-11-25",
-      "summary": "For clinical leaders, the test of next year’s technology push is whether it gives time back to the people delivering care. Becker’s asked 14 nursing, physician and clinical executives about their top priority for 2027, and most framed technology as a means rather than the goal, a way to cut documentation, administrative and cognitive burden [&#8230;] The post Where 14 clinical tech leaders are focused for 2027 appeared first on Becker&#039;s Hospital Review | Healthcare News & Analysis.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "What a CFO heard in public forums prior to Medicare Advantage plan exists",
-      "url": "https://www.beckershospitalreview.com/finance/what-a-cfo-heard-in-public-forums-prior-to-medicare-advantage-plan-exists/",
-      "source": "Becker's Hospital Review",
-      "publishedAt": "2026-11-25",
-      "summary": "Roughly 40 health systems have moved to narrow or end Medicare Advantage participation in 2026 driven by prior authorization burdens, denial rates and reimbursement shortfalls that no longer cover the cost of care. For large systems, the exit often arrives as a press release.",
-      "category": "policy_reimbursement",
-      "categoryLabel": "Policy & Reimbursement"
-    },
-    {
-      "title": "Advocate Health&#8217;s operating margin falls to 2.6% through Q3",
-      "url": "https://www.beckershospitalreview.com/finance/advocate-healths-operating-margin-falls-to-2-6-through-q3/",
-      "source": "Becker's Hospital Review",
-      "publishedAt": "2026-11-25",
-      "summary": "Charlotte, N.C.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "HR executive pay jumps 5.2%: 6 things to know",
-      "url": "https://www.beckershospitalreview.com/compensation-issues/hr-executive-pay-jumps-5-2-6-things-to-know/",
-      "source": "Becker's Hospital Review",
-      "publishedAt": "2026-11-25",
-      "summary": "Median total compensation for top HR executives at the largest U.S.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "Fewer choices available to enrollees on ACA exchanges: RWJF",
-      "url": "https://www.fiercehealthcare.com/payers/fewer-choices-available-enrollees-aca-exchanges-rwjf",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-25",
-      "summary": "The number of regions where patients have limited choices for Affordable Care Act plans is on the rise, according to a new analysis.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "Voters expect lawmakers to address healthcare affordability, access: poll",
-      "url": "https://www.fiercehealthcare.com/payers/voters-expect-lawmakers-address-healthcare-affordability-access-poll",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-25",
-      "summary": "Half of voters said they are paying more this year in premiums and out-of-pocket costs, according to a new national poll.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "Academic hospital heads petition Congress for 2-year delay to CMS' 340B cuts",
-      "url": "https://www.fiercehealthcare.com/providers/academic-hospital-heads-petition-congress-2-year-delay-cms-340b-cuts",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-25",
-      "summary": "A reimbursement change finalized this month would hit 340B hospitals for nearly $5.5 billion, with academic institutions shouldering more than half of the impact, 95 executives of academic institutions wrote to congressional leaders.",
-      "category": "policy_reimbursement",
-      "categoryLabel": "Policy & Reimbursement"
-    },
-    {
-      "title": "Centralized platform for submitting, managing out-of-network billing disputes launches",
-      "url": "https://www.fiercehealthcare.com/payers/centralized-platform-submitting-managing-out-network-billing-disputes-launches",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-25",
-      "summary": "The IDR Gateway replaces the web forms providers, payers and other parties previously used to trigger and pursue payment arbitration under the Independent Dispute Resolution process.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "Measles update: First death in Virginia, ninth in Pennsylvania",
-      "url": "https://www.fiercehealthcare.com/providers/measles-update-us-passes-4000-cases-pennsylvania-reports-sixth-death",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-25",
-      "summary": "Experts have pointed to sagging vaccination rates and friction between federal health leadership and the broader public health community as contributors to this year’s outbreaks of the vaccine-preventable disease.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "WebMD Ignite brings OpenAI’s ChatGPT to platform for healthcare advertising",
-      "url": "https://www.fiercehealthcare.com/health-tech/webmd-ignite-brings-openais-chatgpt-platform-healthcare-org-advertising",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-25",
-      "summary": "The new collaboration combines direct platform support with healthcare advertising campaign strategies, the companies say.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "WTW: Global health insurance costs set to rise 10.2% next year",
-      "url": "https://www.fiercehealthcare.com/payers/wtw-global-health-insurance-costs-set-rise-102-next-year",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-25",
-      "summary": "Global health insurance costs are set to rise by double digits in 2027 for the second straight year, according to a new survey.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "HHS: Medicaid state-directed payment savings 'primarily' stem from slowing growth",
-      "url": "https://www.fiercehealthcare.com/providers/hhs-medicaid-state-directed-payment-savings-primarily-stem-slowing-growth",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-25",
-      "summary": "A policy analysis and commentary from the department showed an estimated 7.8% of all state-directed payment spending went to rural hospitals in FY2025, and that 92.",
-      "category": "policy_reimbursement",
-      "categoryLabel": "Policy & Reimbursement"
-    },
-    {
-      "title": "Unpacking the implications from CMS' latest proposed Medicare Advantage changes",
-      "url": "https://www.fiercehealthcare.com/regulatory/unpacking-implications-cms-latest-proposed-medicare-advantage-changes",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-25",
-      "summary": "Analysts dove into the beefy regulation, and project that changes to MA's star ratings program would likely cull more than $100 billion in federal spending over the next decade.",
-      "category": "policy_reimbursement",
-      "categoryLabel": "Policy & Reimbursement"
-    },
-    {
-      "title": "Florida sues The Leapfrog Group for 'misrepresenting' its hospital safety grades to consumers",
-      "url": "https://www.fiercehealthcare.com/providers/florida-sues-leapfrog-group-misrepresenting-its-hospital-safety-grades-consumers",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-25",
-      "summary": "The complaint follows a similar suit brought by Tenet hospitals that successfully convinced a judge that nonparticipating hospitals were being “unfairly” penalized in Leapfrog’s methodology.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "Court strikes down anti-trans Ryan White funding rules 'based in animus, loathing and discrimination'",
-      "url": "https://www.fiercehealthcare.com/providers/provider-groups-file-lawsuit-against-hhs-over-new-ryan-white-funding-rules",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-25",
-      "summary": "The funding requirements, challenged by HIV providers, mandated recipients of Ryan White funds to not acknowledge the identities of trans patients or use funds for gender-affirming care.",
-      "category": "labor_unions",
-      "categoryLabel": "Labor & Unions"
-    },
-    {
-      "title": "How messaging could be the next source of clinician burnout",
-      "url": "https://www.fiercehealthcare.com/providers/how-messaging-could-be-next-source-clinician-burnout",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-25",
-      "summary": "Leaders at health communications platform TigerConnect spoke with Fierce about the trend and potential solutions for health leaders.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "Innovaccer integrates Grok Voice into Gravity Voice AI agents",
-      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/innovaccer-integrates-grok-voice-gravity-voice-ai-agents",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-25",
-      "summary": "Innovaccer patient voice interactions have grown from roughly 250,000 to more than five million since its launch six months ago, executives say.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "Industry Voices—The case for social prescribing in older adult care",
-      "url": "https://www.fiercehealthcare.com/providers/industry-voices-case-social-prescribing-older-adult-care",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-25",
-      "summary": "To truly address the public health epidemic of social isolation among older adults, healthcare providers must be part of the solution, write heads of the Humana Foundation and The John A. Hartford Foundation.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "Fierce Healthcare Layoff Tracker—RWJBarnabas Health cuts 106; athenahealth trimming 4% of workforce",
-      "url": "https://www.fiercehealthcare.com/finance/fierce-healthcare-layoff-tracker-2026-job-cuts-eliminations-health-systems-hospitals",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-11-25",
-      "summary": "Stick with this tracker for the latest layoff and workforce updates from across healthcare.",
-      "category": "closures_layoffs",
-      "categoryLabel": "Closures & Layoffs"
     }
   ]
 }
