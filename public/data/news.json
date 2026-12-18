@@ -1,88 +1,88 @@
 {
-  "lastUpdated": "2026-12-17T21:59:47.042Z",
+  "lastUpdated": "2026-12-18T01:19:55.339Z",
   "scope": "US healthcare",
   "retentionDays": 90,
   "maxArticles": 500,
   "sourceHealth": {
     "totalSources": 11,
-    "staleSources": 1,
-    "healthySources": 10,
+    "staleSources": 2,
+    "healthySources": 9,
     "sources": [
       {
         "source": "Fierce Healthcare",
-        "articleCount": 254,
+        "articleCount": 249,
         "latestPublishedAt": "2026-12-17T00:00:00.000Z",
-        "staleHours": 21,
+        "staleHours": 25,
         "status": "ok"
       },
       {
         "source": "Becker's Hospital Review",
-        "articleCount": 84,
+        "articleCount": 93,
         "latestPublishedAt": "2026-12-17T00:00:00.000Z",
-        "staleHours": 21,
+        "staleHours": 25,
         "status": "ok"
       },
       {
         "source": "STAT News",
-        "articleCount": 65,
+        "articleCount": 66,
         "latestPublishedAt": "2026-12-17T00:00:00.000Z",
-        "staleHours": 21,
+        "staleHours": 25,
         "status": "ok"
       },
       {
         "source": "Federal Register - HHS",
-        "articleCount": 49,
+        "articleCount": 48,
         "latestPublishedAt": "2026-12-17T00:00:00.000Z",
-        "staleHours": 21,
+        "staleHours": 25,
         "status": "ok"
       },
       {
         "source": "Federal Register - FDA",
-        "articleCount": 15,
+        "articleCount": 12,
         "latestPublishedAt": "2026-12-14T00:00:00.000Z",
-        "staleHours": 93,
+        "staleHours": 97,
         "status": "stale"
       },
       {
         "source": "Healthcare Dive",
-        "articleCount": 10,
+        "articleCount": 11,
         "latestPublishedAt": "2026-12-17T00:00:00.000Z",
-        "staleHours": 21,
+        "staleHours": 25,
         "status": "ok"
       },
       {
         "source": "FDA MedWatch RSS",
-        "articleCount": 8,
+        "articleCount": 7,
         "latestPublishedAt": "2026-12-17T00:00:00.000Z",
-        "staleHours": 21,
+        "staleHours": 25,
         "status": "ok"
       },
       {
         "source": "Federal Register - CMS",
-        "articleCount": 8,
+        "articleCount": 7,
         "latestPublishedAt": "2026-12-16T00:00:00.000Z",
-        "staleHours": 45,
-        "status": "ok"
-      },
-      {
-        "source": "SEC Healthcare Filings",
-        "articleCount": 4,
-        "latestPublishedAt": "2026-12-15T00:00:00.000Z",
-        "staleHours": 69,
+        "staleHours": 49,
         "status": "ok"
       },
       {
         "source": "National Nurses United RSS",
-        "articleCount": 2,
+        "articleCount": 3,
         "latestPublishedAt": "2026-12-17T00:00:00.000Z",
-        "staleHours": 21,
+        "staleHours": 25,
         "status": "ok"
+      },
+      {
+        "source": "SEC Healthcare Filings",
+        "articleCount": 3,
+        "latestPublishedAt": "2026-12-15T00:00:00.000Z",
+        "staleHours": 73,
+        "status": "stale"
       },
       {
         "source": "Health Affairs",
         "articleCount": 1,
         "latestPublishedAt": "2026-12-16T00:00:00.000Z",
-        "staleHours": 45,
+        "staleHours": 49,
         "status": "ok"
       }
     ]
@@ -98,11 +98,11 @@
     },
     "labor_unions": {
       "label": "Labor & Unions",
-      "count": 7
+      "count": 9
     },
     "policy_reimbursement": {
       "label": "Policy & Reimbursement",
-      "count": 64
+      "count": 62
     },
     "quality_safety": {
       "label": "Quality & Safety",
@@ -110,20 +110,22 @@
     },
     "capacity_expansion": {
       "label": "Capacity & Expansion",
-      "count": 12
+      "count": 14
     },
     "ai_tech": {
       "label": "AI & Digital Tech",
-      "count": 159
+      "count": 153
     },
     "general_market": {
       "label": "General Market",
-      "count": 215
+      "count": 219
     }
   },
   "quality": {
-    "status": "pass",
-    "failedChecks": [],
+    "status": "warning",
+    "failedChecks": [
+      "minArticles24h"
+    ],
     "checks": {
       "minUniqueSources": {
         "threshold": 8,
@@ -132,8 +134,8 @@
       },
       "minArticles24h": {
         "threshold": 20,
-        "actual": 80,
-        "pass": true
+        "actual": 0,
+        "pass": false
       },
       "minRequiredCategoriesCovered": {
         "threshold": 4,
@@ -142,7 +144,7 @@
       },
       "maxStaleSources": {
         "threshold": 2,
-        "actual": 1,
+        "actual": 2,
         "pass": true
       }
     }
@@ -245,6 +247,30 @@
       "categoryLabel": "General Market"
     },
     {
+      "title": "Potential for Over-Infusion, Under-Infusion, and Missed or Delayed Treatment when using Certain Infusion Sets with Large Volume Infusion Pumps - Letter to Health Care Providers",
+      "summary": "Certain infusion sets used with infusion pumps may cause over-, under-infusion, and missed or delayed treatment; review affected products, recommended actions",
+      "url": "http://www.fda.gov/medical-devices/letters-health-care-providers/potential-over-infusion-under-infusion-and-missed-or-delayed-treatment-when-using-certain-infusion",
+      "source": "FDA MedWatch RSS",
+      "sourceType": "rss",
+      "sourceId": "fda_medwatch_rss",
+      "publishedAt": "2026-12-17",
+      "category": "ai_tech",
+      "relevance": 100,
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "Vascular Guidewire Recall: Heraeus Medical Components Removes Vascular Guidewires",
+      "summary": "Vascular guidewire coating may displace or detach and enter patient bloodstream.",
+      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/vascular-guidewire-recall-heraeus-medical-components-removes-vascular-guidewires",
+      "source": "FDA MedWatch RSS",
+      "sourceType": "rss",
+      "sourceId": "fda_medwatch_rss",
+      "publishedAt": "2026-12-17",
+      "category": "general_market",
+      "relevance": 100,
+      "categoryLabel": "General Market"
+    },
+    {
       "title": "Early Alert: NxStage Medical Updates Use Instructions for NxStage VersiHD",
       "summary": "NxStage reports unexpected changes to therapy flow rate settings on the VersiHD cycler touchscreen without input from the user.",
       "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-nxstage-medical-updates-use-instructions-nxstage-versihd",
@@ -257,16 +283,16 @@
       "categoryLabel": "General Market"
     },
     {
-      "title": "Potential for Over-Infusion, Under-Infusion, and Missed or Delayed Treatment when using Certain Infusion Sets with Large Volume Infusion Pumps - Letter to Health Care Providers",
-      "summary": "Certain infusion sets used with infusion pumps may cause over-, under-infusion, and missed or delayed treatment; review affected products, recommended actions",
-      "url": "http://www.fda.gov/medical-devices/letters-health-care-providers/potential-over-infusion-under-infusion-and-missed-or-delayed-treatment-when-using-certain-infusion",
-      "source": "FDA MedWatch RSS",
+      "title": "Supermajority of Osceola hospital nurses vote “No Confidence” in management",
+      "summary": "Registered nurses at HCA Florida Osceola Hospital will hold a rally on Friday, Dec. 18 to demand safe patient care and safe working conditions. This comes after a supermajority of nurses voted to express no confidence in hospital management, following their proposal of potentially dangerous night shift and on-call assignments for nurses who help recover patients after critical surgery.",
+      "url": "https://www.nationalnursesunited.org/press/supermajority-of-osceola-hospital-nurses-vote-no-confidence-in-management",
+      "source": "National Nurses United RSS",
       "sourceType": "rss",
-      "sourceId": "fda_medwatch_rss",
+      "sourceId": "nnu_rss",
       "publishedAt": "2026-12-17",
-      "category": "ai_tech",
+      "category": "labor_unions",
       "relevance": 100,
-      "categoryLabel": "AI & Digital Tech"
+      "categoryLabel": "Labor & Unions"
     },
     {
       "title": "Union nurses and allies demand ‘Health care, not warfare!’, will hold 24-hour fast on National Mall",
@@ -293,94 +319,103 @@
       "categoryLabel": "General Market"
     },
     {
-      "title": "Oracle&#8217;s $28.2B Cerner bet: Where it stands today",
-      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/ehrs/oracles-28-2b-cerner-bet-where-it-stands-today/",
+      "title": "17 payer-provider contract fights heading into 2027",
+      "url": "https://www.beckershospitalreview.com/finance/9-payer-provider-contract-fights-heading-into-2027/",
       "source": "Becker's Hospital Review",
       "publishedAt": "2026-12-17",
-      "summary": "More than four years after Oracle acquired Cerner for $28.2 billion, the company is contending with declining hospital EHR market share, congressional scrutiny of its federal EHR project and a new AI-powered platform it expects to accelerate growth.",
+      "summary": "As 2026 comes to a close, several payers and providers are ironing out contracts for 2027 and beyond. The negotiations span much of the country and various types of health plans.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "SuperDial Raises $38.5M to Scale Its AI Platform for Healthcare Revenue Cycle Teams",
+      "url": "https://www.beckershospitalreview.com/finance/revenue-cycle-management/superdial-raises-38-5m-to-scale-its-ai-platform-for-healthcare-revenue-cycle-teams/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-17",
+      "summary": "The financing will scale SuperDial’s AI platform, powered by payer intelligence developed through 10 million payer calls, and advance its vision of direct Agent-to-Agent communication between providers and payers. SAN FRANCISCO, CA &#8211; December 16, 2026; SuperDial, an AI platform for healthcare revenue cycle teams, today announced a $38.",
       "category": "ai_tech",
       "categoryLabel": "AI & Digital Tech"
     },
     {
-      "title": "Advocate Health expands its &#8216;Room of the Future&#8217;",
-      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/innovation/advocate-health-expands-its-room-of-the-future/",
+      "title": "Northern Arizona Healthcare, Ensemble strike revenue cycle deal",
+      "url": "https://www.beckershospitalreview.com/finance/northern-arizona-healthcare-ensemble-strike-revenue-cycle-deal/",
       "source": "Becker's Hospital Review",
       "publishedAt": "2026-12-17",
-      "summary": "Macon, Ga.-based Atrium Health Navicent The Medical Center has introduced Advocate Health&#8217;s “Room of the Future” technology in 35 patient rooms, with plans to expand the technology throughout the hospital.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
+      "summary": "Flagstaff-based Northern Arizona Healthcare has struck a deal with Ensemble Health Partners to manage the system&#8217;s end-to-end revenue cycle, according to a Dec. 17 news release.",
+      "category": "labor_unions",
+      "categoryLabel": "Labor & Unions"
     },
     {
-      "title": "Penn Medicine&#8217;s AI enables research without sharing patient records",
-      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/penn-medicines-ai-enables-research-without-sharing-patient-records/",
+      "title": "Baptist Beaches plans $65M multiyear campus overhaul",
+      "url": "https://www.beckershospitalreview.com/capital/baptist-beaches-plans-65m-multiyear-campus-overhaul/",
       "source": "Becker's Hospital Review",
       "publishedAt": "2026-12-17",
-      "summary": "Philadelphia-based Penn Medicine researchers have developed an AI-powered framework that enables health systems to collaborate on clinical research without exchanging individual patient records. The technology, called LATTE, allows health systems to analyze data locally and exchange aggregate statistics rather than consolidate patient-level information into a single database, according to a Dec.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "CommonSpirit to launch national theranostics program",
-      "url": "https://www.beckershospitalreview.com/strategy/commonspirit-to-launch-national-theranostics-program/",
-      "source": "Becker's Hospital Review",
-      "publishedAt": "2026-12-17",
-      "summary": "Chicago-based CommonSpirit Health and Grand Rapids, Mich.-based BAMF Health are partnering to launch a national theranostics program in key markets across CommonSpirit&#8217;s network.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "Aspirus Health margin improves to 5.4% in FY 2026",
-      "url": "https://www.beckershospitalreview.com/finance/aspirus-health-margin-improves-to-5-4-in-fy-2026/",
-      "source": "Becker's Hospital Review",
-      "publishedAt": "2026-12-17",
-      "summary": "Wausau, Wis.-based Aspirus Health reported a $175.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "6 revenue cycle company CEO moves in 2026",
-      "url": "https://www.beckershospitalreview.com/finance/revenue-cycle-management/6-revenue-cycle-company-ceo-moves-in-2026/",
-      "source": "Becker's Hospital Review",
-      "publishedAt": "2026-12-17",
-      "summary": "From Xsolis naming a former R1 RCM leader as CEO to Knowtion Health tapping a former HCA Healthcare executive, here are six revenue cycle management company CEO moves Becker&#8217;s reported in 2026: 1. FinThrive named Sam Meckey CEO on Nov.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "FDA warns of infusion pump safety risks",
-      "url": "https://www.beckershospitalreview.com/supply-chain/fda-warns-of-infusion-pump-safety-risks/",
-      "source": "Becker's Hospital Review",
-      "publishedAt": "2026-12-17",
-      "summary": "The FDA has issued a letter warning healthcare providers that certain infusion sets used with large-volume infusion pumps can lead to over-infusion, under-infusion, or missed or delayed treatment. Infusion pump manufacturers notified the FDA that sets with certain components and characteristics may affect pump performance, causing it to fall outside the specifications outlined in the [&#8230;] The post FDA warns of infusion pump safety risks appeared first on Becker&#039;s Hospital Review | Healthcare News & Analysis.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "North Carolina raises the bar for hospital bed approvals: 5 things to know",
-      "url": "https://www.beckershospitalreview.com/finance/north-carolina-raises-the-bar-for-hospital-bed-approvals-5-things-to-know/",
-      "source": "Becker's Hospital Review",
-      "publishedAt": "2026-12-17",
-      "summary": "North Carolina Gov. Josh Stein is directing state regulators to prioritize competition, affordability and quality of care when awarding certificates of need for hospital beds, marking a shift in how the state evaluates hospital expansion proposals.",
+      "summary": "Jacksonville, Fla.-based Baptist Medical Center Beaches has started a multiyear renovation that it calls the biggest change to its campus in the hospital&#8217;s history, according to a Dec.",
       "category": "capacity_expansion",
       "categoryLabel": "Capacity & Expansion"
     },
     {
-      "title": "VA revamps Veterans Health Administration leadership",
-      "url": "https://www.beckershospitalreview.com/hospital-management-administration/va-revamps-veterans-health-administration-leadership/",
+      "title": "Illinois hit with data breach during multistate ACA exchange outage",
+      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/illinois-hit-with-data-breach-during-multistate-aca-exchange-outage/",
       "source": "Becker's Hospital Review",
       "publishedAt": "2026-12-17",
-      "summary": "The Department of Veterans Affairs has completed a restructuring of the Veterans Health Administration one year after launching the effort. Five things to know: 1.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
+      "summary": "Get Covered Illinois, the state&#8217;s ACA marketplace, reported an unauthorized party accessed personal customer information during a cybersecurity incident that knocked eight other state exchanges offline starting Dec. 10.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
     },
     {
-      "title": "6 simple questions that reveal who we are as leaders",
-      "url": "https://www.beckershospitalreview.com/quality/6-simple-questions-that-reveal-who-we-are-as-leaders/",
+      "title": "Froedtert Hospital president to exit for new role",
+      "url": "https://www.beckershospitalreview.com/hospital-executive-moves/froedtert-hospital-president-to-exit-for-new-role/",
       "source": "Becker's Hospital Review",
       "publishedAt": "2026-12-17",
-      "summary": "A nurse raises a concern about patient safety. A physician questions a longstanding clinical practice.",
-      "category": "quality_safety",
-      "categoryLabel": "Quality & Safety"
+      "summary": "Austin Reeder, president of Froedtert Hospital in Milwaukee, plans to depart from the organization Jan. 29 for a new role.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Northside plans $110M hospital in rural Georgia",
+      "url": "https://www.beckershospitalreview.com/capital/northside-plans-110m-hospital-in-rural-georgia/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-17",
+      "summary": "Atlanta-based Northside Hospital plans to build Northside Hospital Dawson, a $110 million hospital campus in Dawson County, Ga., according to a Dec.",
+      "category": "capacity_expansion",
+      "categoryLabel": "Capacity & Expansion"
+    },
+    {
+      "title": "Massachusetts doubles prison terms for assaulting healthcare workers",
+      "url": "https://www.beckershospitalreview.com/workforce/massachusetts-doubles-prison-terms-for-assaulting-healthcare-workers/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-17",
+      "summary": "Massachusetts Gov. Maura Healey signed a bill into law Dec.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Where health systems are finding their next CMOs and CNOs",
+      "url": "https://www.beckershospitalreview.com/hospital-executive-moves/where-health-systems-are-finding-their-next-cmos-and-cnos/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-17",
+      "summary": "More than one-third of the chief medical officers, chief nursing officers and other top clinical executives that health systems named this year came from somebody else&#8217;s bench. Mishawaka, Ind.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Lab owner gets 8 years, $61.5M restitution in Medi-Cal kickback case",
+      "url": "https://www.beckershospitalreview.com/legal-regulatory-issues/lab-owner-gets-8-years-61-5m-restitution-in-medi-cal-kickback-case/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-17",
+      "summary": "The owner of a Los Angeles lab was sentenced by a federal judge to eight years in prison and ordered to pay $61.5 million in restitution for paying kickbacks for lab referrals and filing a false 2022 federal tax return.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "STAT+: FDA approves next-generation weight loss treatment from Novo Nordisk",
+      "url": "https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-12-17",
+      "summary": "A next-generation weight loss treatment from Novo Nordisk received FDA approval, making it the first approved obesity drug to target the amylin hormone.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
     },
     {
       "title": "STAT+: Trump administration will restrict 340B eligibility for clinics serving people with STDs and tuberculosis",
@@ -527,6 +562,15 @@
       "categoryLabel": "Policy & Reimbursement"
     },
     {
+      "title": "US measles cases are at a 35-year high. Here’s what employers should know.",
+      "url": "https://www.healthcaredive.com/news/us-measles-cases-are-at-a-35-year-high-heres-what-employers-should-know/886167/",
+      "source": "Healthcare Dive",
+      "publishedAt": "2026-12-17",
+      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
       "title": "Hospital margins weaken as costs keep climbing, Kaufman Hall finds",
       "url": "https://www.healthcaredive.com/news/hospital-margins-weaken-as-costs-keep-climbing-kaufman-hall-finds/886181/",
       "source": "Healthcare Dive",
@@ -543,6 +587,96 @@
       "summary": "<figure><div><img src=\"https://imgproxy.divecdn.",
       "category": "ai_tech",
       "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "Oracle&#8217;s $28.2B Cerner bet: Where it stands today",
+      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/ehrs/oracles-28-2b-cerner-bet-where-it-stands-today/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-17",
+      "summary": "More than four years after Oracle acquired Cerner for $28.2 billion, the company is contending with declining hospital EHR market share, congressional scrutiny of its federal EHR project and a new AI-powered platform it expects to accelerate growth.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "Advocate Health expands its &#8216;Room of the Future&#8217;",
+      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/innovation/advocate-health-expands-its-room-of-the-future/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-17",
+      "summary": "Macon, Ga.-based Atrium Health Navicent The Medical Center has introduced Advocate Health&#8217;s “Room of the Future” technology in 35 patient rooms, with plans to expand the technology throughout the hospital.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Penn Medicine&#8217;s AI enables research without sharing patient records",
+      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/penn-medicines-ai-enables-research-without-sharing-patient-records/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-17",
+      "summary": "Philadelphia-based Penn Medicine researchers have developed an AI-powered framework that enables health systems to collaborate on clinical research without exchanging individual patient records. The technology, called LATTE, allows health systems to analyze data locally and exchange aggregate statistics rather than consolidate patient-level information into a single database, according to a Dec.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "CommonSpirit to launch national theranostics program",
+      "url": "https://www.beckershospitalreview.com/strategy/commonspirit-to-launch-national-theranostics-program/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-17",
+      "summary": "Chicago-based CommonSpirit Health and Grand Rapids, Mich.-based BAMF Health are partnering to launch a national theranostics program in key markets across CommonSpirit&#8217;s network.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Aspirus Health margin improves to 5.4% in FY 2026",
+      "url": "https://www.beckershospitalreview.com/finance/aspirus-health-margin-improves-to-5-4-in-fy-2026/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-17",
+      "summary": "Wausau, Wis.-based Aspirus Health reported a $175.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "6 revenue cycle company CEO moves in 2026",
+      "url": "https://www.beckershospitalreview.com/finance/revenue-cycle-management/6-revenue-cycle-company-ceo-moves-in-2026/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-17",
+      "summary": "From Xsolis naming a former R1 RCM leader as CEO to Knowtion Health tapping a former HCA Healthcare executive, here are six revenue cycle management company CEO moves Becker&#8217;s reported in 2026: 1. FinThrive named Sam Meckey CEO on Nov.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "FDA warns of infusion pump safety risks",
+      "url": "https://www.beckershospitalreview.com/supply-chain/fda-warns-of-infusion-pump-safety-risks/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-17",
+      "summary": "The FDA has issued a letter warning healthcare providers that certain infusion sets used with large-volume infusion pumps can lead to over-infusion, under-infusion, or missed or delayed treatment. Infusion pump manufacturers notified the FDA that sets with certain components and characteristics may affect pump performance, causing it to fall outside the specifications outlined in the [&#8230;] The post FDA warns of infusion pump safety risks appeared first on Becker&#039;s Hospital Review | Healthcare News & Analysis.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "North Carolina raises the bar for hospital bed approvals: 5 things to know",
+      "url": "https://www.beckershospitalreview.com/finance/north-carolina-raises-the-bar-for-hospital-bed-approvals-5-things-to-know/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-17",
+      "summary": "North Carolina Gov. Josh Stein is directing state regulators to prioritize competition, affordability and quality of care when awarding certificates of need for hospital beds, marking a shift in how the state evaluates hospital expansion proposals.",
+      "category": "capacity_expansion",
+      "categoryLabel": "Capacity & Expansion"
+    },
+    {
+      "title": "VA revamps Veterans Health Administration leadership",
+      "url": "https://www.beckershospitalreview.com/hospital-management-administration/va-revamps-veterans-health-administration-leadership/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-17",
+      "summary": "The Department of Veterans Affairs has completed a restructuring of the Veterans Health Administration one year after launching the effort. Five things to know: 1.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "6 simple questions that reveal who we are as leaders",
+      "url": "https://www.beckershospitalreview.com/quality/6-simple-questions-that-reveal-who-we-are-as-leaders/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-17",
+      "summary": "A nurse raises a concern about patient safety. A physician questions a longstanding clinical practice.",
+      "category": "quality_safety",
+      "categoryLabel": "Quality & Safety"
     },
     {
       "title": "UnitedHealth restructures pharmacy division amid scrutiny",
@@ -1610,18 +1744,6 @@
       "categoryLabel": "Labor & Unions"
     },
     {
-      "title": "Spring Wire Guide Recall: Arrow International Removes Products Containing Spring Wire Guide Components",
-      "summary": "Spring Wire Guides containing hydrophilic coating may detach and release particles into the bloodstream, risking embolism.",
-      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/spring-wire-guide-recall-arrow-international-removes-products-containing-spring-wire-guide",
-      "source": "FDA MedWatch RSS",
-      "sourceType": "rss",
-      "sourceId": "fda_medwatch_rss",
-      "publishedAt": "2026-12-15",
-      "category": "ai_tech",
-      "relevance": 98,
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
       "title": "Early Alert: Edwards Lifesciences Removes ECLIPTIS Left Atrial Appendage Exclusion System",
       "summary": "The ECLIPTIS LAA exclusion system clip may be displaced or detach, which could require surgical intervention and increase the risk of stroke and cardiac injury.",
       "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-edwards-lifesciences-removes-ecliptis-left-atrial-appendage-exclusion-system",
@@ -1632,6 +1754,18 @@
       "category": "general_market",
       "relevance": 98,
       "categoryLabel": "General Market"
+    },
+    {
+      "title": "Spring Wire Guide Recall: Arrow International Removes Products Containing Spring Wire Guide Components",
+      "summary": "Spring Wire Guides containing hydrophilic coating may detach and release particles into the bloodstream, risking embolism.",
+      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/spring-wire-guide-recall-arrow-international-removes-products-containing-spring-wire-guide",
+      "source": "FDA MedWatch RSS",
+      "sourceType": "rss",
+      "sourceId": "fda_medwatch_rss",
+      "publishedAt": "2026-12-15",
+      "category": "ai_tech",
+      "relevance": 98,
+      "categoryLabel": "AI & Digital Tech"
     },
     {
       "title": "Agency Information Collection Activities Comment Request",
@@ -4755,156 +4889,6 @@
       "summary": "SCAN Group CEO Sachin Jain, M.D.",
       "category": "ai_tech",
       "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "Weekly Rundown: Zocdoc integrates with Meta's Muse for healthcare bookings; Survey examines PCPs attitudes towards AI",
-      "url": "https://www.fiercehealthcare.com/health-tech/weekly-rundown-elation-health-survey-examines-pcps-attitudes-towards-ai-mayo-clinic",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-12-08",
-      "summary": "The latest news from Mayo Clinic, Prosper AI, Elation Health, Zocdoc and more.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "Industry Voices—Who is accountable when AI states a price?",
-      "url": "https://www.fiercehealthcare.com/regulatory/industry-voices-who-accountable-when-ai-states-price",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-12-08",
-      "summary": "Like most things with AI, the government hasn’t caught up yet on the issue of price transparency accountability. For now it's up to the industry to police itself, writes Turquoise Health President Chris O'Dell.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "Blackbird Health secures $32M series B to expand precision pediatric mental health services",
-      "url": "https://www.fiercehealthcare.com/finance/blackbird-health-secures-32m-series-b-expand-precision-pediatric-mental-health-services",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-12-08",
-      "summary": "The provider has supported more than 25,000 patients to date in Pennsylvania, Virginia, Maryland and New Jersey.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "UnitedHealthcare, Temple Health secure new Medicaid contract agreement",
-      "url": "https://www.fiercehealthcare.com/payers/unitedhealthcare-temple-health-secure-new-medicaid-contract-agreement",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-12-08",
-      "summary": "The two organizations are also working to invest in initiatives aimed at addressing barriers to better health and expanding care access for underserved populations across Pennsylvania.",
-      "category": "policy_reimbursement",
-      "categoryLabel": "Policy & Reimbursement"
-    },
-    {
-      "title": "Verily Health chief executive hits the exit as CTO Scott Burke takes reins",
-      "url": "https://www.fiercehealthcare.com/medtech/verily-health-chief-executive-hits-exit-cto-scott-burke-picks-reins",
-      "source": "Fierce Healthcare",
-      "publishedAt": "2026-12-08",
-      "summary": "Verily Health’s CEO Stephen Gillett is stepping down for “another opportunity outside the company.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "Agency Information Collection Activities: Proposed Collection; Comment Request",
-      "summary": "The Centers for Medicare & Medicaid Services (CMS) is announcing an opportunity for the public to comment on CMS' intention to collect information from the public. Under the Paperwork Reduction Act of 1995 (PRA), federal agencies are required to publish notice in the Federal Register concerning each proposed collection of information (including each proposed extension or reinstatement of an existing collection of information) and to allow 60 days for public comment on the proposed action. Interested persons are invited to send comments regarding our burden estimates or any other aspect of this collection of information, including the necessity and utility of the proposed information collection for the proper performance of the agency's functions, the accuracy of the estimated burden, ways to enhance the quality, utility, and clarity of the information to be collected, and the use of automated collection techniques or other forms of information technology to minimize the information collection burden.",
-      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24756/agency-information-collection-activities-proposed-collection-comment-request",
-      "source": "Federal Register - CMS",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_cms",
-      "publishedAt": "2026-12-07",
-      "category": "policy_reimbursement",
-      "relevance": 100,
-      "categoryLabel": "Policy & Reimbursement"
-    },
-    {
-      "title": "Positive Airway Pressure Device Correction: BMC Medical and React Health Update Firmware for Luna G3 APAP Devices",
-      "summary": "2024 firmware issue caused unexpected error and shutdown in Luna G3 APAP devices; some devices may not have firmware update and should be replaced",
-      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/positive-airway-pressure-device-correction-bmc-medical-and-react-health-update-firmware-luna-g3-apap",
-      "source": "FDA MedWatch RSS",
-      "sourceType": "rss",
-      "sourceId": "fda_medwatch_rss",
-      "publishedAt": "2026-12-07",
-      "category": "ai_tech",
-      "relevance": 100,
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "Balloon Pump Correction: Datascope/Getinge Updates Use Instructions for Cardiosave Hybrid and Cardiosave Rescue Intra-Aortic Balloon Pump",
-      "summary": "Cardiosave intra-aortic balloon pump software version D.03 may trigger an Autofill Failure Alarm, interrupting therapy and risking hemodynamic instability.",
-      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/balloon-pump-correction-datascopegetinge-updates-use-instructions-cardiosave-hybrid-and-cardiosave",
-      "source": "FDA MedWatch RSS",
-      "sourceType": "rss",
-      "sourceId": "fda_medwatch_rss",
-      "publishedAt": "2026-12-07",
-      "category": "ai_tech",
-      "relevance": 98,
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "CI 8-K filing - The Cigna Group",
-      "summary": "The Cigna Group filed 8-K with the SEC.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1739940/000114036126047210/ef20087197_8k.htm",
-      "source": "SEC Healthcare Filings",
-      "sourceType": "sec_filings",
-      "sourceId": "sec_healthcare_filings",
-      "publishedAt": "2026-12-07",
-      "category": "general_market",
-      "relevance": 85,
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "Providing Submissions in Electronic Format-Postmarketing Safety Reports (Revised); Draft Guidance for Industry; Availability",
-      "summary": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a draft guidance for industry titled \"Providing Submissions in Electronic Format--Postmarketing Safety Reports (Revised).\" This draft revises the final guidance, which was issued in April 2022, and is intended to provide general information pertaining to electronic submission of postmarketing safety reports (individual case safety reports (ICSRs), attachments to ICSRs (ICSR attachments)), and other postmarketing safety reports for certain human drugs, biological products, and combination products. FDA is revising this guidance to reflect the Agency's recommendations on submitting postmarketing safety reports electronically to comply with the requirements in the final rules \"Current Good Manufacturing Practice, Certification, Postmarketing Safety Reporting, and Labeling Requirements for Certain Medical Gases\" and \"Nonprescription Drug Product With an Additional Condition for Nonprescription Use.\"",
-      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24752/providing-submissions-in-electronic-format-postmarketing-safety-reports-revised-draft-guidance-for",
-      "source": "Federal Register - FDA",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_fda",
-      "publishedAt": "2026-12-07",
-      "category": "ai_tech",
-      "relevance": 100,
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "Compliance Policy for Registration and Product Listing for Owners and Operators of Domestic Tobacco Product Establishments; Guidance for Industry; Availability",
-      "summary": "The Food and Drug Administration (FDA, the Agency, or we) is announcing the availability of a final guidance for industry titled \"Compliance Policy for Registration and Product Listing for Owners and Operators of Domestic Tobacco Product Establishments.\" This guidance document is intended to assist owners and operators of domestic tobacco product establishments with the registration and product listing submissions required by the Food, Drug, and Cosmetic Act (FD&C Act). This guidance document specifically discusses FDA's compliance policy for the requirements to submit to FDA tobacco product establishment registration and product listing information on or before December 31, 2026. This guidance announces FDA's intent to delay enforcement of these requirements for an additional 6 months after the December 31, 2026, deadline, until June 30, 2027.",
-      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24746/compliance-policy-for-registration-and-product-listing-for-owners-and-operators-of-domestic-tobacco",
-      "source": "Federal Register - FDA",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_fda",
-      "publishedAt": "2026-12-07",
-      "category": "ai_tech",
-      "relevance": 100,
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "Donald Nchamukong: Final Debarment Order",
-      "summary": "The Food and Drug Administration (FDA or the Agency) is issuing an order under the Federal Food, Drug, and Cosmetic Act (FD&C Act) debarring Donald Nchamukong for a period of 5 years from importing or offering for import any drug into the United States. FDA bases this order on a finding that Mr. Nchamukong was convicted of one felony count under Federal law for conspiracy to smuggle goods into the United States, to commit loan fraud, and to distribute controlled substances. The factual basis supporting Mr. Nchamukong's conviction, as described below, is conduct relating to the importation into the United States of a drug or controlled substance. Mr. Nchamukong was given notice of the proposed debarment and was given an opportunity to request a hearing to show why he should not be debarred. As of August 24, 2026 (more than 30 days after receipt of the notice), Mr. Nchamukong had not responded. Mr. Nchamukong's failure to respond and request a hearing constitutes a waiver of his right to a hearing concerning this matter.",
-      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24727/donald-nchamukong-final-debarment-order",
-      "source": "Federal Register - FDA",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_fda",
-      "publishedAt": "2026-12-07",
-      "category": "ai_tech",
-      "relevance": 100,
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "Center for Scientific Review; Notice of Closed Meetings",
-      "summary": "",
-      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24699/center-for-scientific-review-notice-of-closed-meetings",
-      "source": "Federal Register - HHS",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_hhs",
-      "publishedAt": "2026-12-07",
-      "category": "general_market",
-      "relevance": 96,
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "16 payer-provider contract fights heading into 2027",
-      "url": "https://www.beckershospitalreview.com/finance/9-payer-provider-contract-fights-heading-into-2027/",
-      "source": "Becker's Hospital Review",
-      "publishedAt": "2026-12-07",
-      "summary": "As 2026 comes to a close, several payers and providers are ironing out contracts for 2027 and beyond.&#160; The negotiations span much of the country and various types of health plans.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
     }
   ]
 }
