@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T18:35:55.075Z",
+  "lastUpdated": "2027-01-01T00:07:08.202Z",
   "scope": "US healthcare",
   "retentionDays": 90,
   "maxArticles": 500,
@@ -12,56 +12,56 @@
         "source": "Fierce Healthcare",
         "articleCount": 262,
         "latestPublishedAt": "2026-12-31T00:00:00.000Z",
-        "staleHours": 18,
+        "staleHours": 24,
         "status": "ok"
       },
       {
         "source": "Becker's Hospital Review",
-        "articleCount": 107,
+        "articleCount": 117,
         "latestPublishedAt": "2026-12-31T00:00:00.000Z",
-        "staleHours": 18,
+        "staleHours": 24,
         "status": "ok"
       },
       {
         "source": "STAT News",
         "articleCount": 50,
         "latestPublishedAt": "2026-12-31T00:00:00.000Z",
-        "staleHours": 18,
+        "staleHours": 24,
         "status": "ok"
       },
       {
         "source": "Federal Register - HHS",
-        "articleCount": 35,
+        "articleCount": 33,
         "latestPublishedAt": "2026-12-31T00:00:00.000Z",
-        "staleHours": 18,
+        "staleHours": 24,
         "status": "ok"
       },
       {
         "source": "Federal Register - FDA",
-        "articleCount": 20,
+        "articleCount": 12,
         "latestPublishedAt": "2026-12-23T00:00:00.000Z",
-        "staleHours": 210,
+        "staleHours": 216,
         "status": "stale"
       },
       {
         "source": "FDA MedWatch RSS",
         "articleCount": 11,
         "latestPublishedAt": "2026-12-30T00:00:00.000Z",
-        "staleHours": 42,
+        "staleHours": 48,
         "status": "ok"
       },
       {
         "source": "Federal Register - CMS",
         "articleCount": 9,
         "latestPublishedAt": "2026-12-28T00:00:00.000Z",
-        "staleHours": 90,
+        "staleHours": 96,
         "status": "stale"
       },
       {
         "source": "Healthcare Dive",
         "articleCount": 6,
         "latestPublishedAt": "2026-12-23T00:00:00.000Z",
-        "staleHours": 210,
+        "staleHours": 216,
         "status": "stale"
       }
     ]
@@ -81,11 +81,11 @@
     },
     "policy_reimbursement": {
       "label": "Policy & Reimbursement",
-      "count": 73
+      "count": 75
     },
     "quality_safety": {
       "label": "Quality & Safety",
-      "count": 8
+      "count": 7
     },
     "capacity_expansion": {
       "label": "Capacity & Expansion",
@@ -97,12 +97,13 @@
     },
     "general_market": {
       "label": "General Market",
-      "count": 221
+      "count": 220
     }
   },
   "quality": {
     "status": "warning",
     "failedChecks": [
+      "minArticles24h",
       "maxStaleSources"
     ],
     "checks": {
@@ -113,8 +114,8 @@
       },
       "minArticles24h": {
         "threshold": 20,
-        "actual": 44,
-        "pass": true
+        "actual": 0,
+        "pass": false
       },
       "minRequiredCategoriesCovered": {
         "threshold": 4,
@@ -187,6 +188,132 @@
       "publishedAt": "2026-12-31",
       "category": "general_market",
       "relevance": 96,
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "15 payer-provider contract fights heading into 2027",
+      "url": "https://www.beckershospitalreview.com/finance/9-payer-provider-contract-fights-heading-into-2027/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-31",
+      "summary": "As 2026 comes to a close, several payers and providers are ironing out contracts for 2027 and beyond. The negotiations span much of the country and various types of health plans.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Sentara, Anthem fail to reach agreement as contract deadline hits",
+      "url": "https://www.beckershospitalreview.com/finance/sentara-anthem-fail-to-reach-agreement-as-contract-deadline-hits/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-31",
+      "summary": "Norfolk, Va.-based Sentara Health plans to remain in network with Anthem Blue Cross Blue Shield of Virginia for Medicaid plans through 2027 but will exit the insurer&#8217;s commercial and Medicare Advantage networks after the two sides failed to reach agreements on reimbursement rates.",
+      "category": "policy_reimbursement",
+      "categoryLabel": "Policy & Reimbursement"
+    },
+    {
+      "title": "Parkview Health taps new vice president of value based strategy",
+      "url": "https://www.beckershospitalreview.com/hospital-executive-moves/parkview-health-taps-new-vice-president-of-value-based-strategy/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-31",
+      "summary": "Susan Franger has been named vice president of value-based strategy at Fort Wayne, Ind.-based Parkview Health, according to a Dec.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "5 remote patient monitoring changes health systems face in 2027",
+      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/telehealth/5-remote-patient-monitoring-changes-health-systems-face-in-2027/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-31",
+      "summary": "Starting Jan. 1, Medicare will require a face-to-face visit before practitioners can bill for remote patient monitoring.",
+      "category": "policy_reimbursement",
+      "categoryLabel": "Policy & Reimbursement"
+    },
+    {
+      "title": "Baptist Health South Florida&#8217;s Epic AI pilot saves analysts 136 hours",
+      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/baptist-health-south-floridas-epic-ai-pilot-saves-analysts-136-hours/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-31",
+      "summary": "Coral Gables, Fla.-based Baptist Health South Florida estimates that Epic&#8217;s AI-powered Analyst Build Assistant saved its Epic analysts 136 hours of research and troubleshooting time in a two-week pilot.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "6 RCM vendors with ownership changes in 2026",
+      "url": "https://www.beckershospitalreview.com/finance/revenue-cycle-management/6-rcm-vendors-with-ownership-changes-in-2026/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-31",
+      "summary": "Hospitals that outsource revenue cycle work may be starting 2027 with a vendor under different ownership, and several of the companies that changed hands this year serve rural hospitals. The changes reach hundreds of hospitals that rely on these companies to bill and collect payment.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "MedStar Health promotes leader to chief revenue officer",
+      "url": "https://www.beckershospitalreview.com/hospital-executive-moves/medstar-health-promotes-leader-to-chief-revenue-officer/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-31",
+      "summary": "Patrick Wall has been promoted to vice president and chief revenue officer of Columbia, Md.-based MedStar Health, according to a Dec.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "South Shore Health swings to $12M operating income in FY26: 7 things to know",
+      "url": "https://www.beckershospitalreview.com/finance/south-shore-health-swings-to-12m-operating-income-in-fy26-7-things-to-know/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-31",
+      "summary": "South Weymouth, Mass.-based South Shore Health posted operating income of $12.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "AdventHealth pays $36.6M for Colorado hospital site",
+      "url": "https://www.beckershospitalreview.com/capital/adventhealth-pays-36-6m-for-colorado-hospital-site/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-31",
+      "summary": "AdventHealth has purchased land in Broomfield, Colo., for $36.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Norman Regional narrows operating loss to $36M in FY26: 7 things to know",
+      "url": "https://www.beckershospitalreview.com/finance/norman-regional-narrows-operating-loss-to-36m-in-fy26-7-things-to-know/",
+      "source": "Becker's Hospital Review",
+      "publishedAt": "2026-12-31",
+      "summary": "Norman (Okla.) Regional Health System posted an operating loss of $36.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "STAT+: Inside one doctor’s efforts to preserve the lost art of breech births",
+      "url": "https://www.statnews.com/2026/12/31/how-to-deliver-breech-babies-vaginally-one-doctors-story/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-12-31",
+      "summary": "One of the last doctors in the U.S.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Opinion: The most-read First Opinions of 2026",
+      "url": "https://www.statnews.com/2026/12/31/first-opinion-stat-most-read-2026/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-12-31",
+      "summary": "STAT’s most read First Opinion essay of 2026 was no surprise.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "STAT+: The top medical advances of 2026",
+      "url": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-12-31",
+      "summary": "By any measure, 2026 was a banner year for medical innovation.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "3 trends to watch in trust in science",
+      "url": "https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-12-31",
+      "summary": "The year ahead will provide clues to whether efforts to restore trust in science and public health are paying off",
+      "category": "general_market",
       "categoryLabel": "General Market"
     },
     {
@@ -276,42 +403,6 @@
       "source": "Becker's Hospital Review",
       "publishedAt": "2026-12-31",
       "summary": "Kissimmee-based HCA Florida Osceola Hospital has appointed Robert Marmerstein CEO, effective Feb. 1, 2027, according to a report from Osceola News-Gazette.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "STAT+: Inside one doctor’s efforts to preserve the lost art of breech births",
-      "url": "https://www.statnews.com/2026/12/31/how-to-deliver-breech-babies-vaginally-one-doctors-story/?utm_campaign=rss",
-      "source": "STAT News",
-      "publishedAt": "2026-12-31",
-      "summary": "One of the last doctors in the U.S.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "Opinion: The most-read First Opinions of 2026",
-      "url": "https://www.statnews.com/2026/12/31/first-opinion-stat-most-read-2026/?utm_campaign=rss",
-      "source": "STAT News",
-      "publishedAt": "2026-12-31",
-      "summary": "STAT’s most read First Opinion essay of 2026 was no surprise.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "STAT+: The top medical advances of 2026",
-      "url": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/?utm_campaign=rss",
-      "source": "STAT News",
-      "publishedAt": "2026-12-31",
-      "summary": "By any measure, 2026 was a banner year for medical innovation.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "3 trends to watch in trust in science",
-      "url": "https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/?utm_campaign=rss",
-      "source": "STAT News",
-      "publishedAt": "2026-12-31",
-      "summary": "The year ahead will provide clues to whether efforts to restore trust in science and public health are paying off",
       "category": "general_market",
       "categoryLabel": "General Market"
     },
@@ -553,6 +644,18 @@
       "categoryLabel": "General Market"
     },
     {
+      "title": "Gascó Industrial Corp. Issues Voluntary Recall of Five Lots of Ethyl Alcohol 70% Products Due to the Possible Presence of Methanol",
+      "summary": "FOR IMMEDIATE RELEASE - December 30, 2026, Gurabo, Puerto Rico. Gascó Industrial Corp. is voluntarily recalling all lots within expiry of GASCÓ Ethyl Alcohol 70% and Great Value 70% Ethyl Alcohol Sanitizing Spray to the consumer level. The products contain, or may contain, methanol. Alcohol denature",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-issues-voluntary-recall-five-lots-ethyl-alcohol-70-products-due-possible",
+      "source": "FDA MedWatch RSS",
+      "sourceType": "rss",
+      "sourceId": "fda_medwatch_rss",
+      "publishedAt": "2026-12-30",
+      "category": "ai_tech",
+      "relevance": 98,
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
       "title": "Gascó Industrial Corp. Retira Voluntariamente Cinco Lotes de Productos de Alcohol Etílico 70% por la Posible Presencia de Metanol",
       "summary": "PARA PUBLICACIÓN INMEDIATA – 30 de diciembre de 2026, Gurabo, Puerto Rico. Gascó Industrial Corp. retira voluntariamente, hasta el nivel del consumidor de lotes de GASCÓ Ethyl Alcohol 70% y de Great Value 70% Ethyl Alcohol Sanitizing Spray. Los productos contienen, o pueden contener, metanol. Se usó",
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-retira-voluntariamente-cinco-lotes-de-productos-de-alcohol-etilico-70-por-la",
@@ -565,16 +668,40 @@
       "categoryLabel": "General Market"
     },
     {
-      "title": "Gascó Industrial Corp. Issues Voluntary Recall of Five Lots of Ethyl Alcohol 70% Products Due to the Possible Presence of Methanol",
-      "summary": "FOR IMMEDIATE RELEASE - December 30, 2026, Gurabo, Puerto Rico. Gascó Industrial Corp. is voluntarily recalling all lots within expiry of GASCÓ Ethyl Alcohol 70% and Great Value 70% Ethyl Alcohol Sanitizing Spray to the consumer level. The products contain, or may contain, methanol. Alcohol denature",
-      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-issues-voluntary-recall-five-lots-ethyl-alcohol-70-products-due-possible",
-      "source": "FDA MedWatch RSS",
-      "sourceType": "rss",
-      "sourceId": "fda_medwatch_rss",
+      "title": "STAT+: 3 key issues to watch at the FDA in 2027",
+      "url": "https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation/?utm_campaign=rss",
+      "source": "STAT News",
       "publishedAt": "2026-12-30",
+      "summary": "Bernie Sanders is in charge of a crucial funding bill. And the rise of AI presents major challenges.",
       "category": "ai_tech",
-      "relevance": 98,
       "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "Opinion: STAT readers’ hottest takes on medicine in 2026",
+      "url": "https://www.statnews.com/2026/12/30/health-care-medicine-2026-ai-hot-takes/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-12-30",
+      "summary": "Perhaps turmoil in health care and scientific funding might be “the proverbial chest pain that lands the people in the ER,” writes a STAT reader.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "Opinion: How the U.S. medical school association thinks about AI",
+      "url": "https://www.statnews.com/2026/12/30/ai-medical-education-aamc-framework-competencies/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-12-30",
+      "summary": "“Educators in medicine and other health professions must adopt new methods to determine what works, for whom, and in what setting,” write AAMC leaders.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "8 charts that show just how broken the U.S. health insurance system really is",
+      "url": "https://www.statnews.com/2026/12/30/broken-us-healthcare-explained-8-charts-stat-series-out-of-pocket-out-of-reach/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-12-30",
+      "summary": "STAT's “Out of Pocket, Out of Reach\" series is investigating why America's employer-based health insurance is so costly.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
     },
     {
       "title": "Scripps Health flu hospitalizations near 10-year record, CEO says",
@@ -710,42 +837,6 @@
       "summary": "The new Health Care Extenders and Improvement Act will allow pharmacists to bill Medicare for testing and treating patients for COVID-19, influenza, respiratory syncytial virus and strep throat starting Jan. 1, 2029.",
       "category": "policy_reimbursement",
       "categoryLabel": "Policy & Reimbursement"
-    },
-    {
-      "title": "STAT+: 3 key issues to watch at the FDA in 2027",
-      "url": "https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation/?utm_campaign=rss",
-      "source": "STAT News",
-      "publishedAt": "2026-12-30",
-      "summary": "Bernie Sanders is in charge of a crucial funding bill. And the rise of AI presents major challenges.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "Opinion: STAT readers’ hottest takes on medicine in 2026",
-      "url": "https://www.statnews.com/2026/12/30/health-care-medicine-2026-ai-hot-takes/?utm_campaign=rss",
-      "source": "STAT News",
-      "publishedAt": "2026-12-30",
-      "summary": "Perhaps turmoil in health care and scientific funding might be “the proverbial chest pain that lands the people in the ER,” writes a STAT reader.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "Opinion: How the U.S. medical school association thinks about AI",
-      "url": "https://www.statnews.com/2026/12/30/ai-medical-education-aamc-framework-competencies/?utm_campaign=rss",
-      "source": "STAT News",
-      "publishedAt": "2026-12-30",
-      "summary": "“Educators in medicine and other health professions must adopt new methods to determine what works, for whom, and in what setting,” write AAMC leaders.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "8 charts that show just how broken the U.S. health insurance system really is",
-      "url": "https://www.statnews.com/2026/12/30/broken-us-healthcare-explained-8-charts-stat-series-out-of-pocket-out-of-reach/?utm_campaign=rss",
-      "source": "STAT News",
-      "publishedAt": "2026-12-30",
-      "summary": "STAT's “Out of Pocket, Out of Reach\" series is investigating why America's employer-based health insurance is so costly.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
     },
     {
       "title": "Blue Shield of California sues CMS to challenge 2027 Medicare Advantage star ratings",
@@ -1120,6 +1211,42 @@
       "categoryLabel": "Closures & Layoffs"
     },
     {
+      "title": "Opinion: We taught Americans to quit smoking. We can do the same for drugs",
+      "url": "https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-12-29",
+      "summary": "Access to drug prevention education often depends on where a young person goes to school.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "STAT+: As health AI exploded in 2026, here&#8217;s how researchers met the moment with evidence",
+      "url": "https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-12-29",
+      "summary": "STAT asked experts about the most important research in clinical AI published in 2026. Here are the papers they nominated, and why.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "3 questions about drug and addiction policy to watch",
+      "url": "https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-12-29",
+      "summary": "Overdoses are back to pre-pandemic levels. But addiction experts worry about treatment cuts and new trends in the drug supply.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Opinion: STAT+: Why I’m so hopeful about the future of dementia",
+      "url": "https://www.statnews.com/2026/12/29/dementia-experience-mind-theory-autonomy-holidays/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-12-29",
+      "summary": "“I think we’re getting closer to talking about dementia for what it is: a problem of the mind,” writes Jason Karlawish.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
       "title": "Trump signs healthcare package into law: 6 things to know",
       "url": "https://www.beckershospitalreview.com/hospital-management-administration/trump-signs-healthcare-package-into-law-6-things-to-know/",
       "source": "Becker's Hospital Review",
@@ -1253,42 +1380,6 @@
       "summary": "HHS terminated all emergency use authorizations for COVID-19 medical devices Dec. 26.",
       "category": "mergers_mna",
       "categoryLabel": "Mergers & M&A"
-    },
-    {
-      "title": "Opinion: We taught Americans to quit smoking. We can do the same for drugs",
-      "url": "https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/?utm_campaign=rss",
-      "source": "STAT News",
-      "publishedAt": "2026-12-29",
-      "summary": "Access to drug prevention education often depends on where a young person goes to school.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "STAT+: As health AI exploded in 2026, here&#8217;s how researchers met the moment with evidence",
-      "url": "https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/?utm_campaign=rss",
-      "source": "STAT News",
-      "publishedAt": "2026-12-29",
-      "summary": "STAT asked experts about the most important research in clinical AI published in 2026. Here are the papers they nominated, and why.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "3 questions about drug and addiction policy to watch",
-      "url": "https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/?utm_campaign=rss",
-      "source": "STAT News",
-      "publishedAt": "2026-12-29",
-      "summary": "Overdoses are back to pre-pandemic levels. But addiction experts worry about treatment cuts and new trends in the drug supply.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "Opinion: STAT+: Why I’m so hopeful about the future of dementia",
-      "url": "https://www.statnews.com/2026/12/29/dementia-experience-mind-theory-autonomy-holidays/?utm_campaign=rss",
-      "source": "STAT News",
-      "publishedAt": "2026-12-29",
-      "summary": "“I think we’re getting closer to talking about dementia for what it is: a problem of the mind,” writes Jason Karlawish.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
     },
     {
       "title": "Surgery Partners opens talks with UnitedHealth Group over rival acquisition bid",
@@ -1612,9 +1703,9 @@
       "categoryLabel": "General Market"
     },
     {
-      "title": "Early Alert: Galt Medical Corporation Removes VTI Valved Tearaway Introducer",
-      "summary": "VTI Valved Tearaway Introducers manufactured by Galt may not split as intended because of a manufacturing defect.",
-      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-galt-medical-corporation-removes-vti-valved-tearaway-introducer",
+      "title": "Early Alert: ICU Medical Updates Use Instructions for Plum Duo and Solo Precision IV Pumps",
+      "summary": "2 software workflow issues: discrepancy between patient and program parameters and premature medication delivery",
+      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-icu-medical-updates-use-instructions-plum-duo-and-solo-precision-iv-pumps",
       "source": "FDA MedWatch RSS",
       "sourceType": "rss",
       "sourceId": "fda_medwatch_rss",
@@ -1624,9 +1715,9 @@
       "categoryLabel": "General Market"
     },
     {
-      "title": "Early Alert: ICU Medical Updates Use Instructions for Plum Duo and Solo Precision IV Pumps",
-      "summary": "2 software workflow issues: discrepancy between patient and program parameters and premature medication delivery",
-      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-icu-medical-updates-use-instructions-plum-duo-and-solo-precision-iv-pumps",
+      "title": "Early Alert: Galt Medical Corporation Removes VTI Valved Tearaway Introducer",
+      "summary": "VTI Valved Tearaway Introducers manufactured by Galt may not split as intended because of a manufacturing defect.",
+      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-galt-medical-corporation-removes-vti-valved-tearaway-introducer",
       "source": "FDA MedWatch RSS",
       "sourceType": "rss",
       "sourceId": "fda_medwatch_rss",
@@ -1657,6 +1748,51 @@
       "publishedAt": "2026-12-28",
       "category": "general_market",
       "relevance": 96,
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic",
+      "url": "https://www.statnews.com/2026/12/28/unwanted-hair-growth-hirsutism-pmos-pcos-insurance-coverage-electrolysis/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-12-28",
+      "summary": "“Access to electrolysis therapy for hirsutism should not be contingent on financial privilege.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "Opinion: HIV prevention is being held back by American health policy",
+      "url": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-12-28",
+      "summary": "“HIV should never be a testing ground for whether American health policy can keep up with biopharmaceutical innovation.",
+      "category": "general_market",
+      "categoryLabel": "General Market"
+    },
+    {
+      "title": "California extending genetic privacy protections to life and disability insurance on Jan. 1",
+      "url": "https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-12-28",
+      "summary": "A California law going into effect on January 1 will make it the second state to close major gaps left by federal rules against genetic discrimination by insurers.",
+      "category": "policy_reimbursement",
+      "categoryLabel": "Policy & Reimbursement"
+    },
+    {
+      "title": "STAT+: 3 major trends to watch in telehealth",
+      "url": "https://www.statnews.com/2026/12/28/3-major-telehealth-trends-to-watch-in-2027/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-12-28",
+      "summary": "3 major trends to watch in telehealth: insurance coverage policy, what's next after the drug-first marketing trend, and the role of AI.",
+      "category": "ai_tech",
+      "categoryLabel": "AI & Digital Tech"
+    },
+    {
+      "title": "We wish we’d written that: STAT staffers share their favorite stories of 2026",
+      "url": "https://www.statnews.com/2026/12/28/stat-staff-jealousy-list-2026/?utm_campaign=rss",
+      "source": "STAT News",
+      "publishedAt": "2026-12-28",
+      "summary": "STAT staffers are sharing their favorite stories of 2026 — that they wish they had written.",
+      "category": "general_market",
       "categoryLabel": "General Market"
     },
     {
@@ -1791,51 +1927,6 @@
       "source": "Becker's Hospital Review",
       "publishedAt": "2026-12-28",
       "summary": "Hospital and health system CIOs across the U.S.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic",
-      "url": "https://www.statnews.com/2026/12/28/unwanted-hair-growth-hirsutism-pmos-pcos-insurance-coverage-electrolysis/?utm_campaign=rss",
-      "source": "STAT News",
-      "publishedAt": "2026-12-28",
-      "summary": "“Access to electrolysis therapy for hirsutism should not be contingent on financial privilege.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "Opinion: HIV prevention is being held back by American health policy",
-      "url": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/?utm_campaign=rss",
-      "source": "STAT News",
-      "publishedAt": "2026-12-28",
-      "summary": "“HIV should never be a testing ground for whether American health policy can keep up with biopharmaceutical innovation.",
-      "category": "general_market",
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "California extending genetic privacy protections to life and disability insurance on Jan. 1",
-      "url": "https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole/?utm_campaign=rss",
-      "source": "STAT News",
-      "publishedAt": "2026-12-28",
-      "summary": "A California law going into effect on January 1 will make it the second state to close major gaps left by federal rules against genetic discrimination by insurers.",
-      "category": "policy_reimbursement",
-      "categoryLabel": "Policy & Reimbursement"
-    },
-    {
-      "title": "STAT+: 3 major trends to watch in telehealth",
-      "url": "https://www.statnews.com/2026/12/28/3-major-telehealth-trends-to-watch-in-2027/?utm_campaign=rss",
-      "source": "STAT News",
-      "publishedAt": "2026-12-28",
-      "summary": "3 major trends to watch in telehealth: insurance coverage policy, what's next after the drug-first marketing trend, and the role of AI.",
-      "category": "ai_tech",
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "We wish we’d written that: STAT staffers share their favorite stories of 2026",
-      "url": "https://www.statnews.com/2026/12/28/stat-staff-jealousy-list-2026/?utm_campaign=rss",
-      "source": "STAT News",
-      "publishedAt": "2026-12-28",
-      "summary": "STAT staffers are sharing their favorite stories of 2026 — that they wish they had written.",
       "category": "general_market",
       "categoryLabel": "General Market"
     },
@@ -3910,18 +4001,6 @@
       "categoryLabel": "General Market"
     },
     {
-      "title": "Balloon Pump Correction: Datascope/Getinge Issues Correction for Cardiosave Hybrid Intra-Aortic Balloon Pump",
-      "summary": "The Cardiosave IABP may contain incorrectly installed capacitors that could lead to the inability to start therapy or an interruption of ongoing therapy.",
-      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/balloon-pump-correction-datascopegetinge-issues-correction-cardiosave-hybrid-intra-aortic-balloon",
-      "source": "FDA MedWatch RSS",
-      "sourceType": "rss",
-      "sourceId": "fda_medwatch_rss",
-      "publishedAt": "2026-12-22",
-      "category": "ai_tech",
-      "relevance": 98,
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
       "title": "Early Alert: Philips Issues Correction for Allura and Azurion Interventional Fluoroscopic X-Ray Systems",
       "summary": "Various defects – including image flickering and inaccurate “Roadmap” anatomical reference – causing delay in diagnosis/treatment and/or procedural complications",
       "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-philips-issues-correction-allura-and-azurion-interventional-fluoroscopic-x-ray-systems",
@@ -3932,6 +4011,18 @@
       "category": "general_market",
       "relevance": 98,
       "categoryLabel": "General Market"
+    },
+    {
+      "title": "Balloon Pump Correction: Datascope/Getinge Issues Correction for Cardiosave Hybrid Intra-Aortic Balloon Pump",
+      "summary": "The Cardiosave IABP may contain incorrectly installed capacitors that could lead to the inability to start therapy or an interruption of ongoing therapy.",
+      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/balloon-pump-correction-datascopegetinge-issues-correction-cardiosave-hybrid-intra-aortic-balloon",
+      "source": "FDA MedWatch RSS",
+      "sourceType": "rss",
+      "sourceId": "fda_medwatch_rss",
+      "publishedAt": "2026-12-22",
+      "category": "ai_tech",
+      "relevance": 98,
+      "categoryLabel": "AI & Digital Tech"
     },
     {
       "title": "STAT+: FTC forces anesthesia giant backed by Welsh Carson to scale back operations in Texas",
@@ -4687,18 +4778,6 @@
       "categoryLabel": "General Market"
     },
     {
-      "title": "Early Alert: Intersurgical Removes 22mm Smoothbore Breathing Systems",
-      "summary": "Intersurgical is removing certain lots of smoothbore breathing systems that may have been manufactured with insufficient solvent to ensure a secure connection",
-      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-intersurgical-removes-22mm-smoothbore-breathing-systems",
-      "source": "FDA MedWatch RSS",
-      "sourceType": "rss",
-      "sourceId": "fda_medwatch_rss",
-      "publishedAt": "2026-12-21",
-      "category": "ai_tech",
-      "relevance": 98,
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
       "title": "Anker Eufy Initiates Global Voluntary Recall for Select Batches of Smart Sock (Model: T8340）",
       "summary": "Anker eufy is voluntarily recalling select batches of the T8340 Smart Sock sold globally from January 2023 through September 2026. In a select number of devices, a defect in the sock's adhesive can cause the top cover of the sensor to detach from the sensor itself and can cause a potential choking h",
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/anker-eufy-initiates-global-voluntary-recall-select-batches-smart-sock-model-t8340",
@@ -4709,6 +4788,18 @@
       "category": "general_market",
       "relevance": 98,
       "categoryLabel": "General Market"
+    },
+    {
+      "title": "Early Alert: Intersurgical Removes 22mm Smoothbore Breathing Systems",
+      "summary": "Intersurgical is removing certain lots of smoothbore breathing systems that may have been manufactured with insufficient solvent to ensure a secure connection",
+      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-intersurgical-removes-22mm-smoothbore-breathing-systems",
+      "source": "FDA MedWatch RSS",
+      "sourceType": "rss",
+      "sourceId": "fda_medwatch_rss",
+      "publishedAt": "2026-12-21",
+      "category": "ai_tech",
+      "relevance": 98,
+      "categoryLabel": "AI & Digital Tech"
     },
     {
       "title": "Early Alert: Philips Issues Correction for Allura and Azurion Systems",
@@ -4733,126 +4824,6 @@
       "category": "quality_safety",
       "relevance": 100,
       "categoryLabel": "Quality & Safety"
-    },
-    {
-      "title": "Recommendations To Reduce the Risk of Transmission of Disease Agents Associated With Sepsis by Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps); Guidance for Industry; Availability",
-      "summary": "The Food and Drug Administration (FDA, the Agency, or we) is announcing the availability of a final guidance titled \"Recommendations To Reduce the Risk of Transmission of Disease Agents Associated with Sepsis by Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps).\" FDA is issuing this guidance to provide establishments making donor eligibility determinations with recommendations to reduce the risk of transmission of disease agents associated with sepsis by HCT/Ps. The guidance announced in this notice finalizes the draft guidance of the same title dated May 5, 2025.",
-      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25935/recommendations-to-reduce-the-risk-of-transmission-of-disease-agents-associated-with-sepsis-by-human",
-      "source": "Federal Register - FDA",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_fda",
-      "publishedAt": "2026-12-21",
-      "category": "ai_tech",
-      "relevance": 100,
-      "categoryLabel": "AI & Digital Tech"
-    },
-    {
-      "title": "Rhodes Pharmaceuticals LLC, et al.; Withdrawal of Approval of 23 Abbreviated New Drug Applications",
-      "summary": "The Food and Drug Administration (FDA or Agency) is withdrawing approval of 23 abbreviated new drug applications (ANDAs) from multiple applicants. The applicants notified the Agency in writing that the drug products were no longer marketed and requested that the approval of the applications be withdrawn.",
-      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25932/rhodes-pharmaceuticals-llc-et-al-withdrawal-of-approval-of-23-abbreviated-new-drug-applications",
-      "source": "Federal Register - FDA",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_fda",
-      "publishedAt": "2026-12-21",
-      "category": "general_market",
-      "relevance": 100,
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Focus Groups and Interviews as Used by the Food and Drug Administration",
-      "summary": "The Food and Drug Administration (FDA) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995.",
-      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25930/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
-      "source": "Federal Register - FDA",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_fda",
-      "publishedAt": "2026-12-21",
-      "category": "general_market",
-      "relevance": 100,
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Registration of Human Drug Compounding Outsourcing Facilities Under the Federal Food, Drug, and Cosmetic Act and Associated Fees",
-      "summary": "The Food and Drug Administration (FDA) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995.",
-      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25929/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
-      "source": "Federal Register - FDA",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_fda",
-      "publishedAt": "2026-12-21",
-      "category": "general_market",
-      "relevance": 100,
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Time and Extent Applications for Nonprescription Drug Products",
-      "summary": "The Food and Drug Administration (FDA or Agency) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995.",
-      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25928/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
-      "source": "Federal Register - FDA",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_fda",
-      "publishedAt": "2026-12-21",
-      "category": "general_market",
-      "relevance": 100,
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Protection of Human Subjects and Institutional Review Boards",
-      "summary": "The Food and Drug Administration (FDA) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995.",
-      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25924/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
-      "source": "Federal Register - FDA",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_fda",
-      "publishedAt": "2026-12-21",
-      "category": "general_market",
-      "relevance": 100,
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "Determination That ADLARITY (Donepezil Hydrochloride) Transdermal System, 5 Milligrams/Day and 10 Milligrams/Day, Were Not Withdrawn From Sale for Reasons of Safety or Effectiveness",
-      "summary": "The Food and Drug Administration (FDA, Agency, or we) has determined that ADLARITY (donepezil hydrochloride (HCl)) transdermal system, 5 milligrams (mg)/day and 10 mg/day, were not withdrawn from sale for reasons of safety or effectiveness. This determination will allow FDA to approve abbreviated new drug applications (ANDAs) for donepezil HCl, transdermal system, 5 mg/day and 10 mg/day, if all other legal and regulatory requirements are met.",
-      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25923/determination-that-adlarity-donepezil-hydrochloride-transdermal-system-5-milligramsday-and-10",
-      "source": "Federal Register - FDA",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_fda",
-      "publishedAt": "2026-12-21",
-      "category": "general_market",
-      "relevance": 100,
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "Filing of Food Additive Petition From Clean Works, Inc.; Hydroxyl Radicals as an Antimicrobial Agent",
-      "summary": "The Food and Drug Administration (FDA or we) is announcing that we have filed a food additive petition, submitted by Clean Works, Inc., proposing that we amend our food additive regulations to provide for the safe use of hydroxyl radicals produced in situ from the degradation of hydrogen peroxide and ozone in the presence of ultraviolet-C (UV-C) radiation, intended as an antimicrobial agent on leafy greens, berries, eggs, and poultry.",
-      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25879/filing-of-food-additive-petition-from-clean-works-inc-hydroxyl-radicals-as-an-antimicrobial-agent",
-      "source": "Federal Register - FDA",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_fda",
-      "publishedAt": "2026-12-21",
-      "category": "general_market",
-      "relevance": 100,
-      "categoryLabel": "General Market"
-    },
-    {
-      "title": "Agency Information Collection Activities: Submission to OMB for Review and Approval; Public Comment Request; Healthy Start Evaluation and Quality Improvement, OMB No. 0915-0338-Revision",
-      "summary": "In compliance with the Paperwork Reduction Act of 1995, HRSA submitted an Information Collection Request (ICR) to the Office of Management and Budget (OMB) for review and approval. Following further review, HRSA revised the estimated participant and grantee administrative burden and related respondent information. HRSA is withdrawing and replacing the 30-day notice published on October 13, 2026 (91 FR 64933; FR Doc. 2026-20867), for the Healthy Start Evaluation and Quality Improvement information collection, OMB No. 0915-0338. This notice supersedes the earlier notice and provides a new 30-day public comment period on the revised ICR. Comments submitted during the first public review of this ICR will be provided to OMB. OMB will accept further comments from the public during the review and approval period. OMB may act on HRSA's ICR only after the 30-day comment period for this notice has closed.",
-      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25907/agency-information-collection-activities-submission-to-omb-for-review-and-approval-public-comment",
-      "source": "Federal Register - HHS",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_hhs",
-      "publishedAt": "2026-12-21",
-      "category": "quality_safety",
-      "relevance": 100,
-      "categoryLabel": "Quality & Safety"
-    },
-    {
-      "title": "Health Information Technology Advisory Committee Schedule of Meetings",
-      "summary": "The Health Information Technology Advisory Committee (HITAC) was established in accordance with the 21st Century Cures Act and the Federal Advisory Committee Act. The HITAC, among other things, identifies priorities for standards adoption and makes recommendations to the National Coordinator for Health Information Technology. The HITAC will hold public meetings throughout 2027. See list of public meetings below.",
-      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25865/health-information-technology-advisory-committee-schedule-of-meetings",
-      "source": "Federal Register - HHS",
-      "sourceType": "federal_register",
-      "sourceId": "federal_register_hhs",
-      "publishedAt": "2026-12-21",
-      "category": "general_market",
-      "relevance": 100,
-      "categoryLabel": "General Market"
     }
   ]
 }
